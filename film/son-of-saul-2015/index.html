@@ -1,23 +1,22 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
     <script>
-      // Paint in the language this device last used, before anything renders.
-      // The account's own value takes over as soon as it is read, but the shell
-      // is never the wrong direction, even for one frame.
+      // The site is English only. The shell is declared left to right here so a
+      // stored Arabic preference from before cannot repaint it, not even for a
+      // frame.
       (function () {
         try {
-          var l = localStorage.getItem('notes.lang.cache');
-          if (l !== 'ar' && l !== 'en') return;
           var e = document.documentElement;
-          e.lang = l;
-          e.dir = l === 'ar' ? 'rtl' : 'ltr';
+          e.lang = 'en';
+          e.dir = 'ltr';
+          localStorage.removeItem('notes.lang.cache');
         } catch (_) {}
       })();
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#2070C0">
+    <meta name="theme-color" content="#0B121B">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=3" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-64.png?v=3">
@@ -47,9 +46,9 @@
 #notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
     </style>
-    <link rel="modulepreload" crossorigin href="/assets/index-B6oxumeG.js">
-    <script type="module" crossorigin src="/assets/index-B6oxumeG.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-qbQAAa1s.css">
+    <link rel="modulepreload" crossorigin href="/assets/index-CwqvDVgP.js">
+    <script type="module" crossorigin src="/assets/index-CwqvDVgP.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DZEiQy2F.css">
   </head>
   <body>
     <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>بيتحمّل…</small></div></div>
