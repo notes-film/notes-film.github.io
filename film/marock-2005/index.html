@@ -47,12 +47,25 @@
 #notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
     </style>
-    <link rel="modulepreload" crossorigin href="/assets/index-CnvimSMg.js">
-    <script type="module" crossorigin src="/assets/index-CnvimSMg.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-58D0nA27.css">
+    <link rel="modulepreload" crossorigin href="/assets/index-GWKyzcjX.js">
+    <script type="module" crossorigin src="/assets/index-GWKyzcjX.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BZxclBr0.css">
   </head>
   <body>
     <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>بيتحمّل…</small></div></div>
+    <script>
+      // A confirmation link lands on this site with the result in the address
+      // hash, and the app's auth client consumes that hash as soon as it loads.
+      // Keep a copy first so the site can say what happened - confirmed, or the
+      // link was already used - instead of silently dropping the person into a
+      // page with no explanation.
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
   <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><article><a href="/films">كتالوج الأفلام</a><h1><bdi>Marock (2005)</bdi></h1><p>ماروك</p><p dir="auto">ماروك فيلم مغربي إنتاج 2005 للمخرجة ليلى مراكشي في أول تجربة إخراجية لها، الفيلم الذي خلق جدلاً كبيراً في الأوساط السينمائية المغربية يتناول التسامح الاجتماعي الذي تحظى به الجالية اليهودية المغربية الأكبر في دولة عربية وتعايشها مع باقي الأديان السائدة في المغرب كالإسلام، بقصة أصدقاء من الطبقة الميسورة في حي آنفا الراقي بمدينة الدار البيضاء يدرسون معا رغم اختلاف عرقهم (يهود - عرب) يسهرون معا يسوقون السيارات الفارهة معا دون تمييز عنصري، ولكن حن تغرم غيثا المسلمة (تلعب دورها مرجانة العلوي) بيوري اليهودي (يلعب دوره ماثيو بوجناح)، تطفو على السطح مشاكل عدم قبول التعايش مع إنسان من دين مختلف فأصدقاء يوري رفضوا ذلك، وأسرة غيثا أيضا التي تلقت النقد من أخيها الملتزم الذي يعيش في لندن ماو (يلعب دوره أسعد بواب)، فتطلب غيثا من يوري حلا مستحيل التحقيق لوضعهما وهو اعتناقه الإسلام الأمر الذي تناساه وتوفي إثر حادثة سير وهو مخمور لتننتهي العلاقة بينهما، الفيلم إضافة لمشاكل التعايش بين لنا مظهرا آخر لمدينة الدار البيضاء بعيدا عن الأحياء الشعبية ومساكن المهمشين حيث اقتحم الأحياء الميسورة للمدينة التي يعيش ساكنتها في فيلات فخمة حياة البذخ والعيش وفق نمط غربي بعيد كل البعد عن العادات الإسلامية لبلد إسلامي كالمغرب.</p><p>المخرج: <bdi>ليلى مراكشي</bdi></p><a href="/sign-in">سجّل الدخول عشان تقيّم الفيلم</a></article></noscript>
 </body>
 </html>
