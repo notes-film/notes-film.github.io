@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /settings
+Disallow: /messages
+Disallow: /notifications
+Disallow: /profile
+
+Sitemap: https://notes-film.github.io/sitemap.xml
