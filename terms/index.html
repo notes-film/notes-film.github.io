@@ -2,6 +2,20 @@
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="utf-8">
+    <script>
+      // Paint in the language this device last used, before anything renders.
+      // The account's own value takes over as soon as it is read, but the shell
+      // is never the wrong direction, even for one frame.
+      (function () {
+        try {
+          var l = localStorage.getItem('notes.lang.cache');
+          if (l !== 'ar' && l !== 'en') return;
+          var e = document.documentElement;
+          e.lang = l;
+          e.dir = l === 'ar' ? 'rtl' : 'ltr';
+        } catch (_) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#2070C0">
     <link rel="manifest" href="/manifest.webmanifest">
@@ -30,8 +44,8 @@
 #notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
     </style>
-    <link rel="modulepreload" crossorigin href="/assets/index-DcgygEag.js">
-    <script type="module" crossorigin src="/assets/index-DcgygEag.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/index-BvG-r4i3.js">
+    <script type="module" crossorigin src="/assets/index-BvG-r4i3.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-Bq933um4.css">
   </head>
   <body>
