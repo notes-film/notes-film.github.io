@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نزّل تطبيق Notes · Get the Notes app</title>
+<meta name="theme-color" content="#070707">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon-64.png?v=3" sizes="32x32">
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;background:#070707;color:#f2f2f2;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic",sans-serif;line-height:1.6}
+  main{max-width:520px;margin:0 auto;padding:32px 20px 56px}
+  .wordmark{font-size:26px;font-weight:700;letter-spacing:-.02em;margin:0 0 28px}
+  .wordmark i{color:#ff3b52;font-style:normal}
+  h1{font-size:24px;line-height:1.35;margin:0 0 8px;font-weight:700}
+  p{margin:0 0 16px;color:#c9c9c9}
+  .card{border:1px solid #262626;border-radius:16px;padding:18px;margin:20px 0;background:#0d0d0f}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0;list-style:none;font-size:14px;color:#a9a9a9}
+  .meta li{border:1px solid #2a2a2a;border-radius:999px;padding:2px 10px}
+  .btn{display:block;width:100%;text-align:center;background:#2070C0;color:#fff;text-decoration:none;font-size:17px;font-weight:600;padding:15px 18px;border-radius:12px;border:0;cursor:pointer}
+  .btn:active{background:#1a5c9e}
+  .btn.secondary{background:transparent;color:#f2f2f2;border:1px solid #333;font-weight:500;font-size:15px;padding:12px 16px;margin-top:10px}
+  .hint{font-size:14px;color:#a9a9a9;margin:12px 0 0}
+  .hint b{color:#f2f2f2;font-weight:600}
+  h2{font-size:16px;margin:28px 0 8px;font-weight:600}
+  .foot{font-size:13px;color:#7c7c7c;margin-top:28px;border-top:1px solid #1e1e1e;padding-top:16px}
+  a{color:#8ab6e8}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <p class="wordmark" dir="ltr">Notes<i>.</i></p>
+
+  <div id="ar">
+    <h1>نزّل تطبيق Notes على أندرويد</h1>
+    <p>نفس الموقع بنفس الحساب، بيفتح على الشاشة الرئيسية زي أي تطبيق.</p>
+    <div class="card">
+      <ul class="meta"><li>الإصدار 1.0.0</li><li>حوالي 1.1 ميجا</li><li>أندرويد 8 أو أحدث</li></ul>
+      <a class="btn" href="/download/notes-1.0.0.apk" download>نزّل التطبيق (APK)</a>
+      <p class="hint">لما الموبايل يقول إن التثبيت من مصدر غير معروف: اختار <b>السماح من هذا المصدر</b>، وبعدها <b>تثبيت</b>.</p>
+    </div>
+    <h2>من غير تحميل خالص</h2>
+    <p>تقدر تثبّته من المتصفح على طول: افتح الموقع في Chrome، وبعدها من القائمة اختار <b>إضافة إلى الشاشة الرئيسية</b>.</p>
+    <button class="btn secondary" id="install" hidden>ثبّته من المتصفح</button>
+    <p class="foot">التطبيق مش على Google Play. النسخة دي بتتحدّث لما تنزّل الإصدار الجديد من نفس الصفحة.</p>
+  </div>
+
+  <div id="en" hidden>
+    <h1>Get the Notes app for Android</h1>
+    <p>The same site, the same account, on your home screen like any other app.</p>
+    <div class="card">
+      <ul class="meta"><li>Version 1.0.0</li><li>About 1.1 MB</li><li>Android 8 or newer</li></ul>
+      <a class="btn" href="/download/notes-1.0.0.apk" download>Download the app (APK)</a>
+      <p class="hint">When your phone says the install is from an unknown source: choose <b>Allow from this source</b>, then <b>Install</b>.</p>
+    </div>
+    <h2>Nothing to download</h2>
+    <p>You can install it straight from the browser: open the site in Chrome, then choose <b>Add to Home screen</b> from the menu.</p>
+    <button class="btn secondary" id="installEn" hidden>Install from the browser</button>
+    <p class="foot">This app is not on Google Play. A new version is installed by downloading the new release from this same page.</p>
+  </div>
+</main>
+<script>
+  (function () {
+    var lang = 'ar';
+    try { var l = localStorage.getItem('notes.lang.cache'); if (l === 'en' || l === 'ar') lang = l; } catch (e) {}
+    var ar = document.getElementById('ar'), en = document.getElementById('en');
+    if (lang === 'en') { ar.hidden = true; en.hidden = false; document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr'; }
+    var deferred = null;
+    window.addEventListener('beforeinstallprompt', function (e) {
+      e.preventDefault(); deferred = e;
+      document.getElementById('install').hidden = false;
+      document.getElementById('installEn').hidden = false;
+    });
+    function promptInstall() {
+      if (!deferred) return;
+      deferred.prompt();
+      deferred.userChoice.then(function () { deferred = null;
+        document.getElementById('install').hidden = true;
+        document.getElementById('installEn').hidden = true; });
+    }
+    document.getElementById('install').addEventListener('click', promptInstall);
+    document.getElementById('installEn').addEventListener('click', promptInstall);
+  })();
+</script>
+</body>
+</html>

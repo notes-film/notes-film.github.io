@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.notesfilm.notes",
+    "sha256_cert_fingerprints": ["66:31:C7:66:6C:06:67:E0:18:95:D0:9A:47:BF:98:93:86:89:4D:9B:E9:FF:FF:11:D0:C1:20:45:E2:26:40:0A"]
+  }
+}]
