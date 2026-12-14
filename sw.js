@@ -8,10 +8,10 @@
  * A new worker takes over immediately (skipWaiting + clients.claim) and tells the
  * open pages, which show a small update prompt or reload once.
  */
-const VERSION = 'notes-v8';
+const VERSION = 'notes-v10';
 const SHELL = '/notes-shell-' + VERSION;
 const PAGES = '/notes-pages-' + VERSION;
-const SHELL_FILES = ['/', '/manifest.webmanifest', '/pwa-192.png', '/pwa-512.png', '/pwa-maskable-192.png', '/pwa-maskable-512.png'];
+const SHELL_FILES = ['/', '/manifest.webmanifest', '/favicon-16.png?v=5', '/favicon-32.png?v=5', '/favicon-64.png?v=5', '/apple-touch-icon.png?v=5', '/notes-welcome-hero.jpg', '/official-avatar.png', '/official-cover.png', '/pwa-192.png', '/pwa-512.png', '/pwa-maskable-192.png', '/pwa-maskable-512.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
@@ -47,6 +47,19 @@ self.addEventListener('install', (event) => {
         } catch { /* a stylesheet we cannot read is not fatal */ }
       }
       await Promise.all([...new Set(fonts)].map(save));
+      // The header logo and the wordmark are PNGs the bundle names, not the page,
+      // so the first offline visit drew them as broken images. Keep every brand
+      // image the code can draw: PNG, SVG and ICO from the bundle. Posters are
+      // .jpg and stay on the runtime path, so this does not pull the catalogue.
+      const marks = [];
+      for (const url of new Set(found.filter((u) => u.endsWith('.js')))) {
+        try {
+          const res = await cache.match(url);
+          const text = res ? await res.clone().text() : '';
+          marks.push(...[...text.matchAll(/(\/assets\/[A-Za-z0-9_.-]+\.(?:png|svg|ico))/g)].map((m) => m[1]));
+        } catch { /* a bundle we cannot read is not fatal */ }
+      }
+      await Promise.all([...new Set(marks)].map(save));
     } catch { /* the shell is still cached; runtime caching fills in the rest */ }
     await self.skipWaiting();
   })());
