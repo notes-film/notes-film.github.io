@@ -1,17 +1,60 @@
 /* Notes service worker.
  *
- * The shell and pages are network-first: a deploy is picked up on the next load,
- * and the cache is only an offline fallback. Hashed /assets/* files are
- * immutable (see _headers) so they are cache-first, which is safe because a new
- * deploy names them differently.
+ * A deploy has to land on the next open. Every navigation is network-first, and
+ * the shell is fetched with a cache-busting parameter so a CDN copy of the
+ * previous build cannot answer with the old bundle names. The shell is only
+ * handed to the page once the code it names is actually there: a shell whose
+ * bundle is missing is never served, because that page can only sit on the boot
+ * loader forever.
+ *
+ * Hashed /assets/* files are immutable (see _headers), so they are cache-first,
+ * which is safe because a new deploy names them differently.
  *
  * A new worker takes over immediately (skipWaiting + clients.claim) and tells the
  * open pages, which show a small update prompt or reload once.
  */
-const VERSION = 'notes-v10';
+const VERSION = 'notes-v11';
 const SHELL = '/notes-shell-' + VERSION;
 const PAGES = '/notes-pages-' + VERSION;
 const SHELL_FILES = ['/', '/manifest.webmanifest', '/favicon-16.png?v=5', '/favicon-32.png?v=5', '/favicon-64.png?v=5', '/apple-touch-icon.png?v=5', '/notes-welcome-hero.jpg', '/official-avatar.png', '/official-cover.png', '/pwa-192.png', '/pwa-512.png', '/pwa-maskable-192.png', '/pwa-maskable-512.png'];
+
+/** The code and styles the page needs to boot, as named by the HTML itself. */
+const assetRefs = (html) => [...new Set([...html.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)].map((m) => m[1]))];
+
+/**
+ * Which of these files cannot run the page: neither cached nor on the server.
+ * With fetchMissing, the server is asked whether it has the file with a HEAD
+ * request, not a GET: the answer only has to say the file exists, and the page
+ * downloads it itself a moment later. Downloading it here would hold the HTML
+ * response back behind the whole bundle on the first load after a deploy.
+ */
+async function unavailable(refs, { fetchMissing = true } = {}) {
+  const bad = [];
+  await Promise.all(refs.map(async (url) => {
+    if (await caches.match(url, { ignoreVary: true })) return;
+    if (!fetchMissing) { bad.push(url); return; }
+    try {
+      const res = await fetch(url, { method: 'HEAD', cache: 'no-store' });
+      if (res && res.ok) return;
+    } catch { /* offline or blocked: treat it as missing */ }
+    bad.push(url);
+  }));
+  return bad;
+}
+
+/** The newest cached shell that can actually run, or null. */
+async function cachedShell() {
+  for (const name of [PAGES, SHELL]) {
+    try {
+      const cache = await caches.open(name);
+      const hit = await cache.match('/');
+      if (!hit) continue;
+      const html = await hit.clone().text();
+      if (!(await unavailable(assetRefs(html), { fetchMissing: false })).length) return hit;
+    } catch { /* try the next cache */ }
+  }
+  return null;
+}
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
@@ -27,7 +70,7 @@ self.addEventListener('install', (event) => {
     try {
       const page = await cache.match('/');
       const html = page ? await page.text() : '';
-      const found = [...html.matchAll(/(\/assets\/[^"')\s]+)/g)].map((m) => m[1]);
+      const found = assetRefs(html);
       const save = async (url) => {
         try {
           if (await cache.match(url)) return;
@@ -35,11 +78,11 @@ self.addEventListener('install', (event) => {
           if (res && res.ok) await cache.put(url, res);
         } catch { /* one missing asset must not fail the install */ }
       };
-      await Promise.all([...new Set(found)].map(save));
+      await Promise.all(found.map(save));
       // Fonts live inside the stylesheet, not the HTML, and an offline page with
       // no font still draws: they are cheap to keep and stop the console noise.
       const fonts = [];
-      for (const url of new Set(found.filter((u) => u.endsWith('.css')))) {
+      for (const url of found.filter((u) => u.endsWith('.css'))) {
         try {
           const res = await cache.match(url);
           const text = res ? await res.clone().text() : '';
@@ -52,7 +95,7 @@ self.addEventListener('install', (event) => {
       // image the code can draw: PNG, SVG and ICO from the bundle. Posters are
       // .jpg and stay on the runtime path, so this does not pull the catalogue.
       const marks = [];
-      for (const url of new Set(found.filter((u) => u.endsWith('.js')))) {
+      for (const url of found.filter((u) => u.endsWith('.js'))) {
         try {
           const res = await cache.match(url);
           const text = res ? await res.clone().text() : '';
@@ -94,19 +137,37 @@ const offlinePage = () => new Response(
   { headers: { 'Content-Type': 'text/html; charset=utf-8' }, status: 200 },
 );
 
-// A page navigation and every non-hashed file: network first, cache as fallback.
-async function networkFirst(req, cacheName) {
-  try {
-    const fresh = await fetch(req, { cache: 'no-store' });
-    if (fresh && fresh.ok) {
-      const cache = await caches.open(cacheName);
-      cache.put(req, fresh.clone()).catch(() => {});
+/**
+ * A page navigation. Network first, with the URL cache-busted so a stale CDN or
+ * proxy copy cannot answer; the reply is used only if the build it names can
+ * actually run. When the network is gone, the newest cached shell that can run
+ * is the fallback, and the offline page is the last resort: never a shell whose
+ * bundle is missing, which would leave the app on its boot loader.
+ */
+async function navigation(req) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    let fresh;
+    try {
+      const url = new URL(req.url);
+      url.searchParams.set('_sw', `${Date.now()}${attempt ? '-r' : ''}`);
+      fresh = await fetch(url.toString(), { cache: 'no-store', credentials: 'same-origin' });
+    } catch { break; }
+    if (!fresh) break;
+    const html = await fresh.clone().text();
+    const refs = assetRefs(html);
+    // A deep link is answered with the host's 404 page, which is this same shell,
+    // so the status is not the test: whether the build it names can run is.
+    if (!refs.length) return fresh;
+    const bad = await unavailable(refs);
+    if (!bad.length) {
+      const cache = await caches.open(PAGES);
+      cache.put('/', fresh.clone()).catch(() => {});
+      return fresh;
     }
-    return fresh;
-  } catch {
-    const cached = (await caches.match(req.url, { ignoreVary: true })) || (await caches.match('/'));
-    return cached || offlinePage();
+    // The shell named code the server does not have: a stale copy came back.
+    // Ask once more with a different cache-buster before settling for the cache.
   }
+  return (await cachedShell()) || offlinePage();
 }
 
 // Hashed assets never change under the same URL, so the cache can answer first.
@@ -123,6 +184,21 @@ async function cacheFirst(req) {
   return fresh;
 }
 
+// A non-hashed file (manifest, icons, poster data, stylesheet): network first,
+// cache as fallback, so a data or icon change ships with the next load.
+async function networkFirst(req, cacheName) {
+  try {
+    const fresh = await fetch(req, { cache: 'no-store' });
+    if (fresh && fresh.ok) {
+      const cache = await caches.open(cacheName);
+      cache.put(req, fresh.clone()).catch(() => {});
+    }
+    return fresh;
+  } catch {
+    return (await caches.match(req.url, { ignoreVary: true })) || Response.error();
+  }
+}
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -131,7 +207,7 @@ self.addEventListener('fetch', (event) => {
   if (url.pathname === '/sw.js') return;
 
   if (req.mode === 'navigate') {
-    event.respondWith(networkFirst(req, PAGES));
+    event.respondWith(navigation(req));
     return;
   }
 
@@ -140,8 +216,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Everything else we serve (manifest, icons, poster data) is network-first too,
-  // so an icon or data change ships with the next load.
   if (/\.(json|webmanifest|png|jpg|jpeg|webp|svg|ico|woff2?|css)$/i.test(url.pathname)) {
     event.respondWith(networkFirst(req, SHELL));
   }
