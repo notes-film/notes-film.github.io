@@ -8,7 +8,7 @@
  * A new worker takes over immediately (skipWaiting + clients.claim) and tells the
  * open pages, which show a small update prompt or reload once.
  */
-const VERSION = 'notes-v4';
+const VERSION = 'notes-v8';
 const SHELL = '/notes-shell-' + VERSION;
 const PAGES = '/notes-pages-' + VERSION;
 const SHELL_FILES = ['/', '/manifest.webmanifest', '/pwa-192.png', '/pwa-512.png', '/pwa-maskable-192.png', '/pwa-maskable-512.png'];
@@ -19,6 +19,35 @@ self.addEventListener('install', (event) => {
     await Promise.all(SHELL_FILES.map(async (url) => {
       try { const res = await fetch(url, { cache: 'reload' }); if (res && res.ok) await cache.put(url, res); } catch {}
     }));
+    // The first visit is not controlled by this worker, so its script and
+    // stylesheet never pass through the fetch handler and were never cached.
+    // Offline then served the cached page with no code to run it: the boot
+    // placeholder sat there forever. Read the page we just cached, take the
+    // build's own asset URLs out of it and cache those too.
+    try {
+      const page = await cache.match('/');
+      const html = page ? await page.text() : '';
+      const found = [...html.matchAll(/(\/assets\/[^"')\s]+)/g)].map((m) => m[1]);
+      const save = async (url) => {
+        try {
+          if (await cache.match(url)) return;
+          const res = await fetch(url, { cache: 'reload' });
+          if (res && res.ok) await cache.put(url, res);
+        } catch { /* one missing asset must not fail the install */ }
+      };
+      await Promise.all([...new Set(found)].map(save));
+      // Fonts live inside the stylesheet, not the HTML, and an offline page with
+      // no font still draws: they are cheap to keep and stop the console noise.
+      const fonts = [];
+      for (const url of new Set(found.filter((u) => u.endsWith('.css')))) {
+        try {
+          const res = await cache.match(url);
+          const text = res ? await res.clone().text() : '';
+          fonts.push(...[...text.matchAll(/(\/assets\/[^"')\s]+\.(?:woff2?|ttf|otf|png|svg))/g)].map((m) => m[1]));
+        } catch { /* a stylesheet we cannot read is not fatal */ }
+      }
+      await Promise.all([...new Set(fonts)].map(save));
+    } catch { /* the shell is still cached; runtime caching fills in the rest */ }
     await self.skipWaiting();
   })());
 });
@@ -38,8 +67,17 @@ self.addEventListener('message', (event) => {
   if (event.data && event.data.type === 'notes:skip-waiting') self.skipWaiting();
 });
 
+// The one page this worker draws itself. It is the site's only English screen
+// that is not React, so it says the same thing in the site's own words and
+// offers the one action that helps.
 const offlinePage = () => new Response(
-  '<!doctype html><meta charset="utf-8"><title>Notes</title><body style="background:#070707;color:#fff;font-family:system-ui;padding:24px">مفيش اتصال بالإنترنت.</body>',
+  `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">` +
+  `<title>Notes</title><body style="margin:0;background:#070707;color:#f2f4f6;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif">` +
+  `<main style="max-width:420px;margin:0 auto;padding:48px 22px">` +
+  `<h1 style="font-size:1.4rem;margin:0 0 10px">You're offline</h1>` +
+  `<p style="color:#9fb0c0;margin:0 0 18px">Notes needs the network for this page. Your diary and lists are safe; they open again as soon as you're back.</p>` +
+  `<button onclick="location.reload()" style="min-height:46px;padding:0 18px;border-radius:10px;border:1px solid #33414f;background:#1b2530;color:#f2f4f6;font:inherit">Try again</button>` +
+  `</main></body>`,
   { headers: { 'Content-Type': 'text/html; charset=utf-8' }, status: 200 },
 );
 
@@ -53,14 +91,16 @@ async function networkFirst(req, cacheName) {
     }
     return fresh;
   } catch {
-    const cached = (await caches.match(req)) || (await caches.match('/'));
+    const cached = (await caches.match(req.url, { ignoreVary: true })) || (await caches.match('/'));
     return cached || offlinePage();
   }
 }
 
 // Hashed assets never change under the same URL, so the cache can answer first.
 async function cacheFirst(req) {
-  const cached = await caches.match(req);
+  // Match on the URL, not the Request: a reload or a module script can arrive with
+  // cache/Vary semantics that make Request matching miss a copy we know is there.
+  const cached = await caches.match(req.url, { ignoreVary: true });
   if (cached) return cached;
   const fresh = await fetch(req);
   if (fresh && fresh.ok) {
