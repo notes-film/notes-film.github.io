@@ -13,10 +13,10 @@
  * A new worker takes over immediately (skipWaiting + clients.claim) and tells the
  * open pages, which show a small update prompt or reload once.
  */
-const VERSION = 'notes-v11';
+const VERSION = 'notes-v12';
 const SHELL = '/notes-shell-' + VERSION;
 const PAGES = '/notes-pages-' + VERSION;
-const SHELL_FILES = ['/', '/manifest.webmanifest', '/favicon-16.png?v=5', '/favicon-32.png?v=5', '/favicon-64.png?v=5', '/apple-touch-icon.png?v=5', '/notes-welcome-hero.jpg', '/official-avatar.png', '/official-cover.png', '/pwa-192.png', '/pwa-512.png', '/pwa-maskable-192.png', '/pwa-maskable-512.png'];
+const SHELL_FILES = ['/', '/manifest.webmanifest', '/favicon-16.png?v=5', '/favicon-32.png?v=5', '/favicon-64.png?v=5', '/apple-touch-icon.png?v=5', '/official-avatar.png', '/official-cover.png', '/pwa-192.png', '/pwa-512.png', '/pwa-maskable-192.png', '/pwa-maskable-512.png'];
 
 /** The code and styles the page needs to boot, as named by the HTML itself. */
 const assetRefs = (html) => [...new Set([...html.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)].map((m) => m[1]))];
