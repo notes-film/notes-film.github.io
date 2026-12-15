@@ -1,10 +1,10 @@
 {
   "id": "/",
-  "name": "Notes",
-  "short_name": "Notes",
+  "name": "Notes Book",
+  "short_name": "Notes Book",
   "lang": "en",
   "dir": "ltr",
-  "description": "Notes is a film diary: log what you watch, rate it and keep your lists in one place.",
+  "description": "Notes Book is a film diary: log what you watch, rate it and keep your lists in one place.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

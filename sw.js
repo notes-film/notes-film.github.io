@@ -1,4 +1,4 @@
-/* Notes service worker.
+/* Notes Book service worker.
  *
  * A deploy has to land on the next open. Every navigation is network-first, and
  * the shell is fetched with a cache-busting parameter so a CDN copy of the
@@ -13,7 +13,7 @@
  * A new worker takes over immediately (skipWaiting + clients.claim) and tells the
  * open pages, which show a small update prompt or reload once.
  */
-const VERSION = 'notes-v12';
+const VERSION = 'notes-v13';
 const SHELL = '/notes-shell-' + VERSION;
 const PAGES = '/notes-pages-' + VERSION;
 const SHELL_FILES = ['/', '/manifest.webmanifest', '/favicon-16.png?v=5', '/favicon-32.png?v=5', '/favicon-64.png?v=5', '/apple-touch-icon.png?v=5', '/official-avatar.png', '/official-cover.png', '/pwa-192.png', '/pwa-512.png', '/pwa-maskable-192.png', '/pwa-maskable-512.png'];
@@ -128,10 +128,10 @@ self.addEventListener('message', (event) => {
 // offers the one action that helps.
 const offlinePage = () => new Response(
   `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">` +
-  `<title>Notes</title><body style="margin:0;background:#070707;color:#f2f4f6;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif">` +
+  `<title>Notes Book</title><body style="margin:0;background:#070707;color:#f2f4f6;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif">` +
   `<main style="max-width:420px;margin:0 auto;padding:48px 22px">` +
   `<h1 style="font-size:1.4rem;margin:0 0 10px">You're offline</h1>` +
-  `<p style="color:#9fb0c0;margin:0 0 18px">Notes needs the network for this page. Your diary and lists are safe; they open again as soon as you're back.</p>` +
+  `<p style="color:#9fb0c0;margin:0 0 18px">Notes Book needs the network for this page. Your diary and lists are safe; they open again as soon as you're back.</p>` +
   `<button onclick="location.reload()" style="min-height:46px;padding:0 18px;border-radius:10px;border:1px solid #33414f;background:#1b2530;color:#f2f4f6;font:inherit">Try again</button>` +
   `</main></body>`,
   { headers: { 'Content-Type': 'text/html; charset=utf-8' }, status: 200 },
