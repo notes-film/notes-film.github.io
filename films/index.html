@@ -17,6 +17,11 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
+    <!-- The first account request pays DNS, TLS and the API gateway's cold
+         start. Warming the connection while the page is still parsing takes
+         that off the sign-in path, which is where a cold load was slowest. -->
+    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
+    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=6" sizes="16x16 32x32 48x48 64x64">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=6">
@@ -53,9 +58,9 @@
 #notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
     </style>
-    <link rel="modulepreload" crossorigin href="/assets/index-ki-S6IGR.js">
-    <script type="module" crossorigin src="/assets/index-ki-S6IGR.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-X4R5I19W.css">
+    <link rel="modulepreload" crossorigin href="/assets/index-BtAuIdMm.js">
+    <script type="module" crossorigin src="/assets/index-BtAuIdMm.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B6u7BS8D.css">
   </head>
   <body>
     <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
