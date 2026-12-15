@@ -13,7 +13,7 @@
  * A new worker takes over immediately (skipWaiting + clients.claim) and tells the
  * open pages, which show a small update prompt or reload once.
  */
-const VERSION = 'notes-v13';
+const VERSION = 'notes-v14';
 const SHELL = '/notes-shell-' + VERSION;
 const PAGES = '/notes-pages-' + VERSION;
 const SHELL_FILES = ['/', '/manifest.webmanifest', '/favicon-16.png?v=5', '/favicon-32.png?v=5', '/favicon-64.png?v=5', '/apple-touch-icon.png?v=5', '/official-avatar.png', '/official-cover.png', '/pwa-192.png', '/pwa-512.png', '/pwa-maskable-192.png', '/pwa-maskable-512.png'];
