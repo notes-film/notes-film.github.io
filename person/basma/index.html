@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <script>
+      // The site is English only. The shell is declared left to right here so a
+      // stored Arabic preference from before cannot repaint it, not even for a
+      // frame.
+      (function () {
+        try {
+          var e = document.documentElement;
+          e.lang = 'en';
+          e.dir = 'ltr';
+          localStorage.removeItem('notes.lang.cache');
+        } catch (_) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0B121B">
+    <!-- The first account request pays DNS, TLS and the API gateway's cold
+         start. Warming the connection while the page is still parsing takes
+         that off the sign-in path, which is where a cold load was slowest. -->
+    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
+    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/favicon.ico?v=6" sizes="16x16 32x32 48x48 64x64">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=6">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=6">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Notes Book">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Notes Book | Basma</title>
+<meta name="description" content="Basma: the 26 films they appear in on Notes Book, with cast, year and details.">
+<meta name="robots" content="index,follow">
+<meta property="og:site_name" content="Notes Book">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Notes Book | Basma">
+<meta property="og:description" content="Basma: the 26 films they appear in on Notes Book, with cast, year and details.">
+<meta name="twitter:title" content="Notes Book | Basma">
+<meta name="twitter:description" content="Basma: the 26 films they appear in on Notes Book, with cast, year and details.">
+<link rel="canonical" href="https://notes-film.github.io/person/basma/">
+<meta property="og:url" content="https://notes-film.github.io/person/basma/">
+<meta property="og:image" content="https://notes-film.github.io/share-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Notes Book | Basma">
+<meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
+#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
+#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
+#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
+#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
+    </style>
+    <link rel="modulepreload" crossorigin href="/assets/index-CmP20tly.js">
+    <script type="module" crossorigin src="/assets/index-CmP20tly.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-3IQe_oNA.css">
+  </head>
+  <body>
+    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
+    <script>
+      // A confirmation link lands on this site with the result in the address
+      // hash, and the app's auth client consumes that hash as soon as it loads.
+      // Keep a copy first so the site can say what happened - confirmed, or the
+      // link was already used - instead of silently dropping the person into a
+      // page with no explanation.
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
+  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Basma</bdi></h1><p>26 films in the Notes Book catalogue.</p><ul><li><a href="/film/the-city-1999"><bdi>The City (1999)</bdi></a></li><li><a href="/film/shorom-borom-2001"><bdi>Shorom Borom (2001)</bdi></a></li><li><a href="/film/the-headmaster-2000"><bdi>The Headmaster (2000)</bdi></a></li><li><a href="/film/the-ostrich-and-the-peacock-2002"><bdi>The Ostrich and the Peacock (2002)</bdi></a></li><li><a href="/film/like-that-in-zamalek-2002"><bdi>Like That in Zamalek (2002)</bdi></a></li><li><a href="/film/from-first-sight-2004"><bdi>From First Sight (2004)</bdi></a></li><li><a href="/film/kareem-s-women-2005"><bdi>Kareem&#39;s Women (2005)</bdi></a></li><li><a href="/film/ouija-2006"><bdi>Ouija (2006)</bdi></a></li><li><a href="/film/the-night-baghdad-fell-2005"><bdi>The Night Baghdad Fell (2005)</bdi></a></li><li><a href="/film/game-of-love-2006"><bdi>Game of love (2006)</bdi></a></li><li><a href="/film/account-statement-2007"><bdi>Account Statement (2007)</bdi></a></li><li><a href="/film/one-of-the-people-2006"><bdi>One of the People (2006)</bdi></a></li><li><a href="/film/it-s-hopeless-2008"><bdi>It&#39;s Hopeless (2008)</bdi></a></li><li><a href="/film/on-a-day-like-today-2008"><bdi>On A Day Like Today (2008)</bdi></a></li><li><a href="/film/the-dove-hunter-2009"><bdi>The Dove Hunter (2009)</bdi></a></li><li><a href="/film/the-traveller-2009"><bdi>The Traveller (2009)</bdi></a></li><li><a href="/film/messages-from-the-sea-2010"><bdi>Messages from the Sea (2010)</bdi></a></li><li><a href="/film/a-whole-one-2011"><bdi>A Whole One (2011)</bdi></a></li><li><a href="/film/exterior-night-2018"><bdi>Exterior/Night (2018)</bdi></a></li><li><a href="/film/certified-mail-2019"><bdi>Certified Mail (2019)</bdi></a></li><li><a href="/film/new-year-s-eve-2020"><bdi>New Year&#39;s Eve (2020)</bdi></a></li><li><a href="/film/mako-2021"><bdi>Mako (2021)</bdi></a></li><li><a href="/film/national-day-of-mourning-in-mexico-2022"><bdi>National Day of Mourning in Mexico (2022)</bdi></a></li><li><a href="/film/awlad-hareem-karim-2023"><bdi>Awlad Hareem Karim (2023)</bdi></a></li><li><a href="/film/the-end-of-the-line-2024"><bdi>The End of The Line (2024)</bdi></a></li><li><a href="/film/seeking-haven-for-mr-rambo-2025"><bdi>Seeking Haven for Mr. Rambo (2025)</bdi></a></li></ul></section></noscript>
+</body>
+</html>

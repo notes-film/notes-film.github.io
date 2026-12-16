@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <script>
+      // The site is English only. The shell is declared left to right here so a
+      // stored Arabic preference from before cannot repaint it, not even for a
+      // frame.
+      (function () {
+        try {
+          var e = document.documentElement;
+          e.lang = 'en';
+          e.dir = 'ltr';
+          localStorage.removeItem('notes.lang.cache');
+        } catch (_) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0B121B">
+    <!-- The first account request pays DNS, TLS and the API gateway's cold
+         start. Warming the connection while the page is still parsing takes
+         that off the sign-in path, which is where a cold load was slowest. -->
+    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
+    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/favicon.ico?v=6" sizes="16x16 32x32 48x48 64x64">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=6">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=6">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Notes Book">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Notes Book | Mohamed Reda</title>
+<meta name="description" content="Mohamed Reda: the 124 films they appear in on Notes Book, with cast, year and details.">
+<meta name="robots" content="index,follow">
+<meta property="og:site_name" content="Notes Book">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Notes Book | Mohamed Reda">
+<meta property="og:description" content="Mohamed Reda: the 124 films they appear in on Notes Book, with cast, year and details.">
+<meta name="twitter:title" content="Notes Book | Mohamed Reda">
+<meta name="twitter:description" content="Mohamed Reda: the 124 films they appear in on Notes Book, with cast, year and details.">
+<link rel="canonical" href="https://notes-film.github.io/person/mohamed-reda/">
+<meta property="og:url" content="https://notes-film.github.io/person/mohamed-reda/">
+<meta property="og:image" content="https://notes-film.github.io/share-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Notes Book | Mohamed Reda">
+<meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
+#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
+#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
+#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
+#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
+    </style>
+    <link rel="modulepreload" crossorigin href="/assets/index-CmP20tly.js">
+    <script type="module" crossorigin src="/assets/index-CmP20tly.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-3IQe_oNA.css">
+  </head>
+  <body>
+    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
+    <script>
+      // A confirmation link lands on this site with the result in the address
+      // hash, and the app's auth client consumes that hash as soon as it loads.
+      // Keep a copy first so the site can say what happened - confirmed, or the
+      // link was already used - instead of silently dropping the person into a
+      // page with no explanation.
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
+  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Mohamed Reda</bdi></h1><p>124 films in the Notes Book catalogue.</p><ul><li><a href="/film/the-princess-of-dreams-1945"><bdi>The Princess Of Dreams (1945)</bdi></a></li><li><a href="/film/banat-hawaa-1954"><bdi>Banat Hawaa (1954)</bdi></a></li><li><a href="/film/they-made-me-a-criminal-1954"><bdi>They Made Me a Criminal (1954)</bdi></a></li><li><a href="/film/film-1957"><bdi>الناس اللي تحت (1957)</bdi></a></li><li><a href="/film/the-thug-1957"><bdi>The Thug (1957)</bdi></a></li><li><a href="/film/souq-el-selah-1960"><bdi>Souq El Selah (1960)</bdi></a></li><li><a href="/film/for-my-love-1959"><bdi>For My Love (1959)</bdi></a></li><li><a href="/film/abu-ahmad-1960"><bdi>Abu Ahmad (1960)</bdi></a></li><li><a href="/film/wa-ead-al-hob-1960"><bdi>Wa Ead Al Hob (1960)</bdi></a></li><li><a href="/film/i-am-justice-1961"><bdi>I Am Justice (1961)</bdi></a></li><li><a href="/film/abu-al-layl-1960"><bdi>Abu Al-layl (1960)</bdi></a></li><li><a href="/film/zizit-1961"><bdi>Zizit (1961)</bdi></a></li><li><a href="/film/film-1962-4"><bdi>الاستعباد (1962)</bdi></a></li><li><a href="/film/film-1962-7"><bdi>أنا الهارب (1962)</bdi></a></li><li><a href="/film/akher-forsa-1962"><bdi>Akher Forsa (1962)</bdi></a></li><li><a href="/film/film-1963-4"><bdi>مطرب العواطف (1963)</bdi></a></li><li><a href="/film/the-laughing-crime-1963"><bdi>The Laughing Crime (1963)</bdi></a></li><li><a href="/film/a-wife-is-needed-immediately-1964"><bdi>A wife is needed immediately (1964)</bdi></a></li><li><a href="/film/the-game-of-love-and-marriage-1964"><bdi>The Game of Love and Marriage (1964)</bdi></a></li><li><a href="/film/first-love-1964"><bdi>First Love (1964)</bdi></a></li><li><a href="/film/akher-shakawa-1964"><bdi>Akher Shakawa (1964)</bdi></a></li><li><a href="/film/heya-wil-regal-1965"><bdi>Heya Wil Regal (1965)</bdi></a></li><li><a href="/film/al-modeer-al-fanni-1965"><bdi>Al-modeer Al-Fanni (1965)</bdi></a></li><li><a href="/film/love-for-everyone-1965"><bdi>Love for Everyone (1965)</bdi></a></li><li><a href="/film/el-mughammerun-el-talata-1965"><bdi>El mughammerun el talata (1965)</bdi></a></li><li><a href="/film/khan-el-khalili-1966"><bdi>Khan El-Khalili (1966)</bdi></a></li><li><a href="/film/al-saqayen-lane-1966"><bdi>Al Saqayen Lane (1966)</bdi></a></li><li><a href="/film/three-thieves-1966"><bdi>Three Thieves (1966)</bdi></a></li><li><a href="/film/nemra-etneen-yeksab-1966"><bdi>Nemra Etneen Yeksab (1966)</bdi></a></li><li><a href="/film/30-days-in-prison-1966"><bdi>30 Days in Prison (1966)</bdi></a></li><li><a href="/film/idol-of-the-masses-1967"><bdi>Idol of the Masses (1967)</bdi></a></li><li><a href="/film/the-beggars-strike-1967"><bdi>The Beggars&#39; Strike (1967)</bdi></a></li><li><a href="/film/el-ragel-da-hayganeni-1967"><bdi>El Ragel Da Hayganeni (1967)</bdi></a></li><li><a href="/film/days-of-love-1968"><bdi>Days Of Love (1968)</bdi></a></li><li><a href="/film/the-tale-of-three-girls-1968"><bdi>The Tale of Three Girls (1968)</bdi></a></li><li><a href="/film/sweet-and-naughty-1968"><bdi>Sweet and Naughty (1968)</bdi></a></li><li><a href="/film/eve-and-the-monkey-1968"><bdi>Eve and the monkey (1968)</bdi></a></li><li><a href="/film/case-68-1968"><bdi>Case 68 (1968)</bdi></a></li><li><a href="/film/the-bravest-man-in-the-world-1968"><bdi>The Bravest Man in the World (1968)</bdi></a></li><li><a href="/film/marriage-on-the-modern-way-1968"><bdi>Marriage on the Modern Way (1968)</bdi></a></li><li><a href="/film/the-terror-1969"><bdi>The Terror (1969)</bdi></a></li><li><a href="/film/el-ataba-gazaz-1969"><bdi>El Ataba Gazaz (1969)</bdi></a></li><li><a href="/film/wife-of-five-men-1970"><bdi>Wife of five men (1970)</bdi></a></li><li><a href="/film/serial-killer-of-women-1970"><bdi>Serial Killer of Women (1970)</bdi></a></li><li><a href="/film/reda-bond-1970"><bdi>Reda Bond (1970)</bdi></a></li><li><a href="/film/el-haramy-1969"><bdi>El Haramy (1969)</bdi></a></li><li><a href="/film/you-killed-my-father-1970"><bdi>You killed my father (1970)</bdi></a></li><li><a href="/film/shaqa-mafrousha-1970"><bdi>Shaqa Mafrousha (1970)</bdi></a></li><li><a href="/film/film-1971"><bdi>البيوت اسرار (1971)</bdi></a></li><li><a href="/film/shayatteen-el-bahr-1972"><bdi>Shayatteen El-bahr (1972)</bdi></a></li><li><a href="/film/housing-crisis-1972"><bdi>Housing crisis (1972)</bdi></a></li><li><a href="/film/film-1972-3"><bdi>الغضب (1972)</bdi></a></li><li><a href="/film/from-home-to-school-1972"><bdi>From home to school (1972)</bdi></a></li><li><a href="/film/film-1972"><bdi>عماشه فى الأدغال (1972)</bdi></a></li><li><a href="/film/mesk-and-anbar-1973"><bdi>Mesk and Anbar (1973)</bdi></a></li><li><a href="/film/searching-for-a-scandal-1973"><bdi>Searching for a Scandal (1973)</bdi></a></li><li><a href="/film/al-aseel-1973"><bdi>Al Aseel (1973)</bdi></a></li><li><a href="/film/al-aneed-1973"><bdi>Al-Aneed (1973)</bdi></a></li><li><a href="/film/group-of-teeneagers-1973"><bdi>Group of Teeneagers (1973)</bdi></a></li><li><a href="/film/3-1973"><bdi>3 فتيات مراهقات (1973)</bdi></a></li></ul></section></noscript>
+</body>
+</html>

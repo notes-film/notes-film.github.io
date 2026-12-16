@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <script>
+      // The site is English only. The shell is declared left to right here so a
+      // stored Arabic preference from before cannot repaint it, not even for a
+      // frame.
+      (function () {
+        try {
+          var e = document.documentElement;
+          e.lang = 'en';
+          e.dir = 'ltr';
+          localStorage.removeItem('notes.lang.cache');
+        } catch (_) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0B121B">
+    <!-- The first account request pays DNS, TLS and the API gateway's cold
+         start. Warming the connection while the page is still parsing takes
+         that off the sign-in path, which is where a cold load was slowest. -->
+    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
+    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/favicon.ico?v=6" sizes="16x16 32x32 48x48 64x64">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=6">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=6">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Notes Book">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Notes Book | Best Times (2004)</title>
+<meta name="description" content="Ahla el-Awqat (The Best of Times) tells the story of a successful middle-aged woman (Salma, played by Hanan Tork) who is left to live with her step father after a not-so-tragic…">
+<meta name="robots" content="index,follow">
+<meta property="og:site_name" content="Notes Book">
+<meta property="og:type" content="video.movie">
+<meta property="og:title" content="Notes Book | Best Times (2004)">
+<meta property="og:description" content="Ahla el-Awqat (The Best of Times) tells the story of a successful middle-aged woman (Salma, played by Hanan Tork) who is left to live with her step father after a not-so-tragic…">
+<meta name="twitter:title" content="Notes Book | Best Times (2004)">
+<meta name="twitter:description" content="Ahla el-Awqat (The Best of Times) tells the story of a successful middle-aged woman (Salma, played by Hanan Tork) who is left to live with her step father after a not-so-tragic…">
+<link rel="canonical" href="https://notes-film.github.io/film/best-times-2004/">
+<meta property="og:url" content="https://notes-film.github.io/film/best-times-2004/">
+<meta property="og:image" content="https://notes-film.github.io/share-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Notes Book | Best Times (2004)">
+<meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json" id="notes-jsonld">{"@context":"https://schema.org","@type":"Movie","name":"Best Times","url":"https://notes-film.github.io/film/best-times-2004/","description":"Ahla el-Awqat (The Best of Times) tells the story of a successful middle-aged woman (Salma, played by Hanan Tork) who is left to live with her step father after a not-so-tragic…","image":"https://notes-film.github.io/share-image.png","datePublished":"2004","alternateName":"أحلى الأوقات","duration":"PT113M","director":[{"@type":"Person","name":"Hala Khalil"}],"actor":[{"@type":"Person","name":"Hanan Turk"},{"@type":"Person","name":"Hend Sabry"},{"@type":"Person","name":"Menna Shalabi"},{"@type":"Person","name":"Samy El Adl"},{"@type":"Person","name":"Amr Waked"},{"@type":"Person","name":"Khaled Saleh"},{"@type":"Person","name":"Hasan Hosny"},{"@type":"Person","name":"Ahmed Kamal"}],"genre":["drama"]}</script>
+
+    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
+#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
+#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
+#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
+#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
+    </style>
+    <link rel="modulepreload" crossorigin href="/assets/index-CmP20tly.js">
+    <script type="module" crossorigin src="/assets/index-CmP20tly.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-3IQe_oNA.css">
+  </head>
+  <body>
+    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
+    <script>
+      // A confirmation link lands on this site with the result in the address
+      // hash, and the app's auth client consumes that hash as soon as it loads.
+      // Keep a copy first so the site can say what happened - confirmed, or the
+      // link was already used - instead of silently dropping the person into a
+      // page with no explanation.
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
+  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><article><a href="/films">Film catalogue</a><h1><bdi>Best Times (2004)</bdi></h1><p>أحلى الأوقات</p><p dir="auto">مأساة شخصية تقرب امرأة من مجموعة من الأصدقاء الموثوقين في هذه الدراما المستقلة. سلمى (حنان ترك) امرأة في منتصف العمر حققت النجاح في مهنتها لكنها لا تزال تبحث عن الرضا في حياتها الشخصية. بعد وفاة والدتها بشكل غير متوقع، تدخل سلمى في حالة من الفوضى العاطفية، وبينما يحاول زوج والدتها (سامي العدل) مساعدتها من خلال السماح لها بالانتقال إلى منزله، لا يبدو أن هناك ما يجعلها تشعر بالتحسن. في أحد الأيام، تتلقى سلمى أول سلسلة من الهدايا والرسائل المجهولة المصدر من شخص يبدو أنه يعرفها، على الرغم من أنها لا تملك أي فكرة عن هويته. بينما تفرز سلمى مجموعة من المعجبين الذكور على أمل الكشف عن هوية المتبرع الجديد لها، تجتمع مجددًا مع صديقتين مقربين من أيامها في المدرسة، يسرية (هند صبري) ودوحة (منة شلبي)، اللتين تتعاطفان معها يتشاركون أحداث حياتهم الصعبة. أحلى الأوقات (المعروف أيضًا باسم أفضل الأوقات) هو أول فيلم طويل للكاتبة والمخرجة هالة خليل، وتم عرضه كجزء من مهرجان سان فرانسيسكو للسينما العربية عام 2005.</p><p>Director: <bdi>Hala Khalil</bdi></p><a href="/sign-in">Sign in to rate this film</a></article></noscript>
+</body>
+</html>

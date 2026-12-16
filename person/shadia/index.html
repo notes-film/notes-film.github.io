@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <script>
+      // The site is English only. The shell is declared left to right here so a
+      // stored Arabic preference from before cannot repaint it, not even for a
+      // frame.
+      (function () {
+        try {
+          var e = document.documentElement;
+          e.lang = 'en';
+          e.dir = 'ltr';
+          localStorage.removeItem('notes.lang.cache');
+        } catch (_) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0B121B">
+    <!-- The first account request pays DNS, TLS and the API gateway's cold
+         start. Warming the connection while the page is still parsing takes
+         that off the sign-in path, which is where a cold load was slowest. -->
+    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
+    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/favicon.ico?v=6" sizes="16x16 32x32 48x48 64x64">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=6">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=6">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Notes Book">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Notes Book | Shadia</title>
+<meta name="description" content="Shadia: the 108 films they appear in on Notes Book, with cast, year and details.">
+<meta name="robots" content="index,follow">
+<meta property="og:site_name" content="Notes Book">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Notes Book | Shadia">
+<meta property="og:description" content="Shadia: the 108 films they appear in on Notes Book, with cast, year and details.">
+<meta name="twitter:title" content="Notes Book | Shadia">
+<meta name="twitter:description" content="Shadia: the 108 films they appear in on Notes Book, with cast, year and details.">
+<link rel="canonical" href="https://notes-film.github.io/person/shadia/">
+<meta property="og:url" content="https://notes-film.github.io/person/shadia/">
+<meta property="og:image" content="https://notes-film.github.io/share-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Notes Book | Shadia">
+<meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
+#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
+#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
+#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
+#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
+    </style>
+    <link rel="modulepreload" crossorigin href="/assets/index-CmP20tly.js">
+    <script type="module" crossorigin src="/assets/index-CmP20tly.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-3IQe_oNA.css">
+  </head>
+  <body>
+    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
+    <script>
+      // A confirmation link lands on this site with the result in the address
+      // hash, and the app's auth client consumes that hash as soon as it loads.
+      // Keep a copy first so the site can say what happened - confirmed, or the
+      // link was already used - instead of silently dropping the person into a
+      // page with no explanation.
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
+  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Shadia</bdi></h1><p>108 films in the Notes Book catalogue.</p><ul><li><a href="/film/the-mind-is-on-a-vacation-1947"><bdi>The Mind is on a Vacation (1947)</bdi></a></li><li><a href="/film/dove-of-peace-1947"><bdi>Dove of peace (1947)</bdi></a></li><li><a href="/film/heaven-s-justice-1948"><bdi>Heaven&#39;s Justice (1948)</bdi></a></li><li><a href="/film/soul-and-body-1948"><bdi>Soul and body (1948)</bdi></a></li><li><a href="/film/kalam-el-nas-1949"><bdi>Kalam El Nas (1949)</bdi></a></li><li><a href="/film/nadia-1949"><bdi>Nadia (1949)</bdi></a></li><li><a href="/film/owner-of-few-piasters-1949"><bdi>Owner of Few Piasters (1949)</bdi></a></li><li><a href="/film/eid-night-1949"><bdi>Eid Night (1949)</bdi></a></li><li><a href="/film/maalesh-ya-zahar-1950"><bdi>Maalesh Ya Zahar (1950)</bdi></a></li><li><a href="/film/saa-la-qalbak-1950"><bdi>Saa La Qalbak (1950)</bdi></a></li><li><a href="/film/el-batal-1950"><bdi>El-Batal (1950)</bdi></a></li><li><a href="/film/zalamoni-el-nas-1950"><bdi>Zalamoni El Nas (1950)</bdi></a></li><li><a href="/film/ayyam-chababi-1950"><bdi>Ayyam Chababi (1950)</bdi></a></li><li><a href="/film/lailet-el-henna-1951"><bdi>Lailet El Henna (1951)</bdi></a></li><li><a href="/film/el-sab-a-afandi-1951"><bdi>El Sab&#39;a Afandi (1951)</bdi></a></li><li><a href="/film/samaeat-al-telefone-1951"><bdi>Samaeat Al-Telefone (1951)</bdi></a></li><li><a href="/film/mashghul-bghyriun-1951"><bdi>mashghul bghyriun (1951)</bdi></a></li><li><a href="/film/the-7th-wife-1950"><bdi>The 7th Wife (1950)</bdi></a></li><li><a href="/film/fil-hawa-sawa-1951"><bdi>Fil Hawa Sawa (1951)</bdi></a></li><li><a href="/film/film-1951-5"><bdi>القافلة تسير (1951)</bdi></a></li><li><a href="/film/my-children-1951"><bdi>My Children (1951)</bdi></a></li><li><a href="/film/assifa-alal-rabi-1951"><bdi>Assifa alal rabi (1951)</bdi></a></li><li><a href="/film/film-1951-6"><bdi>أشكى لمين (1951)</bdi></a></li><li><a href="/film/my-mother-in-law-is-an-atomic-bomb-1951"><bdi>My Mother in Law is an Atomic Bomb (1951)</bdi></a></li><li><a href="/film/al-sabr-gameel-1951"><bdi>Al Sabr Gameel (1951)</bdi></a></li><li><a href="/film/qattr-el-nada-1951"><bdi>Qattr El-Nada (1951)</bdi></a></li><li><a href="/film/killer-mother-1952"><bdi>killer mother (1952)</bdi></a></li><li><a href="/film/beit-el-nattash-1952"><bdi>Beit el nattash (1952)</bdi></a></li><li><a href="/film/ghadab-el-waledain-1952"><bdi>Ghadab El Waledain (1952)</bdi></a></li><li><a href="/film/love-has-no-cure-1952"><bdi>Love Has No Cure (1952)</bdi></a></li><li><a href="/film/al-donya-helwa-1951"><bdi>Al Donya Helwa (1951)</bdi></a></li><li><a href="/film/amal-1952"><bdi>Amal (1952)</bdi></a></li><li><a href="/film/bnt-alshshati-1952"><bdi>Bnt alshshati (1952)</bdi></a></li><li><a href="/film/qadam-al-kheir-1952"><bdi>Qadam Al Kheir (1952)</bdi></a></li><li><a href="/film/hayati-inta-1952"><bdi>Hayati Inta (1952)</bdi></a></li><li><a href="/film/qalil-al-bakht-1952"><bdi>Qalil Al-Bakht (1952)</bdi></a></li><li><a href="/film/zalamt-rohy-1952"><bdi>Zalamt Rohy (1952)</bdi></a></li><li><a href="/film/ghaltet-ab-1952"><bdi>Ghaltet Ab (1952)</bdi></a></li><li><a href="/film/film-1953"><bdi>بين قلبين (1953)</bdi></a></li><li><a href="/film/your-luck-this-week-1953"><bdi>Your luck this week (1953)</bdi></a></li><li><a href="/film/down-with-colonialism-1952"><bdi>Down with Colonialism! (1952)</bdi></a></li><li><a href="/film/ana-wi-habibi-1953"><bdi>Ana Wi Habibi (1953)</bdi></a></li><li><a href="/film/esh-hado-ya-nas-1953"><bdi>Esh Hado Ya Nas (1953)</bdi></a></li><li><a href="/film/kalimat-el-hak-1953"><bdi>Kalimat el hak (1953)</bdi></a></li><li><a href="/film/lisanuk-hisanak-1953"><bdi>Lisanuk Hisanak (1953)</bdi></a></li><li><a href="/film/the-bread-seller-1953"><bdi>The Bread Seller (1953)</bdi></a></li><li><a href="/film/film-1953-7"><bdi>ماليش حد (1953)</bdi></a></li><li><a href="/film/appointment-with-life-1953"><bdi>Appointment with Life (1953)</bdi></a></li><li><a href="/film/the-honorable-thief-1953"><bdi>The honorable thief (1953)</bdi></a></li><li><a href="/film/akwa-min-el-hub-1954"><bdi>Akwa Min El Hub (1954)</bdi></a></li><li><a href="/film/the-adventures-of-ismail-yassine-1954"><bdi>The Adventures of Ismail Yassine (1954)</bdi></a></li><li><a href="/film/i-am-love-1954"><bdi>I Am Love (1954)</bdi></a></li><li><a href="/film/banat-hawaa-1954"><bdi>Banat Hawaa (1954)</bdi></a></li><li><a href="/film/laila-min-omri-1954"><bdi>Laila Min Omri (1954)</bdi></a></li><li><a href="/film/sharaf-albint-1954"><bdi>sharaf albint (1954)</bdi></a></li><li><a href="/film/el-zolm-haraam-1954"><bdi>El-Zolm Haraam (1954)</bdi></a></li><li><a href="/film/iilhiquni-bialmadhun-1954"><bdi>&#39;Iilhiquni bialmadhun (1954)</bdi></a></li><li><a href="/film/girl-next-door-1954"><bdi>Girl next door (1954)</bdi></a></li><li><a href="/film/awaeaa-tafakar-1954"><bdi>Awaeaa tafakar (1954)</bdi></a></li><li><a href="/film/women-cant-lie-1954"><bdi>Women Can’t Lie (1954)</bdi></a></li></ul></section></noscript>
+</body>
+</html>
