@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <script>
+      // The document's own lang and dir are the default frame. This used to also
+      // delete notes.lang.cache to force it, which silently threw away the
+      // language a reader had chosen in settings - the key is the reader's, not
+      // the shell's, so it is only ever read here.
+      (function () {
+        try {
+          var e = document.documentElement;
+          e.lang = e.lang || 'en';
+          e.dir = e.dir || 'ltr';
+        } catch (_) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0B121B">
+    <!-- The first account request pays DNS, TLS and the API gateway's cold
+         start. Warming the connection while the page is still parsing takes
+         that off the sign-in path, which is where a cold load was slowest. -->
+    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
+    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/favicon.ico?v=6" sizes="16x16 32x32 48x48 64x64">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=6">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=6">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Notes Book">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Notes Book | Will Ferrell</title>
+<meta name="description" content="Will Ferrell: the 42 films they appear in on Notes Book, with cast, year and details.">
+<meta name="robots" content="index,follow">
+<meta property="og:site_name" content="Notes Book">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Notes Book | Will Ferrell">
+<meta property="og:description" content="Will Ferrell: the 42 films they appear in on Notes Book, with cast, year and details.">
+<meta name="twitter:title" content="Notes Book | Will Ferrell">
+<meta name="twitter:description" content="Will Ferrell: the 42 films they appear in on Notes Book, with cast, year and details.">
+<link rel="canonical" href="https://notes-film.github.io/person/will-ferrell/">
+<meta property="og:url" content="https://notes-film.github.io/person/will-ferrell/">
+<meta property="og:image" content="https://notes-film.github.io/share-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Notes Book | Will Ferrell">
+<meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
+#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
+#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
+#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
+#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
+    </style>
+    <link rel="modulepreload" crossorigin href="/assets/index-CmSRYwTA.js">
+    <script type="module" crossorigin src="/assets/index-CmSRYwTA.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CeQ3BMMJ.css">
+  </head>
+  <body>
+    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
+    <script>
+      // A confirmation link lands on this site with the result in the address
+      // hash, and the app's auth client consumes that hash as soon as it loads.
+      // Keep a copy first so the site can say what happened - confirmed, or the
+      // link was already used - instead of silently dropping the person into a
+      // page with no explanation.
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
+  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Will Ferrell</bdi></h1><p>42 films in the Notes Book catalogue.</p><ul><li><a href="/film/between-two-ferns-the-movie-2019"><bdi>Between Two Ferns: The Movie (2019)</bdi></a></li><li><a href="/film/holmes-watson-2018"><bdi>Holmes &amp; Watson (2018)</bdi></a></li><li><a href="/film/spirited-2022"><bdi>Spirited (2022)</bdi></a></li><li><a href="/film/semi-pro-2008"><bdi>Semi-Pro (2008)</bdi></a></li><li><a href="/film/kicking-screaming-2005"><bdi>Kicking &amp; Screaming (2005)</bdi></a></li><li><a href="/film/everything-must-go-2011"><bdi>Everything Must Go (2011)</bdi></a></li><li><a href="/film/curious-george-2006"><bdi>Curious George (2006)</bdi></a></li><li><a href="/film/the-producers-2005"><bdi>The Producers (2005)</bdi></a></li><li><a href="/film/melinda-and-melinda-2004"><bdi>Melinda and Melinda (2004)</bdi></a></li><li><a href="/film/you-re-cordially-invited-2025"><bdi>You&#39;re Cordially Invited (2025)</bdi></a></li><li><a href="/film/zoolander-2001"><bdi>Zoolander (2001)</bdi></a></li><li><a href="/film/anchorman-the-legend-of-ron-burgundy-2004"><bdi>Anchorman: The Legend of Ron Burgundy (2004)</bdi></a></li><li><a href="/film/elf-2003"><bdi>Elf (2003)</bdi></a></li><li><a href="/film/the-other-guys-2010"><bdi>The Other Guys (2010)</bdi></a></li><li><a href="/film/step-brothers-2008"><bdi>Step Brothers (2008)</bdi></a></li><li><a href="/film/daddy-s-home-2015"><bdi>Daddy&#39;s Home (2015)</bdi></a></li><li><a href="/film/despicable-me-4-2024"><bdi>Despicable Me 4 (2024)</bdi></a></li><li><a href="/film/the-lego-movie-2014"><bdi>The Lego Movie (2014)</bdi></a></li><li><a href="/film/get-hard-2015"><bdi>Get Hard (2015)</bdi></a></li><li><a href="/film/daddy-s-home-2-2017"><bdi>Daddy&#39;s Home 2 (2017)</bdi></a></li><li><a href="/film/megamind-2010"><bdi>Megamind (2010)</bdi></a></li><li><a href="/film/anchorman-2-the-legend-continues-2013"><bdi>Anchorman 2: The Legend Continues (2013)</bdi></a></li><li><a href="/film/old-school-2003"><bdi>Old School (2003)</bdi></a></li><li><a href="/film/austin-powers-the-spy-who-shagged-me-1999"><bdi>Austin Powers: The Spy Who Shagged Me (1999)</bdi></a></li><li><a href="/film/talladega-nights-the-ballad-of-ricky-bobby-2006"><bdi>Talladega Nights: The Ballad of Ricky Bobby (2006)</bdi></a></li><li><a href="/film/stranger-than-fiction-2006"><bdi>Stranger Than Fiction (2006)</bdi></a></li><li><a href="/film/the-campaign-2012"><bdi>The Campaign (2012)</bdi></a></li><li><a href="/film/jay-and-silent-bob-strike-back-2001"><bdi>Jay and Silent Bob Strike Back (2001)</bdi></a></li><li><a href="/film/blades-of-glory-2007"><bdi>Blades of Glory (2007)</bdi></a></li><li><a href="/film/bewitched-2005"><bdi>Bewitched (2005)</bdi></a></li><li><a href="/film/zoolander-2-2016"><bdi>Zoolander 2 (2016)</bdi></a></li><li><a href="/film/eurovision-song-contest-the-story-of-fire-saga-2020"><bdi>Eurovision Song Contest: The Story of Fire Saga (2020)</bdi></a></li><li><a href="/film/land-of-the-lost-2009"><bdi>Land of the Lost (2009)</bdi></a></li><li><a href="/film/a-night-at-the-roxbury-1998"><bdi>A Night at the Roxbury (1998)</bdi></a></li><li><a href="/film/strays-2023"><bdi>Strays (2023)</bdi></a></li><li><a href="/film/the-house-2017"><bdi>The House (2017)</bdi></a></li><li><a href="/film/casa-de-mi-padre-2012"><bdi>Casa de Mi Padre (2012)</bdi></a></li><li><a href="/film/superstar-1999"><bdi>Superstar (1999)</bdi></a></li><li><a href="/film/quiz-lady-2023"><bdi>Quiz Lady (2023)</bdi></a></li><li><a href="/film/downhill-2020"><bdi>Downhill (2020)</bdi></a></li><li><a href="/film/dick-1999"><bdi>Dick (1999)</bdi></a></li><li><a href="/film/megamind-the-button-of-doom-2011"><bdi>Megamind: The Button of Doom (2011)</bdi></a></li></ul></section></noscript>
+</body>
+</html>

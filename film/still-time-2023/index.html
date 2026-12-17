@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <script>
+      // The document's own lang and dir are the default frame. This used to also
+      // delete notes.lang.cache to force it, which silently threw away the
+      // language a reader had chosen in settings - the key is the reader's, not
+      // the shell's, so it is only ever read here.
+      (function () {
+        try {
+          var e = document.documentElement;
+          e.lang = e.lang || 'en';
+          e.dir = e.dir || 'ltr';
+        } catch (_) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0B121B">
+    <!-- The first account request pays DNS, TLS and the API gateway's cold
+         start. Warming the connection while the page is still parsing takes
+         that off the sign-in path, which is where a cold load was slowest. -->
+    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
+    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/favicon.ico?v=6" sizes="16x16 32x32 48x48 64x64">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=6">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=6">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Notes Book">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Notes Book | Still Time (2023)</title>
+<meta name="description" content="Dante accidentally kisses Alice and they get engaged. After a surprise party for his 40th birthday, he wakes up a year later, not remembering what happened. Not only does he…">
+<meta name="robots" content="index,follow">
+<meta property="og:site_name" content="Notes Book">
+<meta property="og:type" content="video.movie">
+<meta property="og:title" content="Notes Book | Still Time (2023)">
+<meta property="og:description" content="Dante accidentally kisses Alice and they get engaged. After a surprise party for his 40th birthday, he wakes up a year later, not remembering what happened. Not only does he…">
+<meta name="twitter:title" content="Notes Book | Still Time (2023)">
+<meta name="twitter:description" content="Dante accidentally kisses Alice and they get engaged. After a surprise party for his 40th birthday, he wakes up a year later, not remembering what happened. Not only does he…">
+<link rel="canonical" href="https://notes-film.github.io/film/still-time-2023/">
+<meta property="og:url" content="https://notes-film.github.io/film/still-time-2023/">
+<meta property="og:image" content="https://notes-film.github.io/share-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Notes Book | Still Time (2023)">
+<meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json" id="notes-jsonld">{"@context":"https://schema.org","@type":"Movie","name":"Still Time","url":"https://notes-film.github.io/film/still-time-2023/","description":"Dante accidentally kisses Alice and they get engaged. After a surprise party for his 40th birthday, he wakes up a year later, not remembering what happened. Not only does he…","image":"https://notes-film.github.io/share-image.png","datePublished":"2023","alternateName":"ثمة متّسع من الوقت","duration":"PT108M","director":[{"@type":"Person","name":"Alessandro Aronadio"}],"actor":[{"@type":"Person","name":"Edoardo Leo"},{"@type":"Person","name":"Barbara Ronchi"},{"@type":"Person","name":"Mario Sgueglia"},{"@type":"Person","name":"Francesca Cavallin"},{"@type":"Person","name":"Raz Degan"},{"@type":"Person","name":"Massimo Wertmüller"},{"@type":"Person","name":"Stella Trotta"},{"@type":"Person","name":"Andrea Purgatori"}],"genre":["romance","comedy","drama"]}</script>
+
+    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
+#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
+#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
+#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
+#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
+    </style>
+    <link rel="modulepreload" crossorigin href="/assets/index-CmSRYwTA.js">
+    <script type="module" crossorigin src="/assets/index-CmSRYwTA.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CeQ3BMMJ.css">
+  </head>
+  <body>
+    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
+    <script>
+      // A confirmation link lands on this site with the result in the address
+      // hash, and the app's auth client consumes that hash as soon as it loads.
+      // Keep a copy first so the site can say what happened - confirmed, or the
+      // link was already used - instead of silently dropping the person into a
+      // page with no explanation.
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
+  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><article><a href="/films">Film catalogue</a><h1><bdi>Still Time (2023)</bdi></h1><p>ثمة متّسع من الوقت</p><p dir="auto">يحظى &quot;دانتي&quot; بعلاقة رائعة مع حبيبته &quot;أليشي&quot;، غير أنه لا يُحسن إدارة وقته في ظل انغماسه الدائم في التزامات حياته اليومية المتعددة، ودائمًا ما يصل متأخرًا ويعتقد بأن حياته تفلت من بين يديه بشكل متسارع. ويحدث الأمر نفسه أيضًا في اليوم الأول من عمره الأربعين؛ حين يصل &quot;دانتي&quot; متأخرًا بساعات إلى حفل عيد ميلاده. ويبدو أن الحل الأنسب إليه والذي يبدو في متناول اليد، هو العمل بجد، علّه يحظى ببعض الوقت في غضون السنوات القليلة القادمة. ولكن ما الذي يحدث حين يستيقظ في اليوم التالي ويجد نفسه وقد تقدّم به العمر عامًا كاملًا؟ كيف يعقل أن يكون عيد ميلاده الحادي والأربعين؟ وكيف تكون &quot;أليشي&quot; حاملًا في شهرها الرابع؟ وماذا حدث لبقية أيام السنة؟ وحين يستيقظ مرة أخرى، وتضع &quot;أليشي&quot; بين ذراعيه طفلة جميلة عمرها بضعة أشهر وتتمنى له عيد ميلاد سعيد في الثانية والأربعين من عمره، يدرك &quot;دانتي&quot; حينها أنه قد أُقحم في كابوس مروع، إذ يُجبَر على عيش حياة متسارعة لسببٍ ما لا يمكن تفسيره، ولا يتذكر منها شيئًا ولا يمكنه السيطرة عليها. فهل سيتمكن &quot;دانتي&quot; من إدراك قيمة الوقت قبل أن تنهار حياته؟</p><p>Director: <bdi>Alessandro Aronadio</bdi></p><a href="/sign-in">Sign in to rate this film</a></article></noscript>
+</body>
+</html>

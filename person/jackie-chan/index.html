@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <script>
+      // The document's own lang and dir are the default frame. This used to also
+      // delete notes.lang.cache to force it, which silently threw away the
+      // language a reader had chosen in settings - the key is the reader's, not
+      // the shell's, so it is only ever read here.
+      (function () {
+        try {
+          var e = document.documentElement;
+          e.lang = e.lang || 'en';
+          e.dir = e.dir || 'ltr';
+        } catch (_) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0B121B">
+    <!-- The first account request pays DNS, TLS and the API gateway's cold
+         start. Warming the connection while the page is still parsing takes
+         that off the sign-in path, which is where a cold load was slowest. -->
+    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
+    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/favicon.ico?v=6" sizes="16x16 32x32 48x48 64x64">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=6">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=6">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Notes Book">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Notes Book | Jackie Chan</title>
+<meta name="description" content="Jackie Chan: the 50 films they appear in on Notes Book, with cast, year and details.">
+<meta name="robots" content="index,follow">
+<meta property="og:site_name" content="Notes Book">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Notes Book | Jackie Chan">
+<meta property="og:description" content="Jackie Chan: the 50 films they appear in on Notes Book, with cast, year and details.">
+<meta name="twitter:title" content="Notes Book | Jackie Chan">
+<meta name="twitter:description" content="Jackie Chan: the 50 films they appear in on Notes Book, with cast, year and details.">
+<link rel="canonical" href="https://notes-film.github.io/person/jackie-chan/">
+<meta property="og:url" content="https://notes-film.github.io/person/jackie-chan/">
+<meta property="og:image" content="https://notes-film.github.io/share-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Notes Book | Jackie Chan">
+<meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
+#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
+#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
+#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
+#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
+    </style>
+    <link rel="modulepreload" crossorigin href="/assets/index-CmSRYwTA.js">
+    <script type="module" crossorigin src="/assets/index-CmSRYwTA.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CeQ3BMMJ.css">
+  </head>
+  <body>
+    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
+    <script>
+      // A confirmation link lands on this site with the result in the address
+      // hash, and the app's auth client consumes that hash as soon as it loads.
+      // Keep a copy first so the site can say what happened - confirmed, or the
+      // link was already used - instead of silently dropping the person into a
+      // page with no explanation.
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
+  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Jackie Chan</bdi></h1><p>50 films in the Notes Book catalogue.</p><ul><li><a href="/film/chinese-zodiac-2012"><bdi>Chinese Zodiac (2012)</bdi></a></li><li><a href="/film/skiptrace-2016"><bdi>Skiptrace (2016)</bdi></a></li><li><a href="/film/mr-nice-guy-1997"><bdi>Mr. Nice Guy (1997)</bdi></a></li><li><a href="/film/new-police-story-2004"><bdi>New Police Story (2004)</bdi></a></li><li><a href="/film/rob-b-hood-2006"><bdi>Rob-B-Hood (2006)</bdi></a></li><li><a href="/film/police-story-2-1988"><bdi>Police Story 2 (1988)</bdi></a></li><li><a href="/film/operation-condor-1991"><bdi>Operation Condor (1991)</bdi></a></li><li><a href="/film/vanguard-2020"><bdi>Vanguard (2020)</bdi></a></li><li><a href="/film/dragon-blade-2015"><bdi>Dragon Blade (2015)</bdi></a></li><li><a href="/film/project-a-1983"><bdi>Project A (1983)</bdi></a></li><li><a href="/film/bleeding-steel-2017"><bdi>Bleeding Steel (2017)</bdi></a></li><li><a href="/film/iron-mask-2019"><bdi>Iron Mask (2019)</bdi></a></li><li><a href="/film/police-story-4-first-strike-1996"><bdi>Police Story 4: First Strike (1996)</bdi></a></li><li><a href="/film/the-accidental-spy-2001"><bdi>The Accidental Spy (2001)</bdi></a></li><li><a href="/film/police-story-3-super-cop-1992"><bdi>Police Story 3: Super Cop (1992)</bdi></a></li><li><a href="/film/kung-fu-panda-3-2016"><bdi>Kung Fu Panda 3 (2016)</bdi></a></li><li><a href="/film/rush-hour-2-2001"><bdi>Rush Hour 2 (2001)</bdi></a></li><li><a href="/film/kung-fu-panda-2-2011"><bdi>Kung Fu Panda 2 (2011)</bdi></a></li><li><a href="/film/rush-hour-3-2007"><bdi>Rush Hour 3 (2007)</bdi></a></li><li><a href="/film/the-foreigner-2017"><bdi>The Foreigner (2017)</bdi></a></li><li><a href="/film/rush-hour-1998"><bdi>Rush Hour (1998)</bdi></a></li><li><a href="/film/around-the-world-in-80-days-2004"><bdi>Around the World in 80 Days (2004)</bdi></a></li><li><a href="/film/the-karate-kid-2010"><bdi>The Karate Kid (2010)</bdi></a></li><li><a href="/film/the-tuxedo-2002"><bdi>The Tuxedo (2002)</bdi></a></li><li><a href="/film/shanghai-noon-2000"><bdi>Shanghai Noon (2000)</bdi></a></li><li><a href="/film/the-forbidden-kingdom-2008"><bdi>The Forbidden Kingdom (2008)</bdi></a></li><li><a href="/film/the-shadow-s-edge-2025"><bdi>The Shadow&#39;s Edge (2025)</bdi></a></li><li><a href="/film/shanghai-knights-2003"><bdi>Shanghai Knights (2003)</bdi></a></li><li><a href="/film/karate-kid-legends-2025"><bdi>Karate Kid: Legends (2025)</bdi></a></li><li><a href="/film/the-medallion-2003"><bdi>The Medallion (2003)</bdi></a></li><li><a href="/film/rumble-in-the-bronx-1995"><bdi>Rumble in the Bronx (1995)</bdi></a></li><li><a href="/film/the-spy-next-door-2010"><bdi>The Spy Next Door (2010)</bdi></a></li><li><a href="/film/who-am-i-1998"><bdi>Who Am I? (1998)</bdi></a></li><li><a href="/film/the-legend-of-drunken-master-1994"><bdi>The Legend of Drunken Master (1994)</bdi></a></li><li><a href="/film/hidden-strike-2023"><bdi>Hidden Strike (2023)</bdi></a></li><li><a href="/film/police-story-1985"><bdi>Police Story (1985)</bdi></a></li><li><a href="/film/city-hunter-1993"><bdi>City Hunter (1993)</bdi></a></li><li><a href="/film/twin-dragons-1992"><bdi>Twin Dragons (1992)</bdi></a></li><li><a href="/film/ride-on-2023"><bdi>Ride On (2023)</bdi></a></li><li><a href="/film/kung-fu-yoga-2017"><bdi>Kung Fu Yoga (2017)</bdi></a></li><li><a href="/film/the-myth-2005"><bdi>The Myth (2005)</bdi></a></li><li><a href="/film/police-story-lockdown-2013"><bdi>Police Story: Lockdown (2013)</bdi></a></li><li><a href="/film/project-a-part-ii-1987"><bdi>Project A: Part II (1987)</bdi></a></li><li><a href="/film/little-big-soldier-2010"><bdi>Little Big Soldier (2010)</bdi></a></li><li><a href="/film/dragons-forever-1988"><bdi>Dragons Forever (1988)</bdi></a></li><li><a href="/film/panda-plan-2024"><bdi>Panda Plan (2024)</bdi></a></li><li><a href="/film/shinjuku-incident-2009"><bdi>Shinjuku Incident (2009)</bdi></a></li><li><a href="/film/thunderbolt-1995"><bdi>Thunderbolt (1995)</bdi></a></li><li><a href="/film/the-young-master-1980"><bdi>The Young Master (1980)</bdi></a></li><li><a href="/film/my-lucky-stars-1985"><bdi>My Lucky Stars (1985)</bdi></a></li></ul></section></noscript>
+</body>
+</html>
