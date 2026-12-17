@@ -5,5 +5,4 @@ Disallow: /messages
 Disallow: /notifications
 Disallow: /profile
 
-Sitemap: https://notes-film.github.io/sitemap-films.xml
-Sitemap: https://notes-film.github.io/sitemap-people.xml
+Sitemap: https://notes-film.github.io/sitemap.xml
