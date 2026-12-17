@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8">
     <script>
-      // The site is English only. The shell is declared left to right here so a
-      // stored Arabic preference from before cannot repaint it, not even for a
-      // frame.
+      // The document's own lang and dir are the default frame. This used to also
+      // delete notes.lang.cache to force it, which silently threw away the
+      // language a reader had chosen in settings - the key is the reader's, not
+      // the shell's, so it is only ever read here.
       (function () {
         try {
           var e = document.documentElement;
-          e.lang = 'en';
-          e.dir = 'ltr';
-          localStorage.removeItem('notes.lang.cache');
+          e.lang = e.lang || 'en';
+          e.dir = e.dir || 'ltr';
         } catch (_) {}
       })();
     </script>
@@ -55,8 +55,8 @@
 #notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
     </style>
-    <link rel="modulepreload" crossorigin href="/assets/index-u-LG4NXr.js">
-    <script type="module" crossorigin src="/assets/index-u-LG4NXr.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/index-DD-VrBsq.js">
+    <script type="module" crossorigin src="/assets/index-DD-VrBsq.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-CeQ3BMMJ.css">
   </head>
   <body>
