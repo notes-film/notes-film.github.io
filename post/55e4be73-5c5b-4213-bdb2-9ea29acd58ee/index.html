@@ -23,11 +23,11 @@
     <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
     <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
-    <link rel="icon" href="/favicon.ico?v=6" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=6">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=6">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6">
+    <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="Notes Book">
@@ -55,11 +55,34 @@
 #notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
     </style>
-    <link rel="modulepreload" crossorigin href="/assets/index-DoRfQzkY.js">
-    <script type="module" crossorigin src="/assets/index-DoRfQzkY.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/index-2tWizkTd.js">
+    <script type="module" crossorigin src="/assets/index-2tWizkTd.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-cKvIryRQ.css">
   </head>
   <body>
+    <!-- Launch screen: the brand mark over the app while the first paint is
+         built, then it fades out. Inline and dependency-free so it appears
+         before the bundle, and the service worker serves this same HTML for a
+         navigation, so an installed app shows it offline too. -->
+    <div id="cb-splash" aria-hidden="true">
+      <img src="/splash-mark.png" alt="" width="104" height="104">
+    </div>
+    <style>
+      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
+      #cb-splash.is-done{opacity:0;pointer-events:none}
+      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
+    </style>
+    <script>
+      (function () {
+        window.__cbSplashDone = function () {
+          var s = document.getElementById('cb-splash');
+          if (!s || s.className.indexOf('is-done') !== -1) return;
+          s.className += ' is-done';
+          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
+        };
+        setTimeout(window.__cbSplashDone, 4000);
+      })();
+    </script>
     <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
     <script>
       // A confirmation link lands on this site with the result in the address
