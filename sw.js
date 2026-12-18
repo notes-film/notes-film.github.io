@@ -140,6 +140,40 @@ self.addEventListener('install', (event) => {
         } catch { /* a bundle we cannot read is not fatal */ }
       }
       await Promise.all([...new Set(marks)].map(save));
+      // The catalogue is the one file the home page cannot open without, and it
+      // is named inside the bundle rather than in the HTML, so it never passed
+      // through this worker on the visit that installed it. That made the next
+      // navigation the first one to download it (22 MB raw, about 8 MB gzipped),
+      // with the page showing an empty catalogue until it landed.
+      //
+      // It is copied here from the browser's own cache and never re-fetched: on
+      // the visit that installs this worker the page is downloading the same
+      // file at the same moment, and asking for it again here would make a
+      // first-time visitor pull the whole catalogue twice. only-if-cached
+      // answers from what is already there or not at all, so this either copies
+      // the copy the page just fetched or leaves it to the runtime path.
+      const cats = [];
+      for (const url of found.filter((u) => u.endsWith('.js'))) {
+        try {
+          const res = await cache.match(url);
+          const text = res ? await res.clone().text() : '';
+          cats.push(...[...text.matchAll(/(\/assets\/films[.A-Za-z0-9_-]+\.json)/g)].map((m) => m[1]));
+        } catch { /* a bundle we cannot read is not fatal */ }
+      }
+      await Promise.all([...new Set(cats)].map(async (url) => {
+        // The page is fetching this file at the same moment, so the copy is
+        // taken from the browser's cache a few times rather than once: on the
+        // first attempt it is usually still in flight. Never a network fetch -
+        // that is what would make a first visit download the catalogue twice.
+        for (let attempt = 0; attempt < 6; attempt += 1) {
+          try {
+            if (await cache.match(url)) return;
+            const res = await fetch(url, { cache: 'only-if-cached', mode: 'same-origin' });
+            if (res && res.ok) { await cache.put(url, res); return; }
+          } catch { /* not there yet */ }
+          await new Promise((r) => setTimeout(r, 900));
+        }
+      }));
     } catch { /* the shell is still cached; runtime caching fills in the rest */ }
     await self.skipWaiting();
   })());
@@ -148,9 +182,14 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     await restoreBuild();
-    const keep = new Set([SHELL, PAGES]);
+    // Keep the shell cache and every build's pages cache. Dropping the older
+    // build's pages on activation left a returning visitor with nothing to fall
+    // back on while the new build's shell was still being written; the build
+    // caches are small (one HTML each) and rememberBuild prunes the ones that
+    // are not the current build.
+    const keep = new Set([SHELL]);
     const names = await caches.keys();
-    await Promise.all(names.filter((n) => !keep.has(n)).map((n) => caches.delete(n)));
+    await Promise.all(names.filter((n) => !keep.has(n) && !n.startsWith(PAGES_PREFIX)).map((n) => caches.delete(n)));
     await self.clients.claim();
     const windows = await self.clients.matchAll({ type: 'window' });
     windows.forEach((client) => client.postMessage({ type: 'notes:activated', version: VERSION }));
@@ -215,10 +254,14 @@ async function navigation(req) {
     if (!refs.length) return plain(html, fresh.status);
     const bad = await unavailable(refs);
     if (!bad.length) {
-      const cache = await caches.open(PAGES);
-      // The plain copy is what gets stored, so a cached shell can never carry
-      // the redirected flag into a later navigation either.
+      // rememberBuild first: it points the cache name at this build and deletes
+      // the other build caches. Opening the cache before that call meant the
+      // copy was written into a cache that was then deleted in the same step, so
+      // the build's pages cache was always empty and every navigation fell back
+      // to the shell cache. The plain copy is what gets stored, so a cached
+      // shell can never carry the redirected flag into a later navigation either.
       await rememberBuild(html);
+      const cache = await caches.open(PAGES);
       cache.put('/', plain(html)).catch(() => {});
       return plain(html);
     }
