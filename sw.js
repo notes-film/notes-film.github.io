@@ -144,6 +144,23 @@ const offlinePage = () => new Response(
  * is the fallback, and the offline page is the last resort: never a shell whose
  * bundle is missing, which would leave the app on its boot loader.
  */
+/**
+ * The host answers a directory URL without its trailing slash with a 301 to the
+ * slashed form. A response fetched through that redirect carries `redirected`,
+ * and a service worker may not answer a navigation with a redirected response:
+ * Chrome refuses it and the visitor gets "This site can't be reached", which is
+ * what every shared /film/…, /director/…, /person/…, /u/… and /messages link did
+ * for a returning visitor. Everything below is rebuilt as a plain response, so
+ * the body the host sent arrives without the flag.
+ */
+function plain(html, status = 200) {
+  return new Response(html, {
+    status,
+    statusText: 'OK',
+    headers: { 'Content-Type': 'text/html; charset=utf-8' },
+  });
+}
+
 async function navigation(req) {
   for (let attempt = 0; attempt < 2; attempt++) {
     let fresh;
@@ -157,12 +174,14 @@ async function navigation(req) {
     const refs = assetRefs(html);
     // A deep link is answered with the host's 404 page, which is this same shell,
     // so the status is not the test: whether the build it names can run is.
-    if (!refs.length) return fresh;
+    if (!refs.length) return plain(html, fresh.status);
     const bad = await unavailable(refs);
     if (!bad.length) {
       const cache = await caches.open(PAGES);
-      cache.put('/', fresh.clone()).catch(() => {});
-      return fresh;
+      // The plain copy is what gets stored, so a cached shell can never carry
+      // the redirected flag into a later navigation either.
+      cache.put('/', plain(html)).catch(() => {});
+      return plain(html);
     }
     // The shell named code the server does not have: a stale copy came back.
     // Ask once more with a different cache-buster before settling for the cache.
