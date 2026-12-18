@@ -13,7 +13,11 @@
  * A new worker takes over immediately (skipWaiting + clients.claim) and tells the
  * open pages, which show a small update prompt or reload once.
  */
-const VERSION = 'notes-v19';
+// Replaced at build time by scripts/sw-version.mjs with a hash of the built
+// shell. It used to be hand-set, and it was forgotten from cat18 to cat23: the
+// worker never changed, so a returning client never rotated its cache and kept
+// serving the old pages. A content-derived name cannot be forgotten.
+const VERSION = 'notes-38eeb25248';
 const SHELL = '/notes-shell-' + VERSION;
 /* The shell cache is keyed by the build it belongs to, not by the worker's
  * version: a shell from one build could otherwise be served to a page that then
@@ -187,6 +191,9 @@ self.addEventListener('activate', (event) => {
     // back on while the new build's shell was still being written; the build
     // caches are small (one HTML each) and rememberBuild prunes the ones that
     // are not the current build.
+    // Everything that does not belong to this version goes: an old shell must not
+    // survive an update, which is exactly what pinned the old site in a returning
+    // browser while the version string stayed the same.
     const keep = new Set([SHELL]);
     const names = await caches.keys();
     await Promise.all(names.filter((n) => !keep.has(n) && !n.startsWith(PAGES_PREFIX)).map((n) => caches.delete(n)));
