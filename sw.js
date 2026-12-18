@@ -13,7 +13,7 @@
  * A new worker takes over immediately (skipWaiting + clients.claim) and tells the
  * open pages, which show a small update prompt or reload once.
  */
-const VERSION = 'notes-v17';
+const VERSION = 'notes-v19';
 const SHELL = '/notes-shell-' + VERSION;
 /* The shell cache is keyed by the build it belongs to, not by the worker's
  * version: a shell from one build could otherwise be served to a page that then

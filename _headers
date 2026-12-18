@@ -1,2 +1,7 @@
+# Asset filenames are stable now (app.js, app.css, chunk-<Name>.js) so the
+# prerendered pages stop changing on every cut. A year-long immutable cache would
+# then pin an old bundle in a returning browser forever, so assets revalidate
+# instead: a 304 costs one round trip, and the service worker is what makes a
+# repeat visit fast. Bump sw.js VERSION with every cut.
 /assets/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
