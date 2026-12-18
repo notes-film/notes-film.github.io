@@ -17,7 +17,7 @@
 // shell. It used to be hand-set, and it was forgotten from cat18 to cat23: the
 // worker never changed, so a returning client never rotated its cache and kept
 // serving the old pages. A content-derived name cannot be forgotten.
-const VERSION = 'notes-0e390a3145';
+const VERSION = 'notes-51a9002b64';
 const SHELL = '/notes-shell-' + VERSION;
 /* The shell cache is keyed by the build it belongs to, not by the worker's
  * version: a shell from one build could otherwise be served to a page that then
@@ -284,7 +284,11 @@ async function cacheFirst(req) {
   // cache/Vary semantics that make Request matching miss a copy we know is there.
   const cached = await caches.match(req.url, { ignoreVary: true });
   if (cached) return cached;
-  const fresh = await fetch(req);
+  // Stable asset names mean the URL is the same across builds, so the browser's
+  // HTTP cache can hand back the previous build's file. It did: a cat50 worker
+  // stored cat49's chunk-FilmPage.js into its own shell. Revalidate every time;
+  // a 304 costs one round trip and the shell is what keeps the next load fast.
+  const fresh = await fetch(req, { cache: 'no-cache' });
   if (fresh && fresh.ok) {
     const cache = await caches.open(SHELL);
     cache.put(req, fresh.clone()).catch(() => {});
