@@ -13,9 +13,16 @@
  * A new worker takes over immediately (skipWaiting + clients.claim) and tells the
  * open pages, which show a small update prompt or reload once.
  */
-const VERSION = 'notes-v16';
+const VERSION = 'notes-v17';
 const SHELL = '/notes-shell-' + VERSION;
-const PAGES = '/notes-pages-' + VERSION;
+/* The shell cache is keyed by the build it belongs to, not by the worker's
+ * version: a shell from one build could otherwise be served to a page that then
+ * ran an older bundle, which is how a returning visitor got an empty home page
+ * with no request for the catalogue at all. A new build gets a new cache, and the
+ * old one is deleted the moment the new one is stored. */
+const PAGES_PREFIX = '/notes-pages-' + VERSION;
+const BUILD_META = '__build';
+let PAGES = PAGES_PREFIX + ':boot';
 const SHELL_FILES = ['/', '/manifest.webmanifest', '/favicon-16.png?v=6', '/favicon-32.png?v=6', '/favicon-64.png?v=6', '/apple-touch-icon.png?v=6', '/official-avatar.png', '/official-cover.png', '/pwa-192.png', '/pwa-512.png', '/pwa-maskable-192.png', '/pwa-maskable-512.png'];
 
 /** The code and styles the page needs to boot, as named by the HTML itself. */
@@ -43,6 +50,36 @@ async function unavailable(refs, { fetchMissing = true } = {}) {
 }
 
 /** The newest cached shell that can actually run, or null. */
+function buildRef(html) {
+  const refs = assetRefs(html);
+  const js = refs.find((u) => /\/index-[^/]+\.js$/.test(u));
+  return js ? js.split('/').pop() : '';
+}
+
+/** Point the shell cache at the build this HTML belongs to. */
+async function rememberBuild(html) {
+  const ref = buildRef(html);
+  if (!ref) return;
+  const name = PAGES_PREFIX + ':' + ref;
+  if (name === PAGES) return;
+  PAGES = name;
+  try {
+    const shell = await caches.open(SHELL);
+    await shell.put(BUILD_META, new Response(ref));
+    const names = await caches.keys();
+    await Promise.all(names.filter((n) => n.startsWith(PAGES_PREFIX) && n !== PAGES).map((n) => caches.delete(n)));
+  } catch { /* a cache we cannot tidy is not fatal */ }
+}
+
+/** After a worker restart, carry on with the build we last saw. */
+async function restoreBuild() {
+  try {
+    const shell = await caches.open(SHELL);
+    const hit = await shell.match(BUILD_META);
+    if (hit) PAGES = PAGES_PREFIX + ':' + (await hit.text());
+  } catch { /* stay on the boot cache */ }
+}
+
 async function cachedShell() {
   for (const name of [PAGES, SHELL]) {
     try {
@@ -110,6 +147,7 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
+    await restoreBuild();
     const keep = new Set([SHELL, PAGES]);
     const names = await caches.keys();
     await Promise.all(names.filter((n) => !keep.has(n)).map((n) => caches.delete(n)));
@@ -180,6 +218,7 @@ async function navigation(req) {
       const cache = await caches.open(PAGES);
       // The plain copy is what gets stored, so a cached shell can never carry
       // the redirected flag into a later navigation either.
+      await rememberBuild(html);
       cache.put('/', plain(html)).catch(() => {});
       return plain(html);
     }
