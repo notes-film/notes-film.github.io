@@ -1,18 +1,105 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Search · Notes Book</title>
-<!-- The catalogue page is gone. This stub exists so an old link or a bookmark to
-     /films lands on search instead of the 404 page: a meta refresh for anything
-     that does not run scripts, and a replace for anything that does, so the stub
-     never stays in the history. No app shell and no catalogue markup here. -->
-<link rel="canonical" href="https://notes-film.github.io/search">
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <script>
+      // The document's own lang and dir are the default frame. This used to also
+      // delete notes.lang.cache to force it, which silently threw away the
+      // language a reader had chosen in settings - the key is the reader's, not
+      // the shell's, so it is only ever read here.
+      (function () {
+        try {
+          var e = document.documentElement;
+          e.lang = e.lang || 'en';
+          e.dir = e.dir || 'ltr';
+        } catch (_) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0B121B">
+    <!-- The first account request pays DNS, TLS and the API gateway's cold
+         start. Warming the connection while the page is still parsing takes
+         that off the sign-in path, which is where a cold load was slowest. -->
+    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
+    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Notes Book">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Notes Book | Film catalogue</title>
+<meta name="description" content="Browse the Notes Book film catalogue. Search by title or director, and read about each film, its cast and its year.">
 <meta name="robots" content="noindex,follow">
-<meta http-equiv="refresh" content="0; url=/search">
-<script>location.replace('/search');</script>
-<style>html,body{margin:0;height:100%;background:#0B121B;color:#e8eef5;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}body{display:grid;place-items:center}a{color:#9fb0c0}</style>
-</head>
-<body><p><a href="/search">Search the films</a></p></body>
+<meta property="og:site_name" content="Notes Book">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Notes Book | Film catalogue">
+<meta property="og:description" content="Browse the Notes Book film catalogue. Search by title or director, and read about each film, its cast and its year.">
+<meta name="twitter:title" content="Notes Book | Film catalogue">
+<meta name="twitter:description" content="Browse the Notes Book film catalogue. Search by title or director, and read about each film, its cast and its year.">
+<link rel="canonical" href="https://notes-film.github.io/films/">
+<meta property="og:url" content="https://notes-film.github.io/films/">
+<meta property="og:image" content="https://notes-film.github.io/share-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Notes Book | Film catalogue">
+<meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json" id="notes-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"كتالوج الأفلام","url":"https://notes-film.github.io/films/","description":"Browse the Notes Book film catalogue. Search by title or director, and read about each film, its cast and its year.","isPartOf":{"@type":"WebSite","name":"Notes Book","url":"https://notes-film.github.io/"}}</script>
+
+    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
+#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
+#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
+#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
+#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
+    </style>
+    <link rel="modulepreload" crossorigin href="/assets/app-8nJYd5wZ.js">
+    <script type="module" crossorigin src="/assets/app-8nJYd5wZ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/app-UySyI-Xy.css">
+  </head>
+  <body>
+    <!-- Launch screen: the brand mark over the app while the first paint is
+         built, then it fades out. Inline and dependency-free so it appears
+         before the bundle, and the service worker serves this same HTML for a
+         navigation, so an installed app shows it offline too. -->
+    <div id="cb-splash" aria-hidden="true">
+      <img src="/splash-mark.png" alt="" width="104" height="104">
+    </div>
+    <style>
+      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
+      #cb-splash.is-done{opacity:0;pointer-events:none}
+      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
+    </style>
+    <script>
+      (function () {
+        window.__cbSplashDone = function () {
+          var s = document.getElementById('cb-splash');
+          if (!s || s.className.indexOf('is-done') !== -1) return;
+          s.className += ' is-done';
+          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
+        };
+        setTimeout(window.__cbSplashDone, 4000);
+      })();
+    </script>
+    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
+    <script>
+      // A confirmation link lands on this site with the result in the address
+      // hash, and the app's auth client consumes that hash as soon as it loads.
+      // Keep a copy first so the site can say what happened - confirmed, or the
+      // link was already used - instead of silently dropping the person into a
+      // page with no explanation.
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
+  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1>Film catalogue</h1><p>21634 films</p><ul><li><a href="/film/the-godfather-1972"><bdi>The Godfather (1972)</bdi></a></li><li><a href="/film/the-godfather-part-ii-1974"><bdi>The Godfather Part II (1974)</bdi></a></li><li><a href="/film/the-godfather-part-iii-1990"><bdi>The Godfather Part III (1990)</bdi></a></li><li><a href="/film/apocalypse-now-1979"><bdi>Apocalypse Now (1979)</bdi></a></li><li><a href="/film/the-conversation-1974"><bdi>The Conversation (1974)</bdi></a></li><li><a href="/film/taxi-driver-1976"><bdi>Taxi Driver (1976)</bdi></a></li><li><a href="/film/alexandria-new-york-2004"><bdi>Alexandria... New York (2004)</bdi></a></li><li><a href="/film/bobbos-2009"><bdi>Bobbos (2009)</bdi></a></li><li><a href="/film/asmaa-2011"><bdi>Asmaa (2011)</bdi></a></li><li><a href="/film/tahrir-2011-the-good-the-bad-and-the-politician-2011"><bdi>Tahrir 2011: The Good, the Bad, and the Politician (2011)</bdi></a></li><li><a href="/film/3000-nights-2015"><bdi>3000 Nights (2015)</bdi></a></li><li><a href="/film/bye-bye-tiberias-2023"><bdi>Bye Bye Tiberias (2023)</bdi></a></li><li><a href="/film/chronicle-of-a-disappearance-1996"><bdi>Chronicle of a Disappearance (1996)</bdi></a></li><li><a href="/film/eyes-of-a-thief-2014"><bdi>Eyes of a Thief (2014)</bdi></a></li><li><a href="/film/raging-bull-1980"><bdi>Raging Bull (1980)</bdi></a></li><li><a href="/film/goodfellas-1990"><bdi>Goodfellas (1990)</bdi></a></li><li><a href="/film/the-irishman-2019"><bdi>The Irishman (2019)</bdi></a></li><li><a href="/film/mean-streets-1973"><bdi>Mean Streets (1973)</bdi></a></li><li><a href="/film/the-departed-2006"><bdi>The Departed (2006)</bdi></a></li><li><a href="/film/the-wolf-of-wall-street-2013"><bdi>The Wolf of Wall Street (2013)</bdi></a></li><li><a href="/film/hugo-2011"><bdi>Hugo (2011)</bdi></a></li><li><a href="/film/silence-2016"><bdi>Silence (2016)</bdi></a></li><li><a href="/film/pulp-fiction-1994"><bdi>Pulp Fiction (1994)</bdi></a></li><li><a href="/film/reservoir-dogs-1992"><bdi>Reservoir Dogs (1992)</bdi></a></li><li><a href="/film/jackie-brown-1997"><bdi>Jackie Brown (1997)</bdi></a></li><li><a href="/film/kill-bill-volume-1-2003"><bdi>Kill Bill: Volume 1 (2003)</bdi></a></li><li><a href="/film/inglourious-basterds-2009"><bdi>Inglourious Basterds (2009)</bdi></a></li><li><a href="/film/django-unchained-2012"><bdi>Django Unchained (2012)</bdi></a></li><li><a href="/film/once-upon-a-time-in-hollywood-2019"><bdi>Once Upon a Time in Hollywood (2019)</bdi></a></li><li><a href="/film/death-proof-2007"><bdi>Death Proof (2007)</bdi></a></li><li><a href="/film/the-hateful-eight-2015"><bdi>The Hateful Eight (2015)</bdi></a></li><li><a href="/film/2001-a-space-odyssey-1968"><bdi>2001: A Space Odyssey (1968)</bdi></a></li><li><a href="/film/a-clockwork-orange-1971"><bdi>A Clockwork Orange (1971)</bdi></a></li><li><a href="/film/the-shining-1980"><bdi>The Shining (1980)</bdi></a></li><li><a href="/film/full-metal-jacket-1987"><bdi>Full Metal Jacket (1987)</bdi></a></li><li><a href="/film/eyes-wide-shut-1999"><bdi>Eyes Wide Shut (1999)</bdi></a></li><li><a href="/film/barry-lyndon-1975"><bdi>Barry Lyndon (1975)</bdi></a></li><li><a href="/film/paths-of-glory-1957"><bdi>Paths of Glory (1957)</bdi></a></li><li><a href="/film/dr-strangelove-1964"><bdi>Dr. Strangelove (1964)</bdi></a></li><li><a href="/film/lolita-1962"><bdi>Lolita (1962)</bdi></a></li><li><a href="/film/the-killing-1956"><bdi>The Killing (1956)</bdi></a></li><li><a href="/film/alien-1979"><bdi>Alien (1979)</bdi></a></li><li><a href="/film/aliens-1986"><bdi>Aliens (1986)</bdi></a></li><li><a href="/film/blade-runner-1982"><bdi>Blade Runner (1982)</bdi></a></li><li><a href="/film/blade-runner-2049-2017"><bdi>Blade Runner 2049 (2017)</bdi></a></li><li><a href="/film/gladiator-2000"><bdi>Gladiator (2000)</bdi></a></li><li><a href="/film/the-martian-2015"><bdi>The Martian (2015)</bdi></a></li><li><a href="/film/kingdom-of-heaven-2005"><bdi>Kingdom of Heaven (2005)</bdi></a></li><li><a href="/film/black-hawk-down-2001"><bdi>Black Hawk Down (2001)</bdi></a></li><li><a href="/film/prometheus-2012"><bdi>Prometheus (2012)</bdi></a></li><li><a href="/film/thelma-louise-1991"><bdi>Thelma &amp; Louise (1991)</bdi></a></li><li><a href="/film/jaws-1975"><bdi>Jaws (1975)</bdi></a></li><li><a href="/film/close-encounters-of-the-third-kind-1977"><bdi>Close Encounters of the Third Kind (1977)</bdi></a></li><li><a href="/film/e-t-the-extra-terrestrial-1982"><bdi>E.T. the Extra-Terrestrial (1982)</bdi></a></li><li><a href="/film/raiders-of-the-lost-ark-1981"><bdi>Raiders of the Lost Ark (1981)</bdi></a></li><li><a href="/film/jurassic-park-1993"><bdi>Jurassic Park (1993)</bdi></a></li><li><a href="/film/schindler-s-list-1993"><bdi>Schindler&#39;s List (1993)</bdi></a></li><li><a href="/film/saving-private-ryan-1998"><bdi>Saving Private Ryan (1998)</bdi></a></li><li><a href="/film/munich-2005"><bdi>Munich (2005)</bdi></a></li><li><a href="/film/lincoln-2012"><bdi>Lincoln (2012)</bdi></a></li></ul></section></noscript>
+</body>
 </html>
