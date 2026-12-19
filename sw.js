@@ -17,7 +17,7 @@
 // shell. It used to be hand-set, and it was forgotten from cat18 to cat23: the
 // worker never changed, so a returning client never rotated its cache and kept
 // serving the old pages. A content-derived name cannot be forgotten.
-const VERSION = 'notes-558fdcabb5';
+const VERSION = 'notes-1ec2af4f90';
 const SHELL = '/notes-shell-' + VERSION;
 /* The shell cache is keyed by the build it belongs to, not by the worker's
  * version: a shell from one build could otherwise be served to a page that then
@@ -280,19 +280,21 @@ async function navigation(req) {
 
 // Hashed assets never change under the same URL, so the cache can answer first.
 async function cacheFirst(req) {
-  // Match on the URL, not the Request: a reload or a module script can arrive with
-  // cache/Vary semantics that make Request matching miss a copy we know is there.
-  const cached = await caches.match(req.url, { ignoreVary: true });
+  // Read only inside THIS build's cache. Matching across every cache could answer
+  // with an older build's copy of the same asset name, and an entry running a chunk
+  // from a different build is what broke the search page on the live site: the chunk
+  // asked the entry for a module export the entry no longer had, and the page died
+  // with a TypeError before it drew anything. A new worker now only ever serves
+  // files it fetched itself.
+  const cache = await caches.open(SHELL);
+  const cached = await cache.match(req, { ignoreVary: true });
   if (cached) return cached;
   // Stable asset names mean the URL is the same across builds, so the browser's
   // HTTP cache can hand back the previous build's file. It did: a cat50 worker
   // stored cat49's chunk-FilmPage.js into its own shell. Revalidate every time;
   // a 304 costs one round trip and the shell is what keeps the next load fast.
   const fresh = await fetch(req, { cache: 'no-cache' });
-  if (fresh && fresh.ok) {
-    const cache = await caches.open(SHELL);
-    cache.put(req, fresh.clone()).catch(() => {});
-  }
+  if (fresh && fresh.ok) cache.put(req, fresh.clone()).catch(() => {});
   return fresh;
 }
 
