@@ -2,7 +2,19 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    
+    <script>
+      // The document's own lang and dir are the default frame. This used to also
+      // delete notes.lang.cache to force it, which silently threw away the
+      // language a reader had chosen in settings - the key is the reader's, not
+      // the shell's, so it is only ever read here.
+      (function () {
+        try {
+          var e = document.documentElement;
+          e.lang = e.lang || 'en';
+          e.dir = e.dir || 'ltr';
+        } catch (_) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
@@ -37,12 +49,17 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json" id="notes-jsonld">{"@context":"https://schema.org","@type":"Movie","name":"The Damned Don't Cry","url":"https://notes-film.github.io/film/the-damned-don-t-cry-2023/","description":"Fatima-Zahra and her teenage son Selim move from place to place, forever trying to outrun the latest scandal she’s caught up in. When Selim discovers the truth about their…","image":"https://image.tmdb.org/t/p/w780/qQ28qY3UgytFjlB1n46AUcA1q5h.jpg","datePublished":"2023","alternateName":"الملعون لايبكي (فلم 2022)","duration":"PT110M","director":[{"@type":"Person","name":"Fyzal Boulifa"}],"actor":[{"@type":"Person","name":"Aïcha Tebbae"},{"@type":"Person","name":"Abdellah El Hajjouji"},{"@type":"Person","name":"Antoine Reinartz"},{"@type":"Person","name":"Moustapha Mokafih"},{"@type":"Person","name":"Walid Chaibi"},{"@type":"Person","name":"Sawsen Kotbi"},{"@type":"Person","name":"Samira Oferighe"},{"@type":"Person","name":"Jonathan Genet"}],"genre":["drama"]}</script>
 
-    
+    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
+#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
+#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
+#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
+#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
+    </style>
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  <style>:root{color-scheme:dark}body{margin:0;background:#0d0d0f;color:#e9e9ec;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}.cb-stub{max-width:680px;margin:0 auto;padding:24px 16px 48px;min-height:100vh}.cb-stub img{float:left;margin:0 16px 10px 0;border-radius:8px}.cb-stub h1{font-size:26px;line-height:1.2;margin:0 0 8px;font-weight:700}.cb-stub p{margin:0 0 8px}.cb-stub ul{margin:0 0 12px;padding-left:18px}.cb-stub a{color:#3E8FE0;text-decoration:none}.cb-stub a:hover{text-decoration:underline}</style>
-</head>
+  </head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -51,9 +68,36 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    
-    
-    <div id="root"><div class="cb-stub"><img src="https://image.tmdb.org/t/p/w342/qQ28qY3UgytFjlB1n46AUcA1q5h.jpg" alt="" width="96" height="144"><h1><bdi>The Damned Don&#39;t Cry</bdi></h1><p dir="rtl"><bdi>الملعون لايبكي (فلم 2022)</bdi></p><p>2023 · 110 min</p><p>Directed by <bdi>Fyzal Boulifa</bdi></p><p><a href="/films">Browse the film catalogue</a></p></div></div>
-    
-  </body>
+    <style>
+      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
+      #cb-splash.is-done{opacity:0;pointer-events:none}
+      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
+    </style>
+    <script>
+      (function () {
+        window.__cbSplashDone = function () {
+          var s = document.getElementById('cb-splash');
+          if (!s || s.className.indexOf('is-done') !== -1) return;
+          s.className += ' is-done';
+          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
+        };
+        setTimeout(window.__cbSplashDone, 4000);
+      })();
+    </script>
+    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
+    <script>
+      // A confirmation link lands on this site with the result in the address
+      // hash, and the app's auth client consumes that hash as soon as it loads.
+      // Keep a copy first so the site can say what happened - confirmed, or the
+      // link was already used - instead of silently dropping the person into a
+      // page with no explanation.
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
+  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><article><a href="/films">Film catalogue</a><h1><bdi>The Damned Don&#39;t Cry (2023)</bdi></h1><p>الملعون لايبكي (فلم 2022)</p><p dir="auto">Fatima-Zahra and her teenage son Selim move from place to place, forever trying to outrun the latest scandal she’s caught up in. When Selim discovers the truth about their past, Fatima-Zahra vows to make a fresh start. In Tangier, new opportunities promise the legitimacy they each crave but not without pushing the volatile mother-son relationship to the breaking point.</p><p>Director: <bdi>Fyzal Boulifa</bdi></p><a href="/sign-in">Sign in to rate this film</a></article></noscript>
+</body>
 </html>
