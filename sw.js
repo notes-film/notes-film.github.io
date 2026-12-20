@@ -17,7 +17,7 @@
 // shell. It used to be hand-set, and it was forgotten from cat18 to cat23: the
 // worker never changed, so a returning client never rotated its cache and kept
 // serving the old pages. A content-derived name cannot be forgotten.
-const VERSION = 'notes-747f7ef31a';
+const VERSION = 'notes-05cfd84f4f';
 const SHELL = '/notes-shell-' + VERSION;
 /* The shell cache is keyed by the build it belongs to, not by the worker's
  * version: a shell from one build could otherwise be served to a page that then
@@ -326,7 +326,14 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (url.pathname.startsWith('/assets/')) {
-    event.respondWith(cacheFirst(req));
+    // A hashed file can come from the cache for good: its name changes when its
+    // bytes do. A stable name cannot. app.js keeps its address across builds, so
+    // a cached copy pairs the previous bundle with the new index.html and the
+    // page asks for chunks the release has deleted - which is exactly "This page
+    // broke" after cat139, with a Reload button that could not clear it because
+    // the same worker answered again. Only hashed names skip the network.
+    const hashed = /-[A-Za-z0-9_-]{8,}\.(?:js|css)$/.test(url.pathname);
+    event.respondWith(hashed ? cacheFirst(req) : networkFirst(req, SHELL));
     return;
   }
 
