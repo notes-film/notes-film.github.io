@@ -1,1 +1,0 @@
-const o={},a=o;function c(r){return a[r]||""}function e(r,t="w1280"){return""}function i(r){const t=c(r);if(!t)return"";const n="https://image.tmdb.org/t/p";return`${n}/w780${t} 780w, ${n}/w1280${t} 1280w, ${n}/original${t} 1920w`}export{i as a,e as b};
