@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <script>
+      // The document's own lang and dir are the default frame. This used to also
+      // delete notes.lang.cache to force it, which silently threw away the
+      // language a reader had chosen in settings - the key is the reader's, not
+      // the shell's, so it is only ever read here.
+      (function () {
+        try {
+          var e = document.documentElement;
+          e.lang = e.lang || 'en';
+          e.dir = e.dir || 'ltr';
+        } catch (_) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0B121B">
+    <!-- The first account request pays DNS, TLS and the API gateway's cold
+         start. Warming the connection while the page is still parsing takes
+         that off the sign-in path, which is where a cold load was slowest. -->
+    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
+    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Notes Book">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>The Tattooist of Auschwitz (2024) | Notes Book</title>
+<meta name="description" content="The powerful real-life story of Lali Sokolov, a Jewish prisoner who was tasked with tattooing ID numbers on prisoners&#39; arms in the Auschwitz-Birkenau concentration camp during World War II.">
+<meta name="robots" content="index,follow">
+<meta property="og:site_name" content="Notes Book">
+<meta property="og:type" content="video.tv_show">
+<meta property="og:title" content="The Tattooist of Auschwitz (2024) | Notes Book">
+<meta property="og:description" content="The powerful real-life story of Lali Sokolov, a Jewish prisoner who was tasked with tattooing ID numbers on prisoners&#39; arms in the Auschwitz-Birkenau concentration camp during World War II.">
+<meta name="twitter:title" content="The Tattooist of Auschwitz (2024) | Notes Book">
+<meta name="twitter:description" content="The powerful real-life story of Lali Sokolov, a Jewish prisoner who was tasked with tattooing ID numbers on prisoners&#39; arms in the Auschwitz-Birkenau concentration camp during World War II.">
+<link rel="canonical" href="https://notes-film.github.io/show/the-tattooist-of-auschwitz-2024/">
+<meta property="og:url" content="https://notes-film.github.io/show/the-tattooist-of-auschwitz-2024/">
+<meta property="og:image" content="https://image.tmdb.org/t/p/w500/nAdgX2CmkrNaRTJelFlBkpRQO0b.jpg">
+<meta property="og:image:alt" content="The Tattooist of Auschwitz (2024) | Notes Book">
+<meta name="twitter:image" content="https://image.tmdb.org/t/p/w500/nAdgX2CmkrNaRTJelFlBkpRQO0b.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json" id="notes-jsonld">{"@context":"https://schema.org","@type":"TVSeries","name":"The Tattooist of Auschwitz","startDate":"2024","image":"https://image.tmdb.org/t/p/w500/nAdgX2CmkrNaRTJelFlBkpRQO0b.jpg","description":"The powerful real-life story of Lali Sokolov, a Jewish prisoner who was tasked with tattooing ID numbers on prisoners' arms in the Auschwitz-Birkenau concentration camp during World War II."}</script>
+
+    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
+#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
+#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
+#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
+#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
+    </style>
+    <link rel="modulepreload" crossorigin href="/assets/app.js">
+    <script type="module" crossorigin src="/assets/app.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/app.css">
+  </head>
+  <body>
+    <!-- Launch screen: the brand mark over the app while the first paint is
+         built, then it fades out. Inline and dependency-free so it appears
+         before the bundle, and the service worker serves this same HTML for a
+         navigation, so an installed app shows it offline too. -->
+    <div id="cb-splash" aria-hidden="true">
+      <img src="/splash-mark.png" alt="" width="104" height="104">
+    </div>
+    <style>
+      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
+      #cb-splash.is-done{opacity:0;pointer-events:none}
+      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
+    </style>
+    <script>
+      (function () {
+        window.__cbSplashDone = function () {
+          var s = document.getElementById('cb-splash');
+          if (!s || s.className.indexOf('is-done') !== -1) return;
+          s.className += ' is-done';
+          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
+        };
+        setTimeout(window.__cbSplashDone, 4000);
+      })();
+    </script>
+    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
+    <script>
+      // A confirmation link lands on this site with the result in the address
+      // hash, and the app's auth client consumes that hash as soon as it loads.
+      // Keep a copy first so the site can say what happened - confirmed, or the
+      // link was already used - instead of silently dropping the person into a
+      // page with no explanation.
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
+  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><article><a href="/shows">Series</a><h1><bdi>The Tattooist of Auschwitz</bdi></h1><p>2024</p><p>1 season</p><p dir="auto">The powerful real-life story of Lali Sokolov, a Jewish prisoner who was tasked with tattooing ID numbers on prisoners&#39; arms in the Auschwitz-Birkenau concentration camp during World War II.</p><a href="/sign-in">Sign in to track this show</a></article></noscript>
+</body>
+</html>
