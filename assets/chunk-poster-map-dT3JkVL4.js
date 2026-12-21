@@ -1,0 +1,1 @@
+import{az as r}from"./app-CbkpPPNw.js";const a="/data/poster-paths.13977ebb3df5.json";let o=null;function c(){return o||(o=fetch(a,{credentials:"omit"}).then(t=>t.ok?t.json():{}).then(t=>{const s=Object.entries(t).map(([n,e])=>({id:n,poster:e&&typeof e=="object"?e.tmdb:null}));r(s)}).catch(()=>{})),o}export{c as e};
