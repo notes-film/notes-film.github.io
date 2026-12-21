@@ -2,36 +2,13 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
-    <!-- The first account request pays DNS, TLS and the API gateway's cold
-         start. Warming the connection while the page is still parsing takes
-         that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
+    
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Ride Along (2014)</title>
 <meta name="description" content="For the past two years, high-school security guard Ben has been trying to show decorated APD detective James that he&#39;s more than just a video-game junkie who&#39;s unworthy of…">
 <meta name="robots" content="index,follow">
@@ -39,65 +16,27 @@
 <meta property="og:type" content="video.movie">
 <meta property="og:title" content="Notes Book | Ride Along (2014)">
 <meta property="og:description" content="For the past two years, high-school security guard Ben has been trying to show decorated APD detective James that he&#39;s more than just a video-game junkie who&#39;s unworthy of…">
-<meta name="twitter:title" content="Notes Book | Ride Along (2014)">
-<meta name="twitter:description" content="For the past two years, high-school security guard Ben has been trying to show decorated APD detective James that he&#39;s more than just a video-game junkie who&#39;s unworthy of…">
 <link rel="canonical" href="https://notes-film.github.io/film/ride-along-2014/">
 <meta property="og:url" content="https://notes-film.github.io/film/ride-along-2014/">
 <meta property="og:image" content="https://image.tmdb.org/t/p/w780/qrt65VVaP5DEEBZgB5XYctA82Qv.jpg">
-<meta property="og:image:alt" content="Notes Book | Ride Along (2014)">
 <meta name="twitter:image" content="https://image.tmdb.org/t/p/w780/qrt65VVaP5DEEBZgB5XYctA82Qv.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json" id="notes-jsonld">{"@context":"https://schema.org","@type":"Movie","name":"Ride Along","url":"https://notes-film.github.io/film/ride-along-2014/","description":"For the past two years, high-school security guard Ben has been trying to show decorated APD detective James that he's more than just a video-game junkie who's unworthy of…","image":"https://image.tmdb.org/t/p/w780/qrt65VVaP5DEEBZgB5XYctA82Qv.jpg","datePublished":"2014","alternateName":"جولة مع شرطي","duration":"PT99M","director":[{"@type":"Person","name":"Tim Story"}],"actor":[{"@type":"Person","name":"Ice Cube"},{"@type":"Person","name":"Kevin Hart"},{"@type":"Person","name":"John Leguizamo"},{"@type":"Person","name":"Bruce McGill"},{"@type":"Person","name":"Tika Sumpter"},{"@type":"Person","name":"Bryan Callen"},{"@type":"Person","name":"Laurence Fishburne"},{"@type":"Person","name":"Dwayne L. Brown"}],"genre":["action","comedy"]}</script>
+<script type="application/ld+json" id="notes-jsonld">{"@context":"https://schema.org","@type":"Movie","name":"Ride Along","url":"https://notes-film.github.io/film/ride-along-2014/","description":"For the past two years, high-school security guard Ben has been trying to show decorated APD detective James that he's more than just a video-game junkie who's unworthy of…","image":"https://image.tmdb.org/t/p/w780/qrt65VVaP5DEEBZgB5XYctA82Qv.jpg","datePublished":"2014","duration":"PT99M","director":[{"@type":"Person","name":"Tim Story"}],"actor":[{"@type":"Person","name":"Ice Cube"},{"@type":"Person","name":"Kevin Hart"},{"@type":"Person","name":"John Leguizamo"}],"genre":["action","comedy"]}</script>
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+</head>
   <body>
-    <!-- Launch screen: the brand mark over the app while the first paint is
-         built, then it fades out. Inline and dependency-free so it appears
-         before the bundle, and the service worker serves this same HTML for a
-         navigation, so an installed app shows it offline too. -->
+    
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><article><a href="/films">Film catalogue</a><h1><bdi>Ride Along (2014)</bdi></h1><p>جولة مع شرطي</p><p dir="auto">اقترح على أخت هذا الشرطي؟ خطأ الصاعد. على مدار العامين الماضيين ، كان حارس أمن المدرسة الثانوية بن يحاول أن يظهر لمحقق جيمس أنه أكثر من مجرد مدمن ألعاب فيديو لا يستحق أخت جيمس ، أنجيلا. عندما يتم قبول بن أخيرا في الأكاديمية ، يعتقد أنه حصل على احترام الشرطي المخضرم ويطلب مباركته للزواج من أنجيلا. مع العلم أن الركوب سيظهر ما إذا كان لدى بن ما يلزم لرعاية أخته ، يدعوه جيمس في نوبة مصممة لتخويف المتدرب. ولكن عندما تقودهم الليلة البرية إلى أكثر المجرمين شهرة في المدينة ، سيجد جيمس أن فم شريكه الجديد سريع الإطلاق لا يقل خطورة عن الرصاص الذي يسرع عليه.</p><p>Director: <bdi>Tim Story</bdi></p><a href="/sign-in">Sign in to rate this film</a></article></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts"><img src="https://image.tmdb.org/t/p/w342/qrt65VVaP5DEEBZgB5XYctA82Qv.jpg" alt="Poster for Ride Along (2014)" width="180" height="270"><div><h1><bdi>Ride Along</bdi></h1><p dir="rtl" lang="ar"><bdi>جولة مع شرطي</bdi></p><p>2014 · 99 min</p><p>Directed by <bdi>Tim Story</bdi></p><h2>Genres</h2><ul><li>Action</li><li>Comedy</li></ul><h2>Story</h2><p dir="auto">For the past two years, high-school security guard Ben has been trying to show decorated APD detective James that he&#39;s more than just a video-game junkie who&#39;s unworthy of James&#39; sister, Angela. When Ben finally gets accepted into the academy, he thinks he&#39;s earned the seasoned policeman&#39;s respect and asks for his blessing to marry Angela. Knowing that a ride along will demonstrate if Ben has what it takes to take care of his sister, James invites him on a shift designed to scare the hell out of the trainee. But when the wild night leads them to the most notorious criminal in the city, James will find that his new partner&#39;s rapid-fire mouth is just as dangerous as the bullets speeding at it.</p><h2>Cast</h2><ul><li>Ice Cube</li><li>Kevin Hart</li><li>John Leguizamo</li><li>Bruce McGill</li><li>Tika Sumpter</li><li>Bryan Callen</li><li>Laurence Fishburne</li><li>Dwayne L. Brown</li></ul></div></div></div>
+    
+  </body>
 </html>
