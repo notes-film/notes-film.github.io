@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <script>
+      // The document's own lang and dir are the default frame. This used to also
+      // delete notes.lang.cache to force it, which silently threw away the
+      // language a reader had chosen in settings - the key is the reader's, not
+      // the shell's, so it is only ever read here.
+      (function () {
+        try {
+          var e = document.documentElement;
+          e.lang = e.lang || 'en';
+          e.dir = e.dir || 'ltr';
+        } catch (_) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0B121B">
+    <!-- The first account request pays DNS, TLS and the API gateway's cold
+         start. Warming the connection while the page is still parsing takes
+         that off the sign-in path, which is where a cold load was slowest. -->
+    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
+    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Notes Book">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Flikken (1999) | Notes Book</title>
+<meta name="description" content="Flikken was a popular Flemish-Belgian TV series about a police-department located in Ghent. The show started in 1999 and ended recently on 19 April 2009. In the series, a team of six police officers solved various crimes, petty crimes as well as organised crime. The series always aimed at showing th">
+<meta name="robots" content="index,follow">
+<meta property="og:site_name" content="Notes Book">
+<meta property="og:type" content="video.tv_show">
+<meta property="og:title" content="Flikken (1999) | Notes Book">
+<meta property="og:description" content="Flikken was a popular Flemish-Belgian TV series about a police-department located in Ghent. The show started in 1999 and ended recently on 19 April 2009. In the series, a team of six police officers solved various crimes, petty crimes as well as organised crime. The series always aimed at showing th">
+<meta name="twitter:title" content="Flikken (1999) | Notes Book">
+<meta name="twitter:description" content="Flikken was a popular Flemish-Belgian TV series about a police-department located in Ghent. The show started in 1999 and ended recently on 19 April 2009. In the series, a team of six police officers solved various crimes, petty crimes as well as organised crime. The series always aimed at showing th">
+<link rel="canonical" href="https://notes-film.github.io/show/flikken-1999/">
+<meta property="og:url" content="https://notes-film.github.io/show/flikken-1999/">
+<meta property="og:image" content="https://image.tmdb.org/t/p/w500/2PX8TBybnWPajHER2qU7zX56ctV.jpg">
+<meta property="og:image:alt" content="Flikken (1999) | Notes Book">
+<meta name="twitter:image" content="https://image.tmdb.org/t/p/w500/2PX8TBybnWPajHER2qU7zX56ctV.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json" id="notes-jsonld">{"@context":"https://schema.org","@type":"TVSeries","name":"Flikken","startDate":"1999","image":"https://image.tmdb.org/t/p/w500/2PX8TBybnWPajHER2qU7zX56ctV.jpg","description":"Flikken was a popular Flemish-Belgian TV series about a police-department located in Ghent. The show started in 1999 and ended recently on 19 April 2009. In the series, a team of six police officers solved various crimes, petty crimes as well as organised crime. The series always aimed at showing th"}</script>
+
+    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
+#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
+#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
+#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
+#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
+    </style>
+    <link rel="modulepreload" crossorigin href="/assets/app.js">
+    <script type="module" crossorigin src="/assets/app.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/app.css">
+  </head>
+  <body>
+    <!-- Launch screen: the brand mark over the app while the first paint is
+         built, then it fades out. Inline and dependency-free so it appears
+         before the bundle, and the service worker serves this same HTML for a
+         navigation, so an installed app shows it offline too. -->
+    <div id="cb-splash" aria-hidden="true">
+      <img src="/splash-mark.png" alt="" width="104" height="104">
+    </div>
+    <style>
+      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
+      #cb-splash.is-done{opacity:0;pointer-events:none}
+      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
+    </style>
+    <script>
+      (function () {
+        window.__cbSplashDone = function () {
+          var s = document.getElementById('cb-splash');
+          if (!s || s.className.indexOf('is-done') !== -1) return;
+          s.className += ' is-done';
+          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
+        };
+        setTimeout(window.__cbSplashDone, 4000);
+      })();
+    </script>
+    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
+    <script>
+      // A confirmation link lands on this site with the result in the address
+      // hash, and the app's auth client consumes that hash as soon as it loads.
+      // Keep a copy first so the site can say what happened - confirmed, or the
+      // link was already used - instead of silently dropping the person into a
+      // page with no explanation.
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
+  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><article><a href="/shows">Series</a><h1><bdi>Flikken</bdi></h1><p>1999</p><p>10 seasons</p><p dir="auto">Flikken was a popular Flemish-Belgian TV series about a police-department located in Ghent. The show started in 1999 and ended recently on 19 April 2009. In the series, a team of six police officers solved various crimes, petty crimes as well as organised crime. The series always aimed at showing the policework in a realistic way - though a little personal drama was never far off. Of all the actors that came along during the ten seasons, only Mark Tijsmans and Ludo Hellinx appeared throughout the entire series.
+
+Flikken was produced by the VRT and broadcast on Belgian public channel Eén and TROS in the Netherlands. Flikken is very popular in Belgium and the Netherlands. The show has had very high ratings of up to 1.8 million viewers during the last season.
+
+Every year the VRT organises the Flikkendag, a family day where the public can meet the actors of the show. There are many games, demonstrations of the real police and other safety organisations and performances of singers. On 18 April 2009, a special farewell party was organised in Ghent, in which the actors and crew said goodbye to their fans - thousands had assembled to watch the show on stage.</p><a href="/sign-in">Sign in to track this show</a></article></noscript>
+</body>
+</html>
