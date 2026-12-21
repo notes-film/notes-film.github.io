@@ -2,65 +2,35 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Gary Oldman</title>
-<meta name="description" content="Gary Oldman: the 58 films they appear in on Notes Book, with cast, year and details.">
+<meta name="description" content="Gary Oldman: the 60 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Notes Book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Gary Oldman">
-<meta property="og:description" content="Gary Oldman: the 58 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Gary Oldman">
-<meta name="twitter:description" content="Gary Oldman: the 58 films they appear in on Notes Book, with cast, year and details.">
+<meta property="og:description" content="Gary Oldman: the 60 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/gary-oldman/">
 <meta property="og:url" content="https://notes-film.github.io/person/gary-oldman/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Gary Oldman">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Gary Oldman</bdi></h1><p>58 films in the Notes Book catalogue.</p><ul><li><a href="/film/mank-2020"><bdi>Mank (2020)</bdi></a></li><li><a href="/film/the-dark-knight-2008"><bdi>The Dark Knight (2008)</bdi></a></li><li><a href="/film/the-dark-knight-rises-2012"><bdi>The Dark Knight Rises (2012)</bdi></a></li><li><a href="/film/paranoia-2013"><bdi>Paranoia (2013)</bdi></a></li><li><a href="/film/parthenope-2024"><bdi>Parthenope (2024)</bdi></a></li><li><a href="/film/interstate-60-2002"><bdi>Interstate 60 (2002)</bdi></a></li><li><a href="/film/quest-for-camelot-1998"><bdi>Quest for Camelot (1998)</bdi></a></li><li><a href="/film/murder-in-the-first-1995"><bdi>Murder in the First (1995)</bdi></a></li><li><a href="/film/sid-and-nancy-1986"><bdi>Sid and Nancy (1986)</bdi></a></li><li><a href="/film/the-courier-2019"><bdi>The Courier (2019)</bdi></a></li><li><a href="/film/the-scarlet-letter-1995"><bdi>The Scarlet Letter (1995)</bdi></a></li><li><a href="/film/harry-potter-and-the-order-of-the-phoenix-2007"><bdi>Harry Potter and the Order of the Phoenix (2007)</bdi></a></li><li><a href="/film/harry-potter-and-the-prisoner-of-azkaban-2004"><bdi>Harry Potter and the Prisoner of Azkaban (2004)</bdi></a></li><li><a href="/film/dawn-of-the-planet-of-the-apes-2014"><bdi>Dawn of the Planet of the Apes (2014)</bdi></a></li><li><a href="/film/leon-the-professional-1994"><bdi>Léon: The Professional (1994)</bdi></a></li><li><a href="/film/the-hitman-s-bodyguard-2017"><bdi>The Hitman&#39;s Bodyguard (2017)</bdi></a></li><li><a href="/film/the-book-of-eli-2010"><bdi>The Book of Eli (2010)</bdi></a></li><li><a href="/film/the-fifth-element-1997"><bdi>The Fifth Element (1997)</bdi></a></li><li><a href="/film/darkest-hour-2017"><bdi>Darkest Hour (2017)</bdi></a></li><li><a href="/film/hannibal-2001"><bdi>Hannibal (2001)</bdi></a></li><li><a href="/film/a-christmas-carol-2009"><bdi>A Christmas Carol (2009)</bdi></a></li><li><a href="/film/kung-fu-panda-2-2011"><bdi>Kung Fu Panda 2 (2011)</bdi></a></li><li><a href="/film/lawless-2012"><bdi>Lawless (2012)</bdi></a></li><li><a href="/film/air-force-one-1997"><bdi>Air Force One (1997)</bdi></a></li><li><a href="/film/red-riding-hood-2011"><bdi>Red Riding Hood (2011)</bdi></a></li><li><a href="/film/true-romance-1993"><bdi>True Romance (1993)</bdi></a></li><li><a href="/film/tinker-tailor-soldier-spy-2011"><bdi>Tinker Tailor Soldier Spy (2011)</bdi></a></li><li><a href="/film/robocop-2014"><bdi>RoboCop (2014)</bdi></a></li><li><a href="/film/planet-51-2009"><bdi>Planet 51 (2009)</bdi></a></li><li><a href="/film/the-woman-in-the-window-2021"><bdi>The Woman in the Window (2021)</bdi></a></li><li><a href="/film/criminal-2016"><bdi>Criminal (2016)</bdi></a></li><li><a href="/film/the-space-between-us-2017"><bdi>The Space Between Us (2017)</bdi></a></li><li><a href="/film/jfk-1991"><bdi>JFK (1991)</bdi></a></li><li><a href="/film/hunter-killer-2018"><bdi>Hunter Killer (2018)</bdi></a></li><li><a href="/film/the-unborn-2009"><bdi>The Unborn (2009)</bdi></a></li><li><a href="/film/child-44-2015"><bdi>Child 44 (2015)</bdi></a></li><li><a href="/film/lost-in-space-1998"><bdi>Lost in Space (1998)</bdi></a></li><li><a href="/film/the-laundromat-2019"><bdi>The Laundromat (2019)</bdi></a></li><li><a href="/film/tau-2018"><bdi>Tau (2018)</bdi></a></li><li><a href="/film/crisis-2021"><bdi>Crisis (2021)</bdi></a></li><li><a href="/film/immortal-beloved-1994"><bdi>Immortal Beloved (1994)</bdi></a></li><li><a href="/film/state-of-grace-1990"><bdi>State of Grace (1990)</bdi></a></li><li><a href="/film/basquiat-1996"><bdi>Basquiat (1996)</bdi></a></li><li><a href="/film/rosencrantz-guildenstern-are-dead-1991"><bdi>Rosencrantz &amp; Guildenstern Are Dead (1991)</bdi></a></li><li><a href="/film/man-down-2016"><bdi>Man Down (2016)</bdi></a></li><li><a href="/film/the-contender-2000"><bdi>The Contender (2000)</bdi></a></li><li><a href="/film/killers-anonymous-2019"><bdi>Killers Anonymous (2019)</bdi></a></li><li><a href="/film/mary-2019"><bdi>Mary (2019)</bdi></a></li><li><a href="/film/romeo-is-bleeding-1993"><bdi>Romeo Is Bleeding (1993)</bdi></a></li><li><a href="/film/guns-girls-and-gambling-2012"><bdi>Guns, Girls and Gambling (2012)</bdi></a></li><li><a href="/film/criminal-law-1989"><bdi>Criminal Law (1989)</bdi></a></li><li><a href="/film/tiptoes-2002"><bdi>Tiptoes (2002)</bdi></a></li><li><a href="/film/jesus-1999"><bdi>Jesus (1999)</bdi></a></li><li><a href="/film/prick-up-your-ears-1987"><bdi>Prick Up Your Ears (1987)</bdi></a></li><li><a href="/film/the-firm-1989"><bdi>The Firm (1989)</bdi></a></li><li><a href="/film/the-backwoods-2006"><bdi>The Backwoods (2006)</bdi></a></li><li><a href="/film/meantime-1983"><bdi>Meantime (1983)</bdi></a></li><li><a href="/film/chattahoochee-1990"><bdi>Chattahoochee (1990)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Gary Oldman</bdi></h1><p>60 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/mank-2020">Mank (2020)</a></li><li><a href="/film/the-dark-knight-2008">The Dark Knight (2008)</a></li><li><a href="/film/the-dark-knight-rises-2012">The Dark Knight Rises (2012)</a></li><li><a href="/film/paranoia-2013">Paranoia (2013)</a></li><li><a href="/film/parthenope-2024">Parthenope (2024)</a></li><li><a href="/film/interstate-60-2002">Interstate 60 (2002)</a></li><li><a href="/film/quest-for-camelot-1998">Quest for Camelot (1998)</a></li><li><a href="/film/murder-in-the-first-1995">Murder in the First (1995)</a></li><li><a href="/film/sid-and-nancy-1986">Sid and Nancy (1986)</a></li><li><a href="/film/the-courier-2019">The Courier (2019)</a></li><li><a href="/film/the-scarlet-letter-1995">The Scarlet Letter (1995)</a></li><li><a href="/film/harry-potter-and-the-order-of-the-phoenix-2007">Harry Potter and the Order of the Phoenix (2007)</a></li><li><a href="/film/harry-potter-and-the-prisoner-of-azkaban-2004">Harry Potter and the Prisoner of Azkaban (2004)</a></li><li><a href="/film/dawn-of-the-planet-of-the-apes-2014">Dawn of the Planet of the Apes (2014)</a></li><li><a href="/film/leon-the-professional-1994">Léon: The Professional (1994)</a></li><li><a href="/film/the-hitman-s-bodyguard-2017">The Hitman&#39;s Bodyguard (2017)</a></li><li><a href="/film/the-book-of-eli-2010">The Book of Eli (2010)</a></li><li><a href="/film/the-fifth-element-1997">The Fifth Element (1997)</a></li><li><a href="/film/darkest-hour-2017">Darkest Hour (2017)</a></li><li><a href="/film/hannibal-2001">Hannibal (2001)</a></li><li><a href="/film/a-christmas-carol-2009">A Christmas Carol (2009)</a></li><li><a href="/film/kung-fu-panda-2-2011">Kung Fu Panda 2 (2011)</a></li><li><a href="/film/lawless-2012">Lawless (2012)</a></li><li><a href="/film/air-force-one-1997">Air Force One (1997)</a></li><li><a href="/film/red-riding-hood-2011">Red Riding Hood (2011)</a></li><li><a href="/film/true-romance-1993">True Romance (1993)</a></li><li><a href="/film/tinker-tailor-soldier-spy-2011">Tinker Tailor Soldier Spy (2011)</a></li><li><a href="/film/robocop-2014">RoboCop (2014)</a></li><li><a href="/film/planet-51-2009">Planet 51 (2009)</a></li><li><a href="/film/the-woman-in-the-window-2021">The Woman in the Window (2021)</a></li><li><a href="/film/criminal-2016">Criminal (2016)</a></li><li><a href="/film/the-space-between-us-2017">The Space Between Us (2017)</a></li><li><a href="/film/jfk-1991">JFK (1991)</a></li><li><a href="/film/hunter-killer-2018">Hunter Killer (2018)</a></li><li><a href="/film/the-unborn-2009">The Unborn (2009)</a></li><li><a href="/film/child-44-2015">Child 44 (2015)</a></li><li><a href="/film/lost-in-space-1998">Lost in Space (1998)</a></li><li><a href="/film/the-laundromat-2019">The Laundromat (2019)</a></li><li><a href="/film/tau-2018">Tau (2018)</a></li><li><a href="/film/crisis-2021">Crisis (2021)</a></li><li><a href="/film/immortal-beloved-1994">Immortal Beloved (1994)</a></li><li><a href="/film/state-of-grace-1990">State of Grace (1990)</a></li><li><a href="/film/basquiat-1996">Basquiat (1996)</a></li><li><a href="/film/rosencrantz-guildenstern-are-dead-1991">Rosencrantz &amp; Guildenstern Are Dead (1991)</a></li><li><a href="/film/man-down-2016">Man Down (2016)</a></li><li><a href="/film/the-contender-2000">The Contender (2000)</a></li><li><a href="/film/killers-anonymous-2019">Killers Anonymous (2019)</a></li><li><a href="/film/mary-2019">Mary (2019)</a></li><li><a href="/film/romeo-is-bleeding-1993">Romeo Is Bleeding (1993)</a></li><li><a href="/film/guns-girls-and-gambling-2012">Guns, Girls and Gambling (2012)</a></li><li><a href="/film/criminal-law-1989">Criminal Law (1989)</a></li><li><a href="/film/tiptoes-2002">Tiptoes (2002)</a></li><li><a href="/film/jesus-1999">Jesus (1999)</a></li><li><a href="/film/prick-up-your-ears-1987">Prick Up Your Ears (1987)</a></li><li><a href="/film/the-firm-1989">The Firm (1989)</a></li><li><a href="/film/the-backwoods-2006">The Backwoods (2006)</a></li><li><a href="/film/meantime-1983">Meantime (1983)</a></li><li><a href="/film/chattahoochee-1990">Chattahoochee (1990)</a></li><li><a href="/film/dead-fish-2005">Dead Fish (2005)</a></li><li><a href="/film/beat-the-devil-2002">Beat the Devil (2002)</a></li></ul></div></div>
+    
+  </body>
 </html>

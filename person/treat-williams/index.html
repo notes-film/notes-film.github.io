@@ -2,65 +2,35 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Treat Williams</title>
-<meta name="description" content="Treat Williams: the 32 films they appear in on Notes Book, with cast, year and details.">
+<meta name="description" content="Treat Williams: the 33 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Notes Book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Treat Williams">
-<meta property="og:description" content="Treat Williams: the 32 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Treat Williams">
-<meta name="twitter:description" content="Treat Williams: the 32 films they appear in on Notes Book, with cast, year and details.">
+<meta property="og:description" content="Treat Williams: the 33 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/treat-williams/">
 <meta property="og:url" content="https://notes-film.github.io/person/treat-williams/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Treat Williams">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Treat Williams</bdi></h1><p>32 films in the Notes Book catalogue.</p><ul><li><a href="/film/hair-1979"><bdi>Hair (1979)</bdi></a></li><li><a href="/film/deep-rising-1998"><bdi>Deep Rising (1998)</bdi></a></li><li><a href="/film/barefoot-2014"><bdi>Barefoot (2014)</bdi></a></li><li><a href="/film/the-phantom-1996"><bdi>The Phantom (1996)</bdi></a></li><li><a href="/film/deadfall-2012"><bdi>Deadfall (2012)</bdi></a></li><li><a href="/film/the-deep-end-of-the-ocean-1999"><bdi>The Deep End of the Ocean (1999)</bdi></a></li><li><a href="/film/hollywood-ending-2002"><bdi>Hollywood Ending (2002)</bdi></a></li><li><a href="/film/what-happens-in-vegas-2008"><bdi>What Happens in Vegas (2008)</bdi></a></li><li><a href="/film/miss-congeniality-2-armed-and-fabulous-2005"><bdi>Miss Congeniality 2: Armed and Fabulous (2005)</bdi></a></li><li><a href="/film/second-act-2018"><bdi>Second Act (2018)</bdi></a></li><li><a href="/film/the-devil-s-own-1997"><bdi>The Devil&#39;s Own (1997)</bdi></a></li><li><a href="/film/in-the-blood-2014"><bdi>In the Blood (2014)</bdi></a></li><li><a href="/film/things-to-do-in-denver-when-you-re-dead-1995"><bdi>Things to Do in Denver When You&#39;re Dead (1995)</bdi></a></li><li><a href="/film/run-hide-fight-2021"><bdi>Run Hide Fight (2021)</bdi></a></li><li><a href="/film/front-of-the-class-2008"><bdi>Front of the Class (2008)</bdi></a></li><li><a href="/film/mulholland-falls-1996"><bdi>Mulholland Falls (1996)</bdi></a></li><li><a href="/film/drunk-parents-2019"><bdi>Drunk Parents (2019)</bdi></a></li><li><a href="/film/dead-heat-1988"><bdi>Dead Heat (1988)</bdi></a></li><li><a href="/film/prince-of-the-city-1981"><bdi>Prince of the City (1981)</bdi></a></li><li><a href="/film/attack-of-the-50-foot-cheerleader-2012"><bdi>Attack of the 50 Foot Cheerleader (2012)</bdi></a></li><li><a href="/film/dolly-parton-s-christmas-on-the-square-2020"><bdi>Dolly Parton&#39;s Christmas on the Square (2020)</bdi></a></li><li><a href="/film/the-substitute-2-school-s-out-1998"><bdi>The Substitute 2: School&#39;s Out (1998)</bdi></a></li><li><a href="/film/confirmation-2016"><bdi>Confirmation (2016)</bdi></a></li><li><a href="/film/flashpoint-1984"><bdi>Flashpoint (1984)</bdi></a></li><li><a href="/film/rocky-mountain-christmas-2017"><bdi>Rocky Mountain Christmas (2017)</bdi></a></li><li><a href="/film/reaching-for-the-moon-2013"><bdi>Reaching for the Moon (2013)</bdi></a></li><li><a href="/film/beyond-the-blackboard-2011"><bdi>Beyond the Blackboard (2011)</bdi></a></li><li><a href="/film/the-etruscan-smile-2018"><bdi>The Etruscan Smile (2018)</bdi></a></li><li><a href="/film/the-christmas-house-2020"><bdi>The Christmas House (2020)</bdi></a></li><li><a href="/film/smooth-talk-1985"><bdi>Smooth Talk (1985)</bdi></a></li><li><a href="/film/the-substitute-3-winner-takes-all-1999"><bdi>The Substitute 3: Winner Takes All (1999)</bdi></a></li><li><a href="/film/age-of-dinosaurs-2013"><bdi>Age of Dinosaurs (2013)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Treat Williams</bdi></h1><p>33 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/hair-1979">Hair (1979)</a></li><li><a href="/film/deep-rising-1998">Deep Rising (1998)</a></li><li><a href="/film/barefoot-2014">Barefoot (2014)</a></li><li><a href="/film/the-phantom-1996">The Phantom (1996)</a></li><li><a href="/film/deadfall-2012">Deadfall (2012)</a></li><li><a href="/film/the-deep-end-of-the-ocean-1999">The Deep End of the Ocean (1999)</a></li><li><a href="/film/hollywood-ending-2002">Hollywood Ending (2002)</a></li><li><a href="/film/what-happens-in-vegas-2008">What Happens in Vegas (2008)</a></li><li><a href="/film/miss-congeniality-2-armed-and-fabulous-2005">Miss Congeniality 2: Armed and Fabulous (2005)</a></li><li><a href="/film/second-act-2018">Second Act (2018)</a></li><li><a href="/film/the-devil-s-own-1997">The Devil&#39;s Own (1997)</a></li><li><a href="/film/in-the-blood-2014">In the Blood (2014)</a></li><li><a href="/film/things-to-do-in-denver-when-you-re-dead-1995">Things to Do in Denver When You&#39;re Dead (1995)</a></li><li><a href="/film/run-hide-fight-2021">Run Hide Fight (2021)</a></li><li><a href="/film/front-of-the-class-2008">Front of the Class (2008)</a></li><li><a href="/film/mulholland-falls-1996">Mulholland Falls (1996)</a></li><li><a href="/film/drunk-parents-2019">Drunk Parents (2019)</a></li><li><a href="/film/dead-heat-1988">Dead Heat (1988)</a></li><li><a href="/film/prince-of-the-city-1981">Prince of the City (1981)</a></li><li><a href="/film/attack-of-the-50-foot-cheerleader-2012">Attack of the 50 Foot Cheerleader (2012)</a></li><li><a href="/film/dolly-parton-s-christmas-on-the-square-2020">Dolly Parton&#39;s Christmas on the Square (2020)</a></li><li><a href="/film/the-substitute-2-school-s-out-1998">The Substitute 2: School&#39;s Out (1998)</a></li><li><a href="/film/confirmation-2016">Confirmation (2016)</a></li><li><a href="/film/flashpoint-1984">Flashpoint (1984)</a></li><li><a href="/film/rocky-mountain-christmas-2017">Rocky Mountain Christmas (2017)</a></li><li><a href="/film/reaching-for-the-moon-2013">Reaching for the Moon (2013)</a></li><li><a href="/film/beyond-the-blackboard-2011">Beyond the Blackboard (2011)</a></li><li><a href="/film/the-etruscan-smile-2018">The Etruscan Smile (2018)</a></li><li><a href="/film/the-christmas-house-2020">The Christmas House (2020)</a></li><li><a href="/film/smooth-talk-1985">Smooth Talk (1985)</a></li><li><a href="/film/the-substitute-3-winner-takes-all-1999">The Substitute 3: Winner Takes All (1999)</a></li><li><a href="/film/age-of-dinosaurs-2013">Age of Dinosaurs (2013)</a></li><li><a href="/film/the-hideout-2007">The Hideout (2007)</a></li></ul></div></div>
+    
+  </body>
 </html>

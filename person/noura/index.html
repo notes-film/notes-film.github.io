@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Noura</title>
 <meta name="description" content="Noura: the 48 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Noura">
 <meta property="og:description" content="Noura: the 48 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Noura">
-<meta name="twitter:description" content="Noura: the 48 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/noura/">
 <meta property="og:url" content="https://notes-film.github.io/person/noura/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Noura">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Noura</bdi></h1><p>48 films in the Notes Book catalogue.</p><ul><li><a href="/film/wafaa-forever-1962"><bdi>Wafaa Forever (1962)</bdi></a></li><li><a href="/film/the-confession-1965"><bdi>The Confession (1965)</bdi></a></li><li><a href="/film/the-long-nights-1967"><bdi>The Long Nights (1967)</bdi></a></li><li><a href="/film/hard-labor-hotel-1969"><bdi>Hard Labor Hotel (1969)</bdi></a></li><li><a href="/film/ya-rab-toba-1975"><bdi>Ya Rab Toba (1975)</bdi></a></li><li><a href="/film/hadha-uhibbuh-wa-hadha-uriduh-1975"><bdi>Hadha Uhibbuh wa Hadha Uriduh (1975)</bdi></a></li><li><a href="/film/and-the-time-passed-1975"><bdi>And The Time passed (1975)</bdi></a></li><li><a href="/film/e-ndama-yasqot-al-gasad-1977"><bdi>E&#39;ndama Yasqot Al-gasad (1977)</bdi></a></li><li><a href="/film/these-are-the-days-1977"><bdi>These are The Days (1977)</bdi></a></li><li><a href="/film/sunstroke-1978"><bdi>Sunstroke (1978)</bdi></a></li><li><a href="/film/the-regret-1978"><bdi>The Regret (1978)</bdi></a></li><li><a href="/film/film-1978-6"><bdi>شقة وعروسة يارب (1978)</bdi></a></li><li><a href="/film/film-1978-7"><bdi>مين مايحبش زوبه (1978)</bdi></a></li><li><a href="/film/film-1978-8"><bdi>المليونيرة النشالة (1978)</bdi></a></li><li><a href="/film/i-have-the-wallet-1978"><bdi>I Have the Wallet (1978)</bdi></a></li><li><a href="/film/my-life-is-hell-1979"><bdi>My Life is Hell (1979)</bdi></a></li><li><a href="/film/troublemaker-1980"><bdi>Troublemaker (1980)</bdi></a></li><li><a href="/film/el-abalssa-1980"><bdi>EL ABALSSA (1980)</bdi></a></li><li><a href="/film/ln-aghfer-abadan-1981"><bdi>Ln Aghfer Abadan (1981)</bdi></a></li><li><a href="/film/zahrat-el-banafsaj-1982"><bdi>Zahrat el banafsaj (1982)</bdi></a></li><li><a href="/film/deadly-jealousy-1982"><bdi>Deadly Jealousy (1982)</bdi></a></li><li><a href="/film/a-very-special-invitation-1982"><bdi>A Very Special Invitation (1982)</bdi></a></li><li><a href="/film/antar-holding-his-sword-1983"><bdi>Antar Holding His Sword (1983)</bdi></a></li><li><a href="/film/hadi-badi-1984"><bdi>Hadi Badi (1984)</bdi></a></li><li><a href="/film/but-something-remains-1984"><bdi>But Something Remains (1984)</bdi></a></li><li><a href="/film/to-whom-it-may-concern-1985"><bdi>To Whom it May Concern (1985)</bdi></a></li><li><a href="/film/spider-s-web-1985"><bdi>Spider&#39;s Web (1985)</bdi></a></li><li><a href="/film/scorpions-hill-1985"><bdi>Scorpions&#39; Hill (1985)</bdi></a></li><li><a href="/film/enheraf-1985"><bdi>Enheraf (1985)</bdi></a></li><li><a href="/film/danger-bells-1986"><bdi>Danger Bells (1986)</bdi></a></li><li><a href="/film/a-palm-and-four-fingers-1986"><bdi>A Palm and Four Fingers (1986)</bdi></a></li><li><a href="/film/travel-route-1987"><bdi>Travel Route (1987)</bdi></a></li><li><a href="/film/blood-call-1987"><bdi>Blood call (1987)</bdi></a></li><li><a href="/film/a-very-difficult-mission-1987"><bdi>A Very Difficult Mission (1987)</bdi></a></li><li><a href="/film/four-on-an-official-mission-1987"><bdi>Four On An Official Mission (1987)</bdi></a></li><li><a href="/film/the-killer-of-karmoz-1987"><bdi>The Killer Of Karmoz (1987)</bdi></a></li><li><a href="/film/almanhus-1987"><bdi>Almanhus (1987)</bdi></a></li><li><a href="/film/monsters-run-1987"><bdi>Monsters Run (1987)</bdi></a></li><li><a href="/film/the-time-of-hatem-zahran-1988"><bdi>The Time of Hatem Zahran (1988)</bdi></a></li><li><a href="/film/nahr-al-khoof-1988"><bdi>Nahr Al Khoof (1988)</bdi></a></li><li><a href="/film/clash-of-the-grandchildren-1989"><bdi>Clash of the Grandchildren (1989)</bdi></a></li><li><a href="/film/widow-of-a-living-man-1989"><bdi>Widow of a living man (1989)</bdi></a></li><li><a href="/film/the-evil-man-1989"><bdi>The Evil Man (1989)</bdi></a></li><li><a href="/film/film-1990-2"><bdi>امرأة ضلت الطريق (1990)</bdi></a></li><li><a href="/film/halqat-alrueb-1990"><bdi>Halqat alrueb (1990)</bdi></a></li><li><a href="/film/al-mufsdoon-1991"><bdi>Al-Mufsdoon (1991)</bdi></a></li><li><a href="/film/the-two-fugitives-1993"><bdi>The Two Fugitives (1993)</bdi></a></li><li><a href="/film/kamel-hamadi-ger-yenzizen-2010"><bdi>Kamel Hamadi, Ger Yenzizen (2010)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Noura</bdi></h1><p>48 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/wafaa-forever-1962">Wafaa Forever (1962)</a></li><li><a href="/film/the-confession-1965">The Confession (1965)</a></li><li><a href="/film/the-long-nights-1967">The Long Nights (1967)</a></li><li><a href="/film/hard-labor-hotel-1969">Hard Labor Hotel (1969)</a></li><li><a href="/film/ya-rab-toba-1975">Ya Rab Toba (1975)</a></li><li><a href="/film/hadha-uhibbuh-wa-hadha-uriduh-1975">Hadha Uhibbuh wa Hadha Uriduh (1975)</a></li><li><a href="/film/and-the-time-passed-1975">And The Time passed (1975)</a></li><li><a href="/film/e-ndama-yasqot-al-gasad-1977">E&#39;ndama Yasqot Al-gasad (1977)</a></li><li><a href="/film/these-are-the-days-1977">These are The Days (1977)</a></li><li><a href="/film/sunstroke-1978">Sunstroke (1978)</a></li><li><a href="/film/the-regret-1978">The Regret (1978)</a></li><li><a href="/film/film-1978-6">شقة وعروسة يارب (1978)</a></li><li><a href="/film/film-1978-7">مين مايحبش زوبه (1978)</a></li><li><a href="/film/film-1978-8">المليونيرة النشالة (1978)</a></li><li><a href="/film/i-have-the-wallet-1978">I Have the Wallet (1978)</a></li><li><a href="/film/my-life-is-hell-1979">My Life is Hell (1979)</a></li><li><a href="/film/troublemaker-1980">Troublemaker (1980)</a></li><li><a href="/film/el-abalssa-1980">EL ABALSSA (1980)</a></li><li><a href="/film/ln-aghfer-abadan-1981">Ln Aghfer Abadan (1981)</a></li><li><a href="/film/zahrat-el-banafsaj-1982">Zahrat el banafsaj (1982)</a></li><li><a href="/film/deadly-jealousy-1982">Deadly Jealousy (1982)</a></li><li><a href="/film/a-very-special-invitation-1982">A Very Special Invitation (1982)</a></li><li><a href="/film/antar-holding-his-sword-1983">Antar Holding His Sword (1983)</a></li><li><a href="/film/hadi-badi-1984">Hadi Badi (1984)</a></li><li><a href="/film/but-something-remains-1984">But Something Remains (1984)</a></li><li><a href="/film/to-whom-it-may-concern-1985">To Whom it May Concern (1985)</a></li><li><a href="/film/spider-s-web-1985">Spider&#39;s Web (1985)</a></li><li><a href="/film/scorpions-hill-1985">Scorpions&#39; Hill (1985)</a></li><li><a href="/film/enheraf-1985">Enheraf (1985)</a></li><li><a href="/film/danger-bells-1986">Danger Bells (1986)</a></li><li><a href="/film/a-palm-and-four-fingers-1986">A Palm and Four Fingers (1986)</a></li><li><a href="/film/travel-route-1987">Travel Route (1987)</a></li><li><a href="/film/blood-call-1987">Blood call (1987)</a></li><li><a href="/film/a-very-difficult-mission-1987">A Very Difficult Mission (1987)</a></li><li><a href="/film/four-on-an-official-mission-1987">Four On An Official Mission (1987)</a></li><li><a href="/film/the-killer-of-karmoz-1987">The Killer Of Karmoz (1987)</a></li><li><a href="/film/almanhus-1987">Almanhus (1987)</a></li><li><a href="/film/monsters-run-1987">Monsters Run (1987)</a></li><li><a href="/film/the-time-of-hatem-zahran-1988">The Time of Hatem Zahran (1988)</a></li><li><a href="/film/nahr-al-khoof-1988">Nahr Al Khoof (1988)</a></li><li><a href="/film/clash-of-the-grandchildren-1989">Clash of the Grandchildren (1989)</a></li><li><a href="/film/widow-of-a-living-man-1989">Widow of a living man (1989)</a></li><li><a href="/film/the-evil-man-1989">The Evil Man (1989)</a></li><li><a href="/film/film-1990-2">امرأة ضلت الطريق (1990)</a></li><li><a href="/film/halqat-alrueb-1990">Halqat alrueb (1990)</a></li><li><a href="/film/al-mufsdoon-1991">Al-Mufsdoon (1991)</a></li><li><a href="/film/the-two-fugitives-1993">The Two Fugitives (1993)</a></li><li><a href="/film/kamel-hamadi-ger-yenzizen-2010">Kamel Hamadi, Ger Yenzizen (2010)</a></li></ul></div></div>
+    
+  </body>
 </html>

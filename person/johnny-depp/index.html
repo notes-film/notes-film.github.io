@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Johnny Depp</title>
 <meta name="description" content="Johnny Depp: the 63 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Johnny Depp">
 <meta property="og:description" content="Johnny Depp: the 63 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Johnny Depp">
-<meta name="twitter:description" content="Johnny Depp: the 63 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/johnny-depp/">
 <meta property="og:url" content="https://notes-film.github.io/person/johnny-depp/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Johnny Depp">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Johnny Depp</bdi></h1><p>63 films in the Notes Book catalogue.</p><ul><li><a href="/film/nick-of-time-1995"><bdi>Nick of Time (1995)</bdi></a></li><li><a href="/film/don-juan-demarco-1994"><bdi>Don Juan DeMarco (1994)</bdi></a></li><li><a href="/film/arizona-dream-1993"><bdi>Arizona Dream (1993)</bdi></a></li><li><a href="/film/sherlock-gnomes-2018"><bdi>Sherlock Gnomes (2018)</bdi></a></li><li><a href="/film/benny-joon-1993"><bdi>Benny &amp; Joon (1993)</bdi></a></li><li><a href="/film/city-of-lies-2018"><bdi>City of Lies (2018)</bdi></a></li><li><a href="/film/jeanne-du-barry-2023"><bdi>Jeanne du Barry (2023)</bdi></a></li><li><a href="/film/the-libertine-2004"><bdi>The Libertine (2004)</bdi></a></li><li><a href="/film/pirates-of-the-caribbean-dead-man-s-chest-2006"><bdi>Pirates of the Caribbean: Dead Man&#39;s Chest (2006)</bdi></a></li><li><a href="/film/edward-scissorhands-1990"><bdi>Edward Scissorhands (1990)</bdi></a></li><li><a href="/film/pirates-of-the-caribbean-at-world-s-end-2007"><bdi>Pirates of the Caribbean: At World&#39;s End (2007)</bdi></a></li><li><a href="/film/alice-in-wonderland-2010"><bdi>Alice in Wonderland (2010)</bdi></a></li><li><a href="/film/pirates-of-the-caribbean-on-stranger-tides-2011"><bdi>Pirates of the Caribbean: On Stranger Tides (2011)</bdi></a></li><li><a href="/film/pirates-of-the-caribbean-dead-men-tell-no-tales-2017"><bdi>Pirates of the Caribbean: Dead Men Tell No Tales (2017)</bdi></a></li><li><a href="/film/fantastic-beasts-the-crimes-of-grindelwald-2018"><bdi>Fantastic Beasts: The Crimes of Grindelwald (2018)</bdi></a></li><li><a href="/film/pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003"><bdi>Pirates of the Caribbean: The Curse of the Black Pearl (2003)</bdi></a></li><li><a href="/film/charlie-and-the-chocolate-factory-2005"><bdi>Charlie and the Chocolate Factory (2005)</bdi></a></li><li><a href="/film/murder-on-the-orient-express-2017"><bdi>Murder on the Orient Express (2017)</bdi></a></li><li><a href="/film/corpse-bride-2005"><bdi>Corpse Bride (2005)</bdi></a></li><li><a href="/film/alice-through-the-looking-glass-2016"><bdi>Alice Through the Looking Glass (2016)</bdi></a></li><li><a href="/film/rango-2011"><bdi>Rango (2011)</bdi></a></li><li><a href="/film/fear-and-loathing-in-las-vegas-1998"><bdi>Fear and Loathing in Las Vegas (1998)</bdi></a></li><li><a href="/film/public-enemies-2009"><bdi>Public Enemies (2009)</bdi></a></li><li><a href="/film/donnie-brasco-1997"><bdi>Donnie Brasco (1997)</bdi></a></li><li><a href="/film/blow-2001"><bdi>Blow (2001)</bdi></a></li><li><a href="/film/into-the-woods-2014"><bdi>Into the Woods (2014)</bdi></a></li><li><a href="/film/what-s-eating-gilbert-grape-1993"><bdi>What&#39;s Eating Gilbert Grape (1993)</bdi></a></li><li><a href="/film/sleepy-hollow-1999"><bdi>Sleepy Hollow (1999)</bdi></a></li><li><a href="/film/finding-neverland-2004"><bdi>Finding Neverland (2004)</bdi></a></li><li><a href="/film/chocolat-2000"><bdi>Chocolat (2000)</bdi></a></li><li><a href="/film/black-mass-2015"><bdi>Black Mass (2015)</bdi></a></li><li><a href="/film/the-ninth-gate-1999"><bdi>The Ninth Gate (1999)</bdi></a></li><li><a href="/film/the-lone-ranger-2013"><bdi>The Lone Ranger (2013)</bdi></a></li><li><a href="/film/from-hell-2001"><bdi>From Hell (2001)</bdi></a></li><li><a href="/film/the-imaginarium-of-doctor-parnassus-2009"><bdi>The Imaginarium of Doctor Parnassus (2009)</bdi></a></li><li><a href="/film/a-nightmare-on-elm-street-1984"><bdi>A Nightmare on Elm Street (1984)</bdi></a></li><li><a href="/film/sweeney-todd-the-demon-barber-of-fleet-street-2007"><bdi>Sweeney Todd: The Demon Barber of Fleet Street (2007)</bdi></a></li><li><a href="/film/dark-shadows-2012"><bdi>Dark Shadows (2012)</bdi></a></li><li><a href="/film/secret-window-2004"><bdi>Secret Window (2004)</bdi></a></li><li><a href="/film/mortdecai-2015"><bdi>Mortdecai (2015)</bdi></a></li><li><a href="/film/transcendence-2014"><bdi>Transcendence (2014)</bdi></a></li><li><a href="/film/ed-wood-1994"><bdi>Ed Wood (1994)</bdi></a></li><li><a href="/film/once-upon-a-time-in-mexico-2003"><bdi>Once Upon a Time in Mexico (2003)</bdi></a></li><li><a href="/film/tusk-2014"><bdi>Tusk (2014)</bdi></a></li><li><a href="/film/cry-baby-1990"><bdi>Cry-Baby (1990)</bdi></a></li><li><a href="/film/dead-man-1995"><bdi>Dead Man (1995)</bdi></a></li><li><a href="/film/the-rum-diary-2011"><bdi>The Rum Diary (2011)</bdi></a></li><li><a href="/film/the-professor-2019"><bdi>The Professor (2019)</bdi></a></li><li><a href="/film/the-astronaut-s-wife-1999"><bdi>The Astronaut&#39;s Wife (1999)</bdi></a></li><li><a href="/film/waiting-for-the-barbarians-2020"><bdi>Waiting for the Barbarians (2020)</bdi></a></li><li><a href="/film/ebenezer-2026"><bdi>Ebenezer (2026)</bdi></a></li><li><a href="/film/before-night-falls-2000"><bdi>Before Night Falls (2000)</bdi></a></li><li><a href="/film/minamata-2020"><bdi>Minamata (2020)</bdi></a></li><li><a href="/film/the-man-who-cried-2000"><bdi>The Man Who Cried (2000)</bdi></a></li><li><a href="/film/london-fields-2018"><bdi>London Fields (2018)</bdi></a></li><li><a href="/film/lost-in-la-mancha-2002"><bdi>Lost in La Mancha (2002)</bdi></a></li><li><a href="/film/private-resort-1985"><bdi>Private Resort (1985)</bdi></a></li><li><a href="/film/when-you-re-strange-2010"><bdi>When You&#39;re Strange (2010)</bdi></a></li><li><a href="/film/the-brave-1997"><bdi>The Brave (1997)</bdi></a></li><li><a href="/film/gonzo-the-life-and-work-of-dr-hunter-s-thompson-2008"><bdi>Gonzo: The Life and Work of Dr. Hunter S. Thompson (2008)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Johnny Depp</bdi></h1><p>63 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/nick-of-time-1995">Nick of Time (1995)</a></li><li><a href="/film/don-juan-demarco-1994">Don Juan DeMarco (1994)</a></li><li><a href="/film/arizona-dream-1993">Arizona Dream (1993)</a></li><li><a href="/film/sherlock-gnomes-2018">Sherlock Gnomes (2018)</a></li><li><a href="/film/benny-joon-1993">Benny &amp; Joon (1993)</a></li><li><a href="/film/city-of-lies-2018">City of Lies (2018)</a></li><li><a href="/film/jeanne-du-barry-2023">Jeanne du Barry (2023)</a></li><li><a href="/film/the-libertine-2004">The Libertine (2004)</a></li><li><a href="/film/pirates-of-the-caribbean-dead-man-s-chest-2006">Pirates of the Caribbean: Dead Man&#39;s Chest (2006)</a></li><li><a href="/film/edward-scissorhands-1990">Edward Scissorhands (1990)</a></li><li><a href="/film/pirates-of-the-caribbean-at-world-s-end-2007">Pirates of the Caribbean: At World&#39;s End (2007)</a></li><li><a href="/film/alice-in-wonderland-2010">Alice in Wonderland (2010)</a></li><li><a href="/film/pirates-of-the-caribbean-on-stranger-tides-2011">Pirates of the Caribbean: On Stranger Tides (2011)</a></li><li><a href="/film/pirates-of-the-caribbean-dead-men-tell-no-tales-2017">Pirates of the Caribbean: Dead Men Tell No Tales (2017)</a></li><li><a href="/film/fantastic-beasts-the-crimes-of-grindelwald-2018">Fantastic Beasts: The Crimes of Grindelwald (2018)</a></li><li><a href="/film/pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003">Pirates of the Caribbean: The Curse of the Black Pearl (2003)</a></li><li><a href="/film/charlie-and-the-chocolate-factory-2005">Charlie and the Chocolate Factory (2005)</a></li><li><a href="/film/murder-on-the-orient-express-2017">Murder on the Orient Express (2017)</a></li><li><a href="/film/corpse-bride-2005">Corpse Bride (2005)</a></li><li><a href="/film/alice-through-the-looking-glass-2016">Alice Through the Looking Glass (2016)</a></li><li><a href="/film/rango-2011">Rango (2011)</a></li><li><a href="/film/fear-and-loathing-in-las-vegas-1998">Fear and Loathing in Las Vegas (1998)</a></li><li><a href="/film/public-enemies-2009">Public Enemies (2009)</a></li><li><a href="/film/donnie-brasco-1997">Donnie Brasco (1997)</a></li><li><a href="/film/blow-2001">Blow (2001)</a></li><li><a href="/film/into-the-woods-2014">Into the Woods (2014)</a></li><li><a href="/film/what-s-eating-gilbert-grape-1993">What&#39;s Eating Gilbert Grape (1993)</a></li><li><a href="/film/sleepy-hollow-1999">Sleepy Hollow (1999)</a></li><li><a href="/film/finding-neverland-2004">Finding Neverland (2004)</a></li><li><a href="/film/chocolat-2000">Chocolat (2000)</a></li><li><a href="/film/black-mass-2015">Black Mass (2015)</a></li><li><a href="/film/the-ninth-gate-1999">The Ninth Gate (1999)</a></li><li><a href="/film/the-lone-ranger-2013">The Lone Ranger (2013)</a></li><li><a href="/film/from-hell-2001">From Hell (2001)</a></li><li><a href="/film/the-imaginarium-of-doctor-parnassus-2009">The Imaginarium of Doctor Parnassus (2009)</a></li><li><a href="/film/a-nightmare-on-elm-street-1984">A Nightmare on Elm Street (1984)</a></li><li><a href="/film/sweeney-todd-the-demon-barber-of-fleet-street-2007">Sweeney Todd: The Demon Barber of Fleet Street (2007)</a></li><li><a href="/film/dark-shadows-2012">Dark Shadows (2012)</a></li><li><a href="/film/secret-window-2004">Secret Window (2004)</a></li><li><a href="/film/mortdecai-2015">Mortdecai (2015)</a></li><li><a href="/film/transcendence-2014">Transcendence (2014)</a></li><li><a href="/film/ed-wood-1994">Ed Wood (1994)</a></li><li><a href="/film/once-upon-a-time-in-mexico-2003">Once Upon a Time in Mexico (2003)</a></li><li><a href="/film/tusk-2014">Tusk (2014)</a></li><li><a href="/film/cry-baby-1990">Cry-Baby (1990)</a></li><li><a href="/film/dead-man-1995">Dead Man (1995)</a></li><li><a href="/film/the-rum-diary-2011">The Rum Diary (2011)</a></li><li><a href="/film/the-professor-2019">The Professor (2019)</a></li><li><a href="/film/the-astronaut-s-wife-1999">The Astronaut&#39;s Wife (1999)</a></li><li><a href="/film/waiting-for-the-barbarians-2020">Waiting for the Barbarians (2020)</a></li><li><a href="/film/ebenezer-2026">Ebenezer (2026)</a></li><li><a href="/film/before-night-falls-2000">Before Night Falls (2000)</a></li><li><a href="/film/minamata-2020">Minamata (2020)</a></li><li><a href="/film/the-man-who-cried-2000">The Man Who Cried (2000)</a></li><li><a href="/film/london-fields-2018">London Fields (2018)</a></li><li><a href="/film/lost-in-la-mancha-2002">Lost in La Mancha (2002)</a></li><li><a href="/film/private-resort-1985">Private Resort (1985)</a></li><li><a href="/film/when-you-re-strange-2010">When You&#39;re Strange (2010)</a></li><li><a href="/film/the-brave-1997">The Brave (1997)</a></li><li><a href="/film/gonzo-the-life-and-work-of-dr-hunter-s-thompson-2008">Gonzo: The Life and Work of Dr. Hunter S. Thompson (2008)</a></li></ul></div></div>
+    
+  </body>
 </html>

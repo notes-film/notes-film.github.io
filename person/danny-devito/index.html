@@ -2,65 +2,35 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Danny DeVito</title>
-<meta name="description" content="Danny DeVito: the 56 films they appear in on Notes Book, with cast, year and details.">
+<meta name="description" content="Danny DeVito: the 57 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Notes Book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Danny DeVito">
-<meta property="og:description" content="Danny DeVito: the 56 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Danny DeVito">
-<meta name="twitter:description" content="Danny DeVito: the 56 films they appear in on Notes Book, with cast, year and details.">
+<meta property="og:description" content="Danny DeVito: the 57 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/danny-devito/">
 <meta property="og:url" content="https://notes-film.github.io/person/danny-devito/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Danny DeVito">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Danny DeVito</bdi></h1><p>56 films in the Notes Book catalogue.</p><ul><li><a href="/film/terms-of-endearment-1983"><bdi>Terms of Endearment (1983)</bdi></a></li><li><a href="/film/jim-andy-the-great-beyond-featuring-a-very-special-contractually-obligated-mention-of-tony-clifton-2017"><bdi>Jim &amp; Andy: The Great Beyond - Featuring a Very Special, Contractually Obligated Mention of Tony Clifton (2017)</bdi></a></li><li><a href="/film/throw-momma-from-the-train-1987"><bdi>Throw Momma from the Train (1987)</bdi></a></li><li><a href="/film/deck-the-halls-2006"><bdi>Deck the Halls (2006)</bdi></a></li><li><a href="/film/anything-else-2003"><bdi>Anything Else (2003)</bdi></a></li><li><a href="/film/heist-2001"><bdi>Heist (2001)</bdi></a></li><li><a href="/film/the-one-and-only-ivan-2020"><bdi>The One and Only Ivan (2020)</bdi></a></li><li><a href="/film/mars-attacks-1996"><bdi>Mars Attacks! (1996)</bdi></a></li><li><a href="/film/matilda-1996"><bdi>Matilda (1996)</bdi></a></li><li><a href="/film/dumbo-2019"><bdi>Dumbo (2019)</bdi></a></li><li><a href="/film/batman-returns-1992"><bdi>Batman Returns (1992)</bdi></a></li><li><a href="/film/hercules-1997"><bdi>Hercules (1997)</bdi></a></li><li><a href="/film/l-a-confidential-1997"><bdi>L.A. Confidential (1997)</bdi></a></li><li><a href="/film/the-lorax-2012"><bdi>The Lorax (2012)</bdi></a></li><li><a href="/film/migration-2023"><bdi>Migration (2023)</bdi></a></li><li><a href="/film/man-on-the-moon-1999"><bdi>Man on the Moon (1999)</bdi></a></li><li><a href="/film/twins-1988"><bdi>Twins (1988)</bdi></a></li><li><a href="/film/junior-1994"><bdi>Junior (1994)</bdi></a></li><li><a href="/film/smallfoot-2018"><bdi>Smallfoot (2018)</bdi></a></li><li><a href="/film/the-rainmaker-1997"><bdi>The Rainmaker (1997)</bdi></a></li><li><a href="/film/the-jewel-of-the-nile-1985"><bdi>The Jewel of the Nile (1985)</bdi></a></li><li><a href="/film/the-war-of-the-roses-1989"><bdi>The War of the Roses (1989)</bdi></a></li><li><a href="/film/haunted-mansion-2023"><bdi>Haunted Mansion (2023)</bdi></a></li><li><a href="/film/when-in-rome-2010"><bdi>When in Rome (2010)</bdi></a></li><li><a href="/film/get-shorty-1995"><bdi>Get Shorty (1995)</bdi></a></li><li><a href="/film/look-who-s-talking-now-1993"><bdi>Look Who&#39;s Talking Now! (1993)</bdi></a></li><li><a href="/film/ruthless-people-1986"><bdi>Ruthless People (1986)</bdi></a></li><li><a href="/film/death-to-smoochy-2002"><bdi>Death to Smoochy (2002)</bdi></a></li><li><a href="/film/hoffa-1992"><bdi>Hoffa (1992)</bdi></a></li><li><a href="/film/the-big-kahuna-1999"><bdi>The Big Kahuna (1999)</bdi></a></li><li><a href="/film/what-s-the-worst-that-could-happen-2001"><bdi>What&#39;s the Worst That Could Happen? (2001)</bdi></a></li><li><a href="/film/renaissance-man-1994"><bdi>Renaissance Man (1994)</bdi></a></li><li><a href="/film/solitary-man-2009"><bdi>Solitary Man (2009)</bdi></a></li><li><a href="/film/wiener-dog-2016"><bdi>Wiener-Dog (2016)</bdi></a></li><li><a href="/film/christmas-in-love-2004"><bdi>Christmas in Love (2004)</bdi></a></li><li><a href="/film/the-survivor-2022"><bdi>The Survivor (2022)</bdi></a></li><li><a href="/film/animal-crackers-2018"><bdi>Animal Crackers (2018)</bdi></a></li><li><a href="/film/drowning-mona-2000"><bdi>Drowning Mona (2000)</bdi></a></li><li><a href="/film/the-comedian-2016"><bdi>The Comedian (2016)</bdi></a></li><li><a href="/film/even-money-2007"><bdi>Even Money (2007)</bdi></a></li><li><a href="/film/a-sudden-case-of-christmas-2024"><bdi>A Sudden Case of Christmas (2024)</bdi></a></li><li><a href="/film/other-people-s-money-1991"><bdi>Other People&#39;s Money (1991)</bdi></a></li><li><a href="/film/hotel-noir-2012"><bdi>Hotel Noir (2012)</bdi></a></li><li><a href="/film/girl-walks-into-a-bar-2011"><bdi>Girl Walks Into a Bar (2011)</bdi></a></li><li><a href="/film/my-little-pony-the-movie-1986"><bdi>My Little Pony: The Movie (1986)</bdi></a></li><li><a href="/film/poolman-2024"><bdi>Poolman (2024)</bdi></a></li><li><a href="/film/goin-south-1978"><bdi>Goin&#39; South (1978)</bdi></a></li><li><a href="/film/tin-men-1987"><bdi>Tin Men (1987)</bdi></a></li><li><a href="/film/wise-guys-1986"><bdi>Wise Guys (1986)</bdi></a></li><li><a href="/film/nobel-son-2007"><bdi>Nobel Son (2007)</bdi></a></li><li><a href="/film/jack-the-bear-1993"><bdi>Jack the Bear (1993)</bdi></a></li><li><a href="/film/relative-strangers-2006"><bdi>Relative Strangers (2006)</bdi></a></li><li><a href="/film/the-good-night-2007"><bdi>The Good Night (2007)</bdi></a></li><li><a href="/film/screwed-2000"><bdi>Screwed (2000)</bdi></a></li><li><a href="/film/living-out-loud-1998"><bdi>Living Out Loud (1998)</bdi></a></li><li><a href="/film/house-broken-2009"><bdi>House Broken (2009)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Danny DeVito</bdi></h1><p>57 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/terms-of-endearment-1983">Terms of Endearment (1983)</a></li><li><a href="/film/jim-andy-the-great-beyond-featuring-a-very-special-contractually-obligated-mention-of-tony-clifton-2017">Jim &amp; Andy: The Great Beyond - Featuring a Very Special, Contractually Obligated Mention of Tony Clifton (2017)</a></li><li><a href="/film/throw-momma-from-the-train-1987">Throw Momma from the Train (1987)</a></li><li><a href="/film/deck-the-halls-2006">Deck the Halls (2006)</a></li><li><a href="/film/anything-else-2003">Anything Else (2003)</a></li><li><a href="/film/heist-2001">Heist (2001)</a></li><li><a href="/film/the-one-and-only-ivan-2020">The One and Only Ivan (2020)</a></li><li><a href="/film/mars-attacks-1996">Mars Attacks! (1996)</a></li><li><a href="/film/matilda-1996">Matilda (1996)</a></li><li><a href="/film/dumbo-2019">Dumbo (2019)</a></li><li><a href="/film/batman-returns-1992">Batman Returns (1992)</a></li><li><a href="/film/hercules-1997">Hercules (1997)</a></li><li><a href="/film/l-a-confidential-1997">L.A. Confidential (1997)</a></li><li><a href="/film/the-lorax-2012">The Lorax (2012)</a></li><li><a href="/film/migration-2023">Migration (2023)</a></li><li><a href="/film/man-on-the-moon-1999">Man on the Moon (1999)</a></li><li><a href="/film/twins-1988">Twins (1988)</a></li><li><a href="/film/junior-1994">Junior (1994)</a></li><li><a href="/film/smallfoot-2018">Smallfoot (2018)</a></li><li><a href="/film/the-rainmaker-1997">The Rainmaker (1997)</a></li><li><a href="/film/the-jewel-of-the-nile-1985">The Jewel of the Nile (1985)</a></li><li><a href="/film/the-war-of-the-roses-1989">The War of the Roses (1989)</a></li><li><a href="/film/haunted-mansion-2023">Haunted Mansion (2023)</a></li><li><a href="/film/when-in-rome-2010">When in Rome (2010)</a></li><li><a href="/film/get-shorty-1995">Get Shorty (1995)</a></li><li><a href="/film/look-who-s-talking-now-1993">Look Who&#39;s Talking Now! (1993)</a></li><li><a href="/film/ruthless-people-1986">Ruthless People (1986)</a></li><li><a href="/film/death-to-smoochy-2002">Death to Smoochy (2002)</a></li><li><a href="/film/hoffa-1992">Hoffa (1992)</a></li><li><a href="/film/the-big-kahuna-1999">The Big Kahuna (1999)</a></li><li><a href="/film/what-s-the-worst-that-could-happen-2001">What&#39;s the Worst That Could Happen? (2001)</a></li><li><a href="/film/renaissance-man-1994">Renaissance Man (1994)</a></li><li><a href="/film/solitary-man-2009">Solitary Man (2009)</a></li><li><a href="/film/wiener-dog-2016">Wiener-Dog (2016)</a></li><li><a href="/film/christmas-in-love-2004">Christmas in Love (2004)</a></li><li><a href="/film/the-survivor-2022">The Survivor (2022)</a></li><li><a href="/film/animal-crackers-2018">Animal Crackers (2018)</a></li><li><a href="/film/drowning-mona-2000">Drowning Mona (2000)</a></li><li><a href="/film/the-comedian-2016">The Comedian (2016)</a></li><li><a href="/film/even-money-2007">Even Money (2007)</a></li><li><a href="/film/a-sudden-case-of-christmas-2024">A Sudden Case of Christmas (2024)</a></li><li><a href="/film/other-people-s-money-1991">Other People&#39;s Money (1991)</a></li><li><a href="/film/hotel-noir-2012">Hotel Noir (2012)</a></li><li><a href="/film/girl-walks-into-a-bar-2011">Girl Walks Into a Bar (2011)</a></li><li><a href="/film/my-little-pony-the-movie-1986">My Little Pony: The Movie (1986)</a></li><li><a href="/film/poolman-2024">Poolman (2024)</a></li><li><a href="/film/goin-south-1978">Goin&#39; South (1978)</a></li><li><a href="/film/tin-men-1987">Tin Men (1987)</a></li><li><a href="/film/wise-guys-1986">Wise Guys (1986)</a></li><li><a href="/film/nobel-son-2007">Nobel Son (2007)</a></li><li><a href="/film/jack-the-bear-1993">Jack the Bear (1993)</a></li><li><a href="/film/relative-strangers-2006">Relative Strangers (2006)</a></li><li><a href="/film/the-good-night-2007">The Good Night (2007)</a></li><li><a href="/film/screwed-2000">Screwed (2000)</a></li><li><a href="/film/living-out-loud-1998">Living Out Loud (1998)</a></li><li><a href="/film/house-broken-2009">House Broken (2009)</a></li><li><a href="/film/just-add-water-2008">Just Add Water (2008)</a></li></ul></div></div>
+    
+  </body>
 </html>

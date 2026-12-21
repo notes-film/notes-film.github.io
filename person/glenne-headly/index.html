@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Glenne Headly</title>
 <meta name="description" content="Glenne Headly: the 24 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Glenne Headly">
 <meta property="og:description" content="Glenne Headly: the 24 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Glenne Headly">
-<meta name="twitter:description" content="Glenne Headly: the 24 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/glenne-headly/">
 <meta property="og:url" content="https://notes-film.github.io/person/glenne-headly/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Glenne Headly">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Glenne Headly</bdi></h1><p>24 films in the Notes Book catalogue.</p><ul><li><a href="/film/confessions-of-a-teenage-drama-queen-2004"><bdi>Confessions of a Teenage Drama Queen (2004)</bdi></a></li><li><a href="/film/the-joneses-2010"><bdi>The Joneses (2010)</bdi></a></li><li><a href="/film/don-jon-2013"><bdi>Don Jon (2013)</bdi></a></li><li><a href="/film/the-circle-2017"><bdi>The Circle (2017)</bdi></a></li><li><a href="/film/babe-pig-in-the-city-1998"><bdi>Babe: Pig in the City (1998)</bdi></a></li><li><a href="/film/dick-tracy-1990"><bdi>Dick Tracy (1990)</bdi></a></li><li><a href="/film/dirty-rotten-scoundrels-1988"><bdi>Dirty Rotten Scoundrels (1988)</bdi></a></li><li><a href="/film/mr-holland-s-opus-1995"><bdi>Mr. Holland&#39;s Opus (1995)</bdi></a></li><li><a href="/film/sgt-bilko-1996"><bdi>Sgt. Bilko (1996)</bdi></a></li><li><a href="/film/what-s-the-worst-that-could-happen-2001"><bdi>What&#39;s the Worst That Could Happen? (2001)</bdi></a></li><li><a href="/film/2-days-in-the-valley-1996"><bdi>2 Days in the Valley (1996)</bdi></a></li><li><a href="/film/just-getting-started-2017"><bdi>Just Getting Started (2017)</bdi></a></li><li><a href="/film/getting-even-with-dad-1994"><bdi>Getting Even with Dad (1994)</bdi></a></li><li><a href="/film/mortal-thoughts-1991"><bdi>Mortal Thoughts (1991)</bdi></a></li><li><a href="/film/fandango-1985"><bdi>Fandango (1985)</bdi></a></li><li><a href="/film/eulogy-2004"><bdi>Eulogy (2004)</bdi></a></li><li><a href="/film/timecode-2000"><bdi>Timecode (2000)</bdi></a></li><li><a href="/film/bastard-out-of-carolina-1996"><bdi>Bastard Out of Carolina (1996)</bdi></a></li><li><a href="/film/kit-kittredge-an-american-girl-2008"><bdi>Kit Kittredge: An American Girl (2008)</bdi></a></li><li><a href="/film/around-the-bend-2004"><bdi>Around the Bend (2004)</bdi></a></li><li><a href="/film/strange-weather-2016"><bdi>Strange Weather (2016)</bdi></a></li><li><a href="/film/paperhouse-1988"><bdi>Paperhouse (1988)</bdi></a></li><li><a href="/film/breakfast-of-champions-1999"><bdi>Breakfast of Champions (1999)</bdi></a></li><li><a href="/film/nadine-1987"><bdi>Nadine (1987)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Glenne Headly</bdi></h1><p>24 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/confessions-of-a-teenage-drama-queen-2004">Confessions of a Teenage Drama Queen (2004)</a></li><li><a href="/film/the-joneses-2010">The Joneses (2010)</a></li><li><a href="/film/don-jon-2013">Don Jon (2013)</a></li><li><a href="/film/the-circle-2017">The Circle (2017)</a></li><li><a href="/film/babe-pig-in-the-city-1998">Babe: Pig in the City (1998)</a></li><li><a href="/film/dick-tracy-1990">Dick Tracy (1990)</a></li><li><a href="/film/dirty-rotten-scoundrels-1988">Dirty Rotten Scoundrels (1988)</a></li><li><a href="/film/mr-holland-s-opus-1995">Mr. Holland&#39;s Opus (1995)</a></li><li><a href="/film/sgt-bilko-1996">Sgt. Bilko (1996)</a></li><li><a href="/film/what-s-the-worst-that-could-happen-2001">What&#39;s the Worst That Could Happen? (2001)</a></li><li><a href="/film/2-days-in-the-valley-1996">2 Days in the Valley (1996)</a></li><li><a href="/film/just-getting-started-2017">Just Getting Started (2017)</a></li><li><a href="/film/getting-even-with-dad-1994">Getting Even with Dad (1994)</a></li><li><a href="/film/mortal-thoughts-1991">Mortal Thoughts (1991)</a></li><li><a href="/film/fandango-1985">Fandango (1985)</a></li><li><a href="/film/eulogy-2004">Eulogy (2004)</a></li><li><a href="/film/timecode-2000">Timecode (2000)</a></li><li><a href="/film/bastard-out-of-carolina-1996">Bastard Out of Carolina (1996)</a></li><li><a href="/film/kit-kittredge-an-american-girl-2008">Kit Kittredge: An American Girl (2008)</a></li><li><a href="/film/around-the-bend-2004">Around the Bend (2004)</a></li><li><a href="/film/strange-weather-2016">Strange Weather (2016)</a></li><li><a href="/film/paperhouse-1988">Paperhouse (1988)</a></li><li><a href="/film/breakfast-of-champions-1999">Breakfast of Champions (1999)</a></li><li><a href="/film/nadine-1987">Nadine (1987)</a></li></ul></div></div>
+    
+  </body>
 </html>

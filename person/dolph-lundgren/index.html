@@ -2,65 +2,35 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Dolph Lundgren</title>
-<meta name="description" content="Dolph Lundgren: the 69 films they appear in on Notes Book, with cast, year and details.">
+<meta name="description" content="Dolph Lundgren: the 72 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Notes Book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Dolph Lundgren">
-<meta property="og:description" content="Dolph Lundgren: the 69 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Dolph Lundgren">
-<meta name="twitter:description" content="Dolph Lundgren: the 69 films they appear in on Notes Book, with cast, year and details.">
+<meta property="og:description" content="Dolph Lundgren: the 72 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/dolph-lundgren/">
 <meta property="og:url" content="https://notes-film.github.io/person/dolph-lundgren/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Dolph Lundgren">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Dolph Lundgren</bdi></h1><p>69 films in the Notes Book catalogue.</p><ul><li><a href="/film/the-punisher-1989"><bdi>The Punisher (1989)</bdi></a></li><li><a href="/film/showdown-in-little-tokyo-1991"><bdi>Showdown in Little Tokyo (1991)</bdi></a></li><li><a href="/film/mike-nick-nick-alice-2026"><bdi>Mike &amp; Nick &amp; Nick &amp; Alice (2026)</bdi></a></li><li><a href="/film/universal-soldier-regeneration-2010"><bdi>Universal Soldier: Regeneration (2010)</bdi></a></li><li><a href="/film/universal-soldier-day-of-reckoning-2012"><bdi>Universal Soldier: Day of Reckoning (2012)</bdi></a></li><li><a href="/film/aquaman-2018"><bdi>Aquaman (2018)</bdi></a></li><li><a href="/film/the-expendables-2-2012"><bdi>The Expendables 2 (2012)</bdi></a></li><li><a href="/film/the-expendables-3-2014"><bdi>The Expendables 3 (2014)</bdi></a></li><li><a href="/film/rocky-iv-1985"><bdi>Rocky IV (1985)</bdi></a></li><li><a href="/film/the-expendables-2010"><bdi>The Expendables (2010)</bdi></a></li><li><a href="/film/aquaman-and-the-lost-kingdom-2023"><bdi>Aquaman and the Lost Kingdom (2023)</bdi></a></li><li><a href="/film/creed-ii-2018"><bdi>Creed II (2018)</bdi></a></li><li><a href="/film/universal-soldier-1992"><bdi>Universal Soldier (1992)</bdi></a></li><li><a href="/film/expend4bles-2023"><bdi>Expend4bles (2023)</bdi></a></li><li><a href="/film/johnny-mnemonic-1995"><bdi>Johnny Mnemonic (1995)</bdi></a></li><li><a href="/film/masters-of-the-universe-1987"><bdi>Masters of the Universe (1987)</bdi></a></li><li><a href="/film/dark-angel-1990"><bdi>Dark Angel (1990)</bdi></a></li><li><a href="/film/red-scorpion-1988"><bdi>Red Scorpion (1988)</bdi></a></li><li><a href="/film/skin-trade-2014"><bdi>Skin Trade (2014)</bdi></a></li><li><a href="/film/don-t-kill-it-2016"><bdi>Don&#39;t Kill It (2016)</bdi></a></li><li><a href="/film/kindergarten-cop-2-2016"><bdi>Kindergarten Cop 2 (2016)</bdi></a></li><li><a href="/film/black-water-2018"><bdi>Black Water (2018)</bdi></a></li><li><a href="/film/riot-2015"><bdi>Riot (2015)</bdi></a></li><li><a href="/film/joshua-tree-1993"><bdi>Joshua Tree (1993)</bdi></a></li><li><a href="/film/the-rats-a-witcher-tale-2025"><bdi>The Rats: A Witcher Tale (2025)</bdi></a></li><li><a href="/film/electric-boogaloo-the-wild-untold-story-of-cannon-films-2014"><bdi>Electric Boogaloo: The Wild, Untold Story of Cannon Films (2014)</bdi></a></li><li><a href="/film/detention-2003"><bdi>Detention (2003)</bdi></a></li><li><a href="/film/wanted-man-2024"><bdi>Wanted Man (2024)</bdi></a></li><li><a href="/film/icarus-2010"><bdi>Icarus (2010)</bdi></a></li><li><a href="/film/battle-of-the-damned-2013"><bdi>Battle of the Damned (2013)</bdi></a></li><li><a href="/film/blood-of-redemption-2013"><bdi>Blood of Redemption (2013)</bdi></a></li><li><a href="/film/shark-lake-2015"><bdi>Shark Lake (2015)</bdi></a></li><li><a href="/film/larceny-2017"><bdi>Larceny (2017)</bdi></a></li><li><a href="/film/one-last-shot-2026"><bdi>One Last Shot (2026)</bdi></a></li><li><a href="/film/small-apartments-2012"><bdi>Small Apartments (2012)</bdi></a></li><li><a href="/film/altitude-2017"><bdi>Altitude (2017)</bdi></a></li><li><a href="/film/legendary-tomb-of-the-dragon-2013"><bdi>Legendary: Tomb of the Dragon (2013)</bdi></a></li><li><a href="/film/direct-contact-2009"><bdi>Direct Contact (2009)</bdi></a></li><li><a href="/film/exit-protocol-2025"><bdi>Exit Protocol (2025)</bdi></a></li><li><a href="/film/in-the-name-of-the-king-2-two-worlds-2011"><bdi>In the Name of the King 2: Two Worlds (2011)</bdi></a></li><li><a href="/film/section-8-2022"><bdi>Section 8 (2022)</bdi></a></li><li><a href="/film/castle-falls-2021"><bdi>Castle Falls (2021)</bdi></a></li><li><a href="/film/the-best-man-2023"><bdi>The Best Man (2023)</bdi></a></li><li><a href="/film/pups-alone-2021"><bdi>Pups Alone (2021)</bdi></a></li><li><a href="/film/men-of-war-1994"><bdi>Men of War (1994)</bdi></a></li><li><a href="/film/acceleration-2019"><bdi>Acceleration (2019)</bdi></a></li><li><a href="/film/silent-trigger-1996"><bdi>Silent Trigger (1996)</bdi></a></li><li><a href="/film/the-russian-specialist-2005"><bdi>The Russian Specialist (2005)</bdi></a></li><li><a href="/film/the-package-2013"><bdi>The Package (2013)</bdi></a></li><li><a href="/film/one-in-the-chamber-2012"><bdi>One in the Chamber (2012)</bdi></a></li><li><a href="/film/power-of-grayskull-the-definitive-history-of-he-man-and-the-masters-of-the-universe-2017"><bdi>Power of Grayskull: The Definitive History of He-Man and the Masters of the Universe (2017)</bdi></a></li><li><a href="/film/dead-trigger-2017"><bdi>Dead Trigger (2017)</bdi></a></li><li><a href="/film/operation-seawolf-2022"><bdi>Operation Seawolf (2022)</bdi></a></li><li><a href="/film/come-out-fighting-2023"><bdi>Come Out Fighting (2023)</bdi></a></li><li><a href="/film/ambushed-2013"><bdi>Ambushed (2013)</bdi></a></li><li><a href="/film/retrograde-2004"><bdi>Retrograde (2004)</bdi></a></li><li><a href="/film/female-fight-squad-2017"><bdi>Female Fight Squad (2017)</bdi></a></li><li><a href="/film/puncture-wounds-2014"><bdi>Puncture Wounds (2014)</bdi></a></li><li><a href="/film/the-shooter-1995"><bdi>The Shooter (1995)</bdi></a></li><li><a href="/film/war-pigs-2015"><bdi>War Pigs (2015)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Dolph Lundgren</bdi></h1><p>72 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/the-punisher-1989">The Punisher (1989)</a></li><li><a href="/film/showdown-in-little-tokyo-1991">Showdown in Little Tokyo (1991)</a></li><li><a href="/film/mike-nick-nick-alice-2026">Mike &amp; Nick &amp; Nick &amp; Alice (2026)</a></li><li><a href="/film/universal-soldier-regeneration-2010">Universal Soldier: Regeneration (2010)</a></li><li><a href="/film/universal-soldier-day-of-reckoning-2012">Universal Soldier: Day of Reckoning (2012)</a></li><li><a href="/film/aquaman-2018">Aquaman (2018)</a></li><li><a href="/film/the-expendables-2-2012">The Expendables 2 (2012)</a></li><li><a href="/film/the-expendables-3-2014">The Expendables 3 (2014)</a></li><li><a href="/film/rocky-iv-1985">Rocky IV (1985)</a></li><li><a href="/film/the-expendables-2010">The Expendables (2010)</a></li><li><a href="/film/aquaman-and-the-lost-kingdom-2023">Aquaman and the Lost Kingdom (2023)</a></li><li><a href="/film/creed-ii-2018">Creed II (2018)</a></li><li><a href="/film/universal-soldier-1992">Universal Soldier (1992)</a></li><li><a href="/film/expend4bles-2023">Expend4bles (2023)</a></li><li><a href="/film/johnny-mnemonic-1995">Johnny Mnemonic (1995)</a></li><li><a href="/film/masters-of-the-universe-1987">Masters of the Universe (1987)</a></li><li><a href="/film/dark-angel-1990">Dark Angel (1990)</a></li><li><a href="/film/red-scorpion-1988">Red Scorpion (1988)</a></li><li><a href="/film/skin-trade-2014">Skin Trade (2014)</a></li><li><a href="/film/don-t-kill-it-2016">Don&#39;t Kill It (2016)</a></li><li><a href="/film/kindergarten-cop-2-2016">Kindergarten Cop 2 (2016)</a></li><li><a href="/film/black-water-2018">Black Water (2018)</a></li><li><a href="/film/riot-2015">Riot (2015)</a></li><li><a href="/film/joshua-tree-1993">Joshua Tree (1993)</a></li><li><a href="/film/the-rats-a-witcher-tale-2025">The Rats: A Witcher Tale (2025)</a></li><li><a href="/film/electric-boogaloo-the-wild-untold-story-of-cannon-films-2014">Electric Boogaloo: The Wild, Untold Story of Cannon Films (2014)</a></li><li><a href="/film/detention-2003">Detention (2003)</a></li><li><a href="/film/wanted-man-2024">Wanted Man (2024)</a></li><li><a href="/film/icarus-2010">Icarus (2010)</a></li><li><a href="/film/battle-of-the-damned-2013">Battle of the Damned (2013)</a></li><li><a href="/film/blood-of-redemption-2013">Blood of Redemption (2013)</a></li><li><a href="/film/shark-lake-2015">Shark Lake (2015)</a></li><li><a href="/film/larceny-2017">Larceny (2017)</a></li><li><a href="/film/one-last-shot-2026">One Last Shot (2026)</a></li><li><a href="/film/small-apartments-2012">Small Apartments (2012)</a></li><li><a href="/film/altitude-2017">Altitude (2017)</a></li><li><a href="/film/legendary-tomb-of-the-dragon-2013">Legendary: Tomb of the Dragon (2013)</a></li><li><a href="/film/direct-contact-2009">Direct Contact (2009)</a></li><li><a href="/film/exit-protocol-2025">Exit Protocol (2025)</a></li><li><a href="/film/in-the-name-of-the-king-2-two-worlds-2011">In the Name of the King 2: Two Worlds (2011)</a></li><li><a href="/film/section-8-2022">Section 8 (2022)</a></li><li><a href="/film/castle-falls-2021">Castle Falls (2021)</a></li><li><a href="/film/the-best-man-2023">The Best Man (2023)</a></li><li><a href="/film/pups-alone-2021">Pups Alone (2021)</a></li><li><a href="/film/men-of-war-1994">Men of War (1994)</a></li><li><a href="/film/acceleration-2019">Acceleration (2019)</a></li><li><a href="/film/silent-trigger-1996">Silent Trigger (1996)</a></li><li><a href="/film/the-russian-specialist-2005">The Russian Specialist (2005)</a></li><li><a href="/film/the-package-2013">The Package (2013)</a></li><li><a href="/film/one-in-the-chamber-2012">One in the Chamber (2012)</a></li><li><a href="/film/power-of-grayskull-the-definitive-history-of-he-man-and-the-masters-of-the-universe-2017">Power of Grayskull: The Definitive History of He-Man and the Masters of the Universe (2017)</a></li><li><a href="/film/dead-trigger-2017">Dead Trigger (2017)</a></li><li><a href="/film/operation-seawolf-2022">Operation Seawolf (2022)</a></li><li><a href="/film/come-out-fighting-2023">Come Out Fighting (2023)</a></li><li><a href="/film/ambushed-2013">Ambushed (2013)</a></li><li><a href="/film/retrograde-2004">Retrograde (2004)</a></li><li><a href="/film/female-fight-squad-2017">Female Fight Squad (2017)</a></li><li><a href="/film/puncture-wounds-2014">Puncture Wounds (2014)</a></li><li><a href="/film/the-shooter-1995">The Shooter (1995)</a></li><li><a href="/film/war-pigs-2015">War Pigs (2015)</a></li></ul></div></div>
+    
+  </body>
 </html>

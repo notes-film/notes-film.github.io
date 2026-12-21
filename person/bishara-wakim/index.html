@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Bishara Wakim</title>
 <meta name="description" content="Bishara Wakim: the 76 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Bishara Wakim">
 <meta property="og:description" content="Bishara Wakim: the 76 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Bishara Wakim">
-<meta name="twitter:description" content="Bishara Wakim: the 76 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/bishara-wakim/">
 <meta property="og:url" content="https://notes-film.github.io/person/bishara-wakim/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Bishara Wakim">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Bishara Wakim</bdi></h1><p>76 films in the Notes Book catalogue.</p><ul><li><a href="/film/barsoum-looking-for-a-job-1923"><bdi>Barsoum Looking for a Job (1923)</bdi></a></li><li><a href="/film/the-civil-servant-1924"><bdi>The Civil Servant (1924)</bdi></a></li><li><a href="/film/under-the-sky-of-egypt-1928"><bdi>Under The Sky of Egypt (1928)</bdi></a></li><li><a href="/film/hell-in-the-sand-1929"><bdi>Hell in the Sand (1929)</bdi></a></li><li><a href="/film/the-building-doorman-1935"><bdi>The Building Doorman (1935)</bdi></a></li><li><a href="/film/in-a-rainy-night-1939"><bdi>In a rainy night (1939)</bdi></a></li><li><a href="/film/qais-and-laila-1939"><bdi>Qais and Laila (1939)</bdi></a></li><li><a href="/film/queen-of-the-stage-1936"><bdi>Queen of the Stage (1936)</bdi></a></li><li><a href="/film/the-three-musketeers-1940"><bdi>The three musketeers (1940)</bdi></a></li><li><a href="/film/cry-in-the-night-1940"><bdi>Cry in the night (1940)</bdi></a></li><li><a href="/film/mindful-people-1940"><bdi>Mindful people (1940)</bdi></a></li><li><a href="/film/the-victory-of-youth-1941"><bdi>The Victory of Youth (1941)</bdi></a></li><li><a href="/film/salah-al-din-al-ayyubi-1941"><bdi>Salah al-Din al-Ayyubi (1941)</bdi></a></li><li><a href="/film/a-groom-from-istanbul-1941"><bdi>A groom from Istanbul (1941)</bdi></a></li><li><a href="/film/laylat-al-farah-1942"><bdi>Laylat Al-farah (1942)</bdi></a></li><li><a href="/film/layla-the-schoolgirl-1941"><bdi>Layla The Schoolgirl (1941)</bdi></a></li><li><a href="/film/rebellious-girl-1940"><bdi>Rebellious girl (1940)</bdi></a></li><li><a href="/film/bent-zawat-1942"><bdi>Bent Zawat (1942)</bdi></a></li><li><a href="/film/abn-albalad-1942"><bdi>abn albalad (1942)</bdi></a></li><li><a href="/film/if-i-was-rich-1942"><bdi>If I Was Rich (1942)</bdi></a></li><li><a href="/film/dreams-of-the-youth-1942"><bdi>Dreams of the Youth (1942)</bdi></a></li><li><a href="/film/the-fifth-groom-1942"><bdi>The Fifth Groom (1942)</bdi></a></li><li><a href="/film/rabiha-1943"><bdi>Rabiha (1943)</bdi></a></li><li><a href="/film/cleopatra-1943"><bdi>Cleopatra (1943)</bdi></a></li><li><a href="/film/bint-al-sheikh-1943"><bdi>Bint Al-Sheikh (1943)</bdi></a></li><li><a href="/film/bihubh-fi-baghdad-1942"><bdi>bihubh fi baghdad (1942)</bdi></a></li><li><a href="/film/valley-of-stars-1943"><bdi>Valley of stars (1943)</bdi></a></li><li><a href="/film/call-of-the-heart-1943"><bdi>Call of the heart (1943)</bdi></a></li><li><a href="/film/issue-of-the-day-1943"><bdi>Issue of the day (1943)</bdi></a></li><li><a href="/film/les-miserables-1943"><bdi>Les Misérables (1943)</bdi></a></li><li><a href="/film/the-straight-road-1943"><bdi>The Straight Road (1943)</bdi></a></li><li><a href="/film/the-invisibility-cap-1944"><bdi>The invisibility cap (1944)</bdi></a></li><li><a href="/film/a-bullet-in-the-heart-1944"><bdi>A Bullet in the Heart (1944)</bdi></a></li><li><a href="/film/earis-alhina-1944"><bdi>Earis Alhina (1944)</bdi></a></li><li><a href="/film/the-innocent-1944"><bdi>The Innocent (1944)</bdi></a></li><li><a href="/film/hanan-1944"><bdi>Hanan (1944)</bdi></a></li><li><a href="/film/wahida-1944"><bdi>Wahida (1944)</bdi></a></li><li><a href="/film/a-lie-within-a-lie-1944"><bdi>A lie within a lie (1944)</bdi></a></li><li><a href="/film/executioner-s-sword-1944"><bdi>Executioner&#39;s sword (1944)</bdi></a></li><li><a href="/film/victims-of-love-1944"><bdi>Victims of Love (1944)</bdi></a></li><li><a href="/film/passion-and-revenge-1944"><bdi>Passion and Revenge (1944)</bdi></a></li><li><a href="/film/al-anissa-busa-1945"><bdi>Al-anissa Busa (1945)</bdi></a></li><li><a href="/film/the-first-love-1945"><bdi>The First Love (1945)</bdi></a></li><li><a href="/film/the-gentle-sex-1945"><bdi>The Gentle Sex (1945)</bdi></a></li><li><a href="/film/hassan-hassan-1945"><bdi>Hassan &amp; Hassan (1945)</bdi></a></li><li><a href="/film/the-beginning-of-the-month-1945"><bdi>The beginning of the month (1945)</bdi></a></li><li><a href="/film/laylat-al-jumea-1945"><bdi>Laylat Al-Jumea (1945)</bdi></a></li><li><a href="/film/al-haz-al-sa-eed-1945"><bdi>Al-Haz Al-Sa&#39;eed (1945)</bdi></a></li><li><a href="/film/casino-el-latafa-1945"><bdi>Casino el latafa (1945)</bdi></a></li><li><a href="/film/beauty-and-charm-1945"><bdi>Beauty and charm (1945)</bdi></a></li><li><a href="/film/son-of-the-east-1945"><bdi>Son of the East (1945)</bdi></a></li><li><a href="/film/qesset-gharam-1945"><bdi>Qesset Gharam (1945)</bdi></a></li><li><a href="/film/leila-daughter-of-the-poor-1945"><bdi>Leila, Daughter of the Poor (1945)</bdi></a></li><li><a href="/film/glory-and-tears-1946"><bdi>Glory and tears (1946)</bdi></a></li><li><a href="/film/the-unknown-past-1946"><bdi>The Unknown Past (1946)</bdi></a></li><li><a href="/film/jealousy-1946"><bdi>Jealousy (1946)</bdi></a></li><li><a href="/film/my-fathers-secret-1946"><bdi>My Father’s secret (1946)</bdi></a></li><li><a href="/film/layla-daughter-of-the-rich-1946"><bdi>Layla, Daughter of the Rich (1946)</bdi></a></li><li><a href="/film/i-m-no-angel-1946"><bdi>I&#39;m No Angel (1946)</bdi></a></li><li><a href="/film/omm-el-saad-1946"><bdi>Omm el Saad (1946)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Bishara Wakim</bdi></h1><p>76 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/barsoum-looking-for-a-job-1923">Barsoum Looking for a Job (1923)</a></li><li><a href="/film/the-civil-servant-1924">The Civil Servant (1924)</a></li><li><a href="/film/under-the-sky-of-egypt-1928">Under The Sky of Egypt (1928)</a></li><li><a href="/film/hell-in-the-sand-1929">Hell in the Sand (1929)</a></li><li><a href="/film/the-building-doorman-1935">The Building Doorman (1935)</a></li><li><a href="/film/in-a-rainy-night-1939">In a rainy night (1939)</a></li><li><a href="/film/qais-and-laila-1939">Qais and Laila (1939)</a></li><li><a href="/film/queen-of-the-stage-1936">Queen of the Stage (1936)</a></li><li><a href="/film/the-three-musketeers-1940">The three musketeers (1940)</a></li><li><a href="/film/cry-in-the-night-1940">Cry in the night (1940)</a></li><li><a href="/film/mindful-people-1940">Mindful people (1940)</a></li><li><a href="/film/the-victory-of-youth-1941">The Victory of Youth (1941)</a></li><li><a href="/film/salah-al-din-al-ayyubi-1941">Salah al-Din al-Ayyubi (1941)</a></li><li><a href="/film/a-groom-from-istanbul-1941">A groom from Istanbul (1941)</a></li><li><a href="/film/laylat-al-farah-1942">Laylat Al-farah (1942)</a></li><li><a href="/film/layla-the-schoolgirl-1941">Layla The Schoolgirl (1941)</a></li><li><a href="/film/rebellious-girl-1940">Rebellious girl (1940)</a></li><li><a href="/film/bent-zawat-1942">Bent Zawat (1942)</a></li><li><a href="/film/abn-albalad-1942">abn albalad (1942)</a></li><li><a href="/film/if-i-was-rich-1942">If I Was Rich (1942)</a></li><li><a href="/film/dreams-of-the-youth-1942">Dreams of the Youth (1942)</a></li><li><a href="/film/the-fifth-groom-1942">The Fifth Groom (1942)</a></li><li><a href="/film/rabiha-1943">Rabiha (1943)</a></li><li><a href="/film/cleopatra-1943">Cleopatra (1943)</a></li><li><a href="/film/bint-al-sheikh-1943">Bint Al-Sheikh (1943)</a></li><li><a href="/film/bihubh-fi-baghdad-1942">bihubh fi baghdad (1942)</a></li><li><a href="/film/valley-of-stars-1943">Valley of stars (1943)</a></li><li><a href="/film/call-of-the-heart-1943">Call of the heart (1943)</a></li><li><a href="/film/issue-of-the-day-1943">Issue of the day (1943)</a></li><li><a href="/film/les-miserables-1943">Les Misérables (1943)</a></li><li><a href="/film/the-straight-road-1943">The Straight Road (1943)</a></li><li><a href="/film/the-invisibility-cap-1944">The invisibility cap (1944)</a></li><li><a href="/film/a-bullet-in-the-heart-1944">A Bullet in the Heart (1944)</a></li><li><a href="/film/earis-alhina-1944">Earis Alhina (1944)</a></li><li><a href="/film/the-innocent-1944">The Innocent (1944)</a></li><li><a href="/film/hanan-1944">Hanan (1944)</a></li><li><a href="/film/wahida-1944">Wahida (1944)</a></li><li><a href="/film/a-lie-within-a-lie-1944">A lie within a lie (1944)</a></li><li><a href="/film/executioner-s-sword-1944">Executioner&#39;s sword (1944)</a></li><li><a href="/film/victims-of-love-1944">Victims of Love (1944)</a></li><li><a href="/film/passion-and-revenge-1944">Passion and Revenge (1944)</a></li><li><a href="/film/al-anissa-busa-1945">Al-anissa Busa (1945)</a></li><li><a href="/film/the-first-love-1945">The First Love (1945)</a></li><li><a href="/film/the-gentle-sex-1945">The Gentle Sex (1945)</a></li><li><a href="/film/hassan-hassan-1945">Hassan &amp; Hassan (1945)</a></li><li><a href="/film/the-beginning-of-the-month-1945">The beginning of the month (1945)</a></li><li><a href="/film/laylat-al-jumea-1945">Laylat Al-Jumea (1945)</a></li><li><a href="/film/al-haz-al-sa-eed-1945">Al-Haz Al-Sa&#39;eed (1945)</a></li><li><a href="/film/casino-el-latafa-1945">Casino el latafa (1945)</a></li><li><a href="/film/beauty-and-charm-1945">Beauty and charm (1945)</a></li><li><a href="/film/son-of-the-east-1945">Son of the East (1945)</a></li><li><a href="/film/qesset-gharam-1945">Qesset Gharam (1945)</a></li><li><a href="/film/leila-daughter-of-the-poor-1945">Leila, Daughter of the Poor (1945)</a></li><li><a href="/film/glory-and-tears-1946">Glory and tears (1946)</a></li><li><a href="/film/the-unknown-past-1946">The Unknown Past (1946)</a></li><li><a href="/film/jealousy-1946">Jealousy (1946)</a></li><li><a href="/film/my-fathers-secret-1946">My Father’s secret (1946)</a></li><li><a href="/film/layla-daughter-of-the-rich-1946">Layla, Daughter of the Rich (1946)</a></li><li><a href="/film/i-m-no-angel-1946">I&#39;m No Angel (1946)</a></li><li><a href="/film/omm-el-saad-1946">Omm el Saad (1946)</a></li></ul></div></div>
+    
+  </body>
 </html>

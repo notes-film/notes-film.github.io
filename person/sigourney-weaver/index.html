@@ -2,65 +2,35 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Sigourney Weaver</title>
-<meta name="description" content="Sigourney Weaver: the 55 films they appear in on Notes Book, with cast, year and details.">
+<meta name="description" content="Sigourney Weaver: the 56 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Notes Book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Sigourney Weaver">
-<meta property="og:description" content="Sigourney Weaver: the 55 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Sigourney Weaver">
-<meta name="twitter:description" content="Sigourney Weaver: the 55 films they appear in on Notes Book, with cast, year and details.">
+<meta property="og:description" content="Sigourney Weaver: the 56 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/sigourney-weaver/">
 <meta property="og:url" content="https://notes-film.github.io/person/sigourney-weaver/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Sigourney Weaver">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Sigourney Weaver</bdi></h1><p>55 films in the Notes Book catalogue.</p><ul><li><a href="/film/alien-1979"><bdi>Alien (1979)</bdi></a></li><li><a href="/film/aliens-1986"><bdi>Aliens (1986)</bdi></a></li><li><a href="/film/alien-3-1992"><bdi>Alien 3 (1992)</bdi></a></li><li><a href="/film/1492-conquest-of-paradise-1992"><bdi>1492: Conquest of Paradise (1992)</bdi></a></li><li><a href="/film/the-ice-storm-1997"><bdi>The Ice Storm (1997)</bdi></a></li><li><a href="/film/dave-1993"><bdi>Dave (1993)</bdi></a></li><li><a href="/film/baby-mama-2008"><bdi>Baby Mama (2008)</bdi></a></li><li><a href="/film/gorillas-in-the-mist-1988"><bdi>Gorillas in the Mist (1988)</bdi></a></li><li><a href="/film/prayers-for-bobby-2009"><bdi>Prayers for Bobby (2009)</bdi></a></li><li><a href="/film/death-and-the-maiden-1994"><bdi>Death and the Maiden (1994)</bdi></a></li><li><a href="/film/the-assignment-2017"><bdi>The Assignment (2017)</bdi></a></li><li><a href="/film/avatar-2009"><bdi>Avatar (2009)</bdi></a></li><li><a href="/film/avatar-the-way-of-water-2022"><bdi>Avatar: The Way of Water (2022)</bdi></a></li><li><a href="/film/ghostbusters-1984"><bdi>Ghostbusters (1984)</bdi></a></li><li><a href="/film/alien-resurrection-1997"><bdi>Alien Resurrection (1997)</bdi></a></li><li><a href="/film/exodus-gods-and-kings-2014"><bdi>Exodus: Gods and Kings (2014)</bdi></a></li><li><a href="/film/ghostbusters-ii-1989"><bdi>Ghostbusters II (1989)</bdi></a></li><li><a href="/film/avatar-fire-and-ash-2025"><bdi>Avatar: Fire and Ash (2025)</bdi></a></li><li><a href="/film/the-village-2004"><bdi>The Village (2004)</bdi></a></li><li><a href="/film/the-gorge-2025"><bdi>The Gorge (2025)</bdi></a></li><li><a href="/film/a-monster-calls-2016"><bdi>A Monster Calls (2016)</bdi></a></li><li><a href="/film/chappie-2015"><bdi>Chappie (2015)</bdi></a></li><li><a href="/film/abduction-2011"><bdi>Abduction (2011)</bdi></a></li><li><a href="/film/vantage-point-2008"><bdi>Vantage Point (2008)</bdi></a></li><li><a href="/film/galaxy-quest-1999"><bdi>Galaxy Quest (1999)</bdi></a></li><li><a href="/film/the-mandalorian-and-grogu-2026"><bdi>The Mandalorian and Grogu (2026)</bdi></a></li><li><a href="/film/holes-2003"><bdi>Holes (2003)</bdi></a></li><li><a href="/film/copycat-1995"><bdi>Copycat (1995)</bdi></a></li><li><a href="/film/you-again-2010"><bdi>You Again (2010)</bdi></a></li><li><a href="/film/red-lights-2012"><bdi>Red Lights (2012)</bdi></a></li><li><a href="/film/the-tale-of-despereaux-2008"><bdi>The Tale of Despereaux (2008)</bdi></a></li><li><a href="/film/heartbreakers-2001"><bdi>Heartbreakers (2001)</bdi></a></li><li><a href="/film/the-cold-light-of-day-2012"><bdi>The Cold Light of Day (2012)</bdi></a></li><li><a href="/film/working-girl-1988"><bdi>Working Girl (1988)</bdi></a></li><li><a href="/film/dust-bunny-2025"><bdi>Dust Bunny (2025)</bdi></a></li><li><a href="/film/the-year-of-living-dangerously-1982"><bdi>The Year of Living Dangerously (1982)</bdi></a></li><li><a href="/film/rampart-2011"><bdi>Rampart (2011)</bdi></a></li><li><a href="/film/master-gardener-2023"><bdi>Master Gardener (2023)</bdi></a></li><li><a href="/film/rakka-2017"><bdi>Rakka (2017)</bdi></a></li><li><a href="/film/vamps-2012"><bdi>Vamps (2012)</bdi></a></li><li><a href="/film/snow-white-a-tale-of-terror-1997"><bdi>Snow White: A Tale of Terror (1997)</bdi></a></li><li><a href="/film/call-jane-2022"><bdi>Call Jane (2022)</bdi></a></li><li><a href="/film/my-salinger-year-2020"><bdi>My Salinger Year (2020)</bdi></a></li><li><a href="/film/snow-cake-2006"><bdi>Snow Cake (2006)</bdi></a></li><li><a href="/film/eyewitness-1981"><bdi>Eyewitness (1981)</bdi></a></li><li><a href="/film/crazy-on-the-outside-2010"><bdi>Crazy on the Outside (2010)</bdi></a></li><li><a href="/film/avatar-the-deep-dive-a-special-edition-of-20-20-2022"><bdi>Avatar: The Deep Dive - A Special Edition of 20/20 (2022)</bdi></a></li><li><a href="/film/jeffrey-1995"><bdi>Jeffrey (1995)</bdi></a></li><li><a href="/film/a-map-of-the-world-1999"><bdi>A Map of the World (1999)</bdi></a></li><li><a href="/film/tadpole-2002"><bdi>Tadpole (2002)</bdi></a></li><li><a href="/film/the-girl-in-the-park-2007"><bdi>The Girl in the Park (2007)</bdi></a></li><li><a href="/film/deal-of-the-century-1983"><bdi>Deal of the Century (1983)</bdi></a></li><li><a href="/film/the-good-house-2021"><bdi>The Good House (2021)</bdi></a></li><li><a href="/film/the-tv-set-2007"><bdi>The TV Set (2007)</bdi></a></li><li><a href="/film/half-moon-street-1986"><bdi>Half Moon Street (1986)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Sigourney Weaver</bdi></h1><p>56 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/alien-1979">Alien (1979)</a></li><li><a href="/film/aliens-1986">Aliens (1986)</a></li><li><a href="/film/alien-3-1992">Alien 3 (1992)</a></li><li><a href="/film/1492-conquest-of-paradise-1992">1492: Conquest of Paradise (1992)</a></li><li><a href="/film/the-ice-storm-1997">The Ice Storm (1997)</a></li><li><a href="/film/dave-1993">Dave (1993)</a></li><li><a href="/film/baby-mama-2008">Baby Mama (2008)</a></li><li><a href="/film/gorillas-in-the-mist-1988">Gorillas in the Mist (1988)</a></li><li><a href="/film/prayers-for-bobby-2009">Prayers for Bobby (2009)</a></li><li><a href="/film/death-and-the-maiden-1994">Death and the Maiden (1994)</a></li><li><a href="/film/the-assignment-2017">The Assignment (2017)</a></li><li><a href="/film/avatar-2009">Avatar (2009)</a></li><li><a href="/film/avatar-the-way-of-water-2022">Avatar: The Way of Water (2022)</a></li><li><a href="/film/ghostbusters-1984">Ghostbusters (1984)</a></li><li><a href="/film/alien-resurrection-1997">Alien Resurrection (1997)</a></li><li><a href="/film/exodus-gods-and-kings-2014">Exodus: Gods and Kings (2014)</a></li><li><a href="/film/ghostbusters-ii-1989">Ghostbusters II (1989)</a></li><li><a href="/film/avatar-fire-and-ash-2025">Avatar: Fire and Ash (2025)</a></li><li><a href="/film/the-village-2004">The Village (2004)</a></li><li><a href="/film/the-gorge-2025">The Gorge (2025)</a></li><li><a href="/film/a-monster-calls-2016">A Monster Calls (2016)</a></li><li><a href="/film/chappie-2015">Chappie (2015)</a></li><li><a href="/film/abduction-2011">Abduction (2011)</a></li><li><a href="/film/vantage-point-2008">Vantage Point (2008)</a></li><li><a href="/film/galaxy-quest-1999">Galaxy Quest (1999)</a></li><li><a href="/film/the-mandalorian-and-grogu-2026">The Mandalorian and Grogu (2026)</a></li><li><a href="/film/holes-2003">Holes (2003)</a></li><li><a href="/film/copycat-1995">Copycat (1995)</a></li><li><a href="/film/you-again-2010">You Again (2010)</a></li><li><a href="/film/red-lights-2012">Red Lights (2012)</a></li><li><a href="/film/the-tale-of-despereaux-2008">The Tale of Despereaux (2008)</a></li><li><a href="/film/heartbreakers-2001">Heartbreakers (2001)</a></li><li><a href="/film/the-cold-light-of-day-2012">The Cold Light of Day (2012)</a></li><li><a href="/film/working-girl-1988">Working Girl (1988)</a></li><li><a href="/film/dust-bunny-2025">Dust Bunny (2025)</a></li><li><a href="/film/the-year-of-living-dangerously-1982">The Year of Living Dangerously (1982)</a></li><li><a href="/film/rampart-2011">Rampart (2011)</a></li><li><a href="/film/master-gardener-2023">Master Gardener (2023)</a></li><li><a href="/film/rakka-2017">Rakka (2017)</a></li><li><a href="/film/vamps-2012">Vamps (2012)</a></li><li><a href="/film/snow-white-a-tale-of-terror-1997">Snow White: A Tale of Terror (1997)</a></li><li><a href="/film/call-jane-2022">Call Jane (2022)</a></li><li><a href="/film/my-salinger-year-2020">My Salinger Year (2020)</a></li><li><a href="/film/snow-cake-2006">Snow Cake (2006)</a></li><li><a href="/film/eyewitness-1981">Eyewitness (1981)</a></li><li><a href="/film/crazy-on-the-outside-2010">Crazy on the Outside (2010)</a></li><li><a href="/film/avatar-the-deep-dive-a-special-edition-of-20-20-2022">Avatar: The Deep Dive - A Special Edition of 20/20 (2022)</a></li><li><a href="/film/jeffrey-1995">Jeffrey (1995)</a></li><li><a href="/film/a-map-of-the-world-1999">A Map of the World (1999)</a></li><li><a href="/film/tadpole-2002">Tadpole (2002)</a></li><li><a href="/film/the-girl-in-the-park-2007">The Girl in the Park (2007)</a></li><li><a href="/film/deal-of-the-century-1983">Deal of the Century (1983)</a></li><li><a href="/film/the-good-house-2021">The Good House (2021)</a></li><li><a href="/film/the-tv-set-2007">The TV Set (2007)</a></li><li><a href="/film/half-moon-street-1986">Half Moon Street (1986)</a></li><li><a href="/film/imaginary-heroes-2004">Imaginary Heroes (2004)</a></li></ul></div></div>
+    
+  </body>
 </html>

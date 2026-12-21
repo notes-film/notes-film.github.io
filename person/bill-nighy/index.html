@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Bill Nighy</title>
 <meta name="description" content="Bill Nighy: the 65 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Bill Nighy">
 <meta property="og:description" content="Bill Nighy: the 65 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Bill Nighy">
-<meta name="twitter:description" content="Bill Nighy: the 65 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/bill-nighy/">
 <meta property="og:url" content="https://notes-film.github.io/person/bill-nighy/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Bill Nighy">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Bill Nighy</bdi></h1><p>65 films in the Notes Book catalogue.</p><ul><li><a href="/film/wild-target-2010"><bdi>Wild Target (2010)</bdi></a></li><li><a href="/film/the-second-best-exotic-marigold-hotel-2015"><bdi>The Second Best Exotic Marigold Hotel (2015)</bdi></a></li><li><a href="/film/the-limehouse-golem-2016"><bdi>The Limehouse Golem (2016)</bdi></a></li><li><a href="/film/stormbreaker-2006"><bdi>Stormbreaker (2006)</bdi></a></li><li><a href="/film/role-play-2023"><bdi>Role Play (2023)</bdi></a></li><li><a href="/film/chalet-girl-2011"><bdi>Chalet Girl (2011)</bdi></a></li><li><a href="/film/living-2022"><bdi>Living (2022)</bdi></a></li><li><a href="/film/pirates-of-the-caribbean-dead-man-s-chest-2006"><bdi>Pirates of the Caribbean: Dead Man&#39;s Chest (2006)</bdi></a></li><li><a href="/film/harry-potter-and-the-deathly-hallows-part-1-2010"><bdi>Harry Potter and the Deathly Hallows: Part 1 (2010)</bdi></a></li><li><a href="/film/about-time-2013"><bdi>About Time (2013)</bdi></a></li><li><a href="/film/shaun-of-the-dead-2004"><bdi>Shaun of the Dead (2004)</bdi></a></li><li><a href="/film/pirates-of-the-caribbean-at-world-s-end-2007"><bdi>Pirates of the Caribbean: At World&#39;s End (2007)</bdi></a></li><li><a href="/film/the-wild-robot-2024"><bdi>The Wild Robot (2024)</bdi></a></li><li><a href="/film/underworld-2003"><bdi>Underworld (2003)</bdi></a></li><li><a href="/film/rango-2011"><bdi>Rango (2011)</bdi></a></li><li><a href="/film/jack-the-giant-slayer-2013"><bdi>Jack the Giant Slayer (2013)</bdi></a></li><li><a href="/film/wrath-of-the-titans-2012"><bdi>Wrath of the Titans (2012)</bdi></a></li><li><a href="/film/underworld-evolution-2006"><bdi>Underworld: Evolution (2006)</bdi></a></li><li><a href="/film/pokemon-detective-pikachu-2019"><bdi>Pokémon Detective Pikachu (2019)</bdi></a></li><li><a href="/film/the-hitchhiker-s-guide-to-the-galaxy-2005"><bdi>The Hitchhiker&#39;s Guide to the Galaxy (2005)</bdi></a></li><li><a href="/film/love-actually-2003"><bdi>Love Actually (2003)</bdi></a></li><li><a href="/film/flushed-away-2006"><bdi>Flushed Away (2006)</bdi></a></li><li><a href="/film/valkyrie-2008"><bdi>Valkyrie (2008)</bdi></a></li><li><a href="/film/total-recall-2012"><bdi>Total Recall (2012)</bdi></a></li><li><a href="/film/underworld-rise-of-the-lycans-2009"><bdi>Underworld: Rise of the Lycans (2009)</bdi></a></li><li><a href="/film/the-boat-that-rocked-2009"><bdi>The Boat That Rocked (2009)</bdi></a></li><li><a href="/film/i-frankenstein-2014"><bdi>I, Frankenstein (2014)</bdi></a></li><li><a href="/film/shelter-2026"><bdi>Shelter (2026)</bdi></a></li><li><a href="/film/emma-2020"><bdi>Emma. (2020)</bdi></a></li><li><a href="/film/g-force-2009"><bdi>G-Force (2009)</bdi></a></li><li><a href="/film/the-constant-gardener-2005"><bdi>The Constant Gardener (2005)</bdi></a></li><li><a href="/film/astro-boy-2009"><bdi>Astro Boy (2009)</bdi></a></li><li><a href="/film/arthur-christmas-2011"><bdi>Arthur Christmas (2011)</bdi></a></li><li><a href="/film/the-best-exotic-marigold-hotel-2012"><bdi>The Best Exotic Marigold Hotel (2012)</bdi></a></li><li><a href="/film/pride-2014"><bdi>Pride (2014)</bdi></a></li><li><a href="/film/the-first-omen-2024"><bdi>The First Omen (2024)</bdi></a></li><li><a href="/film/notes-on-a-scandal-2006"><bdi>Notes on a Scandal (2006)</bdi></a></li><li><a href="/film/that-christmas-2024"><bdi>That Christmas (2024)</bdi></a></li><li><a href="/film/the-bookshop-2017"><bdi>The Bookshop (2017)</bdi></a></li><li><a href="/film/their-finest-2017"><bdi>Their Finest (2017)</bdi></a></li><li><a href="/film/norm-of-the-north-2016"><bdi>Norm of the North (2016)</bdi></a></li><li><a href="/film/page-eight-2011"><bdi>Page Eight (2011)</bdi></a></li><li><a href="/film/minamata-2020"><bdi>Minamata (2020)</bdi></a></li><li><a href="/film/dad-s-army-2016"><bdi>Dad&#39;s Army (2016)</bdi></a></li><li><a href="/film/10-lives-2024"><bdi>10 Lives (2024)</bdi></a></li><li><a href="/film/joy-2024"><bdi>JOY (2024)</bdi></a></li><li><a href="/film/hope-gap-2019"><bdi>Hope Gap (2019)</bdi></a></li><li><a href="/film/the-beautiful-game-2024"><bdi>The Beautiful Game (2024)</bdi></a></li><li><a href="/film/the-kindness-of-strangers-2019"><bdi>The Kindness of Strangers (2019)</bdi></a></li><li><a href="/film/fairytale-a-true-story-1997"><bdi>FairyTale: A True Story (1997)</bdi></a></li><li><a href="/film/the-magic-roundabout-2005"><bdi>The Magic Roundabout (2005)</bdi></a></li><li><a href="/film/i-capture-the-castle-2003"><bdi>I Capture the Castle (2003)</bdi></a></li><li><a href="/film/stardog-and-turbocat-2019"><bdi>StarDog and TurboCat (2019)</bdi></a></li><li><a href="/film/gracie-pedro-pets-to-the-rescue-2024"><bdi>Gracie &amp; Pedro: Pets to the Rescue (2024)</bdi></a></li><li><a href="/film/blow-dry-2001"><bdi>Blow Dry (2001)</bdi></a></li><li><a href="/film/enduring-love-2004"><bdi>Enduring Love (2004)</bdi></a></li><li><a href="/film/still-crazy-1998"><bdi>Still Crazy (1998)</bdi></a></li><li><a href="/film/guest-house-paradiso-1999"><bdi>Guest House Paradiso (1999)</bdi></a></li><li><a href="/film/turks-caicos-2014"><bdi>Turks &amp; Caicos (2014)</bdi></a></li><li><a href="/film/thirteen-at-dinner-1985"><bdi>Thirteen at Dinner (1985)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Bill Nighy</bdi></h1><p>65 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/wild-target-2010">Wild Target (2010)</a></li><li><a href="/film/the-second-best-exotic-marigold-hotel-2015">The Second Best Exotic Marigold Hotel (2015)</a></li><li><a href="/film/the-limehouse-golem-2016">The Limehouse Golem (2016)</a></li><li><a href="/film/stormbreaker-2006">Stormbreaker (2006)</a></li><li><a href="/film/role-play-2023">Role Play (2023)</a></li><li><a href="/film/chalet-girl-2011">Chalet Girl (2011)</a></li><li><a href="/film/living-2022">Living (2022)</a></li><li><a href="/film/pirates-of-the-caribbean-dead-man-s-chest-2006">Pirates of the Caribbean: Dead Man&#39;s Chest (2006)</a></li><li><a href="/film/harry-potter-and-the-deathly-hallows-part-1-2010">Harry Potter and the Deathly Hallows: Part 1 (2010)</a></li><li><a href="/film/about-time-2013">About Time (2013)</a></li><li><a href="/film/shaun-of-the-dead-2004">Shaun of the Dead (2004)</a></li><li><a href="/film/pirates-of-the-caribbean-at-world-s-end-2007">Pirates of the Caribbean: At World&#39;s End (2007)</a></li><li><a href="/film/the-wild-robot-2024">The Wild Robot (2024)</a></li><li><a href="/film/underworld-2003">Underworld (2003)</a></li><li><a href="/film/rango-2011">Rango (2011)</a></li><li><a href="/film/jack-the-giant-slayer-2013">Jack the Giant Slayer (2013)</a></li><li><a href="/film/wrath-of-the-titans-2012">Wrath of the Titans (2012)</a></li><li><a href="/film/underworld-evolution-2006">Underworld: Evolution (2006)</a></li><li><a href="/film/pokemon-detective-pikachu-2019">Pokémon Detective Pikachu (2019)</a></li><li><a href="/film/the-hitchhiker-s-guide-to-the-galaxy-2005">The Hitchhiker&#39;s Guide to the Galaxy (2005)</a></li><li><a href="/film/love-actually-2003">Love Actually (2003)</a></li><li><a href="/film/flushed-away-2006">Flushed Away (2006)</a></li><li><a href="/film/valkyrie-2008">Valkyrie (2008)</a></li><li><a href="/film/total-recall-2012">Total Recall (2012)</a></li><li><a href="/film/underworld-rise-of-the-lycans-2009">Underworld: Rise of the Lycans (2009)</a></li><li><a href="/film/the-boat-that-rocked-2009">The Boat That Rocked (2009)</a></li><li><a href="/film/i-frankenstein-2014">I, Frankenstein (2014)</a></li><li><a href="/film/shelter-2026">Shelter (2026)</a></li><li><a href="/film/emma-2020">Emma. (2020)</a></li><li><a href="/film/g-force-2009">G-Force (2009)</a></li><li><a href="/film/the-constant-gardener-2005">The Constant Gardener (2005)</a></li><li><a href="/film/astro-boy-2009">Astro Boy (2009)</a></li><li><a href="/film/arthur-christmas-2011">Arthur Christmas (2011)</a></li><li><a href="/film/the-best-exotic-marigold-hotel-2012">The Best Exotic Marigold Hotel (2012)</a></li><li><a href="/film/pride-2014">Pride (2014)</a></li><li><a href="/film/the-first-omen-2024">The First Omen (2024)</a></li><li><a href="/film/notes-on-a-scandal-2006">Notes on a Scandal (2006)</a></li><li><a href="/film/that-christmas-2024">That Christmas (2024)</a></li><li><a href="/film/the-bookshop-2017">The Bookshop (2017)</a></li><li><a href="/film/their-finest-2017">Their Finest (2017)</a></li><li><a href="/film/norm-of-the-north-2016">Norm of the North (2016)</a></li><li><a href="/film/page-eight-2011">Page Eight (2011)</a></li><li><a href="/film/minamata-2020">Minamata (2020)</a></li><li><a href="/film/dad-s-army-2016">Dad&#39;s Army (2016)</a></li><li><a href="/film/10-lives-2024">10 Lives (2024)</a></li><li><a href="/film/joy-2024">JOY (2024)</a></li><li><a href="/film/hope-gap-2019">Hope Gap (2019)</a></li><li><a href="/film/the-beautiful-game-2024">The Beautiful Game (2024)</a></li><li><a href="/film/the-kindness-of-strangers-2019">The Kindness of Strangers (2019)</a></li><li><a href="/film/fairytale-a-true-story-1997">FairyTale: A True Story (1997)</a></li><li><a href="/film/the-magic-roundabout-2005">The Magic Roundabout (2005)</a></li><li><a href="/film/i-capture-the-castle-2003">I Capture the Castle (2003)</a></li><li><a href="/film/stardog-and-turbocat-2019">StarDog and TurboCat (2019)</a></li><li><a href="/film/gracie-pedro-pets-to-the-rescue-2024">Gracie &amp; Pedro: Pets to the Rescue (2024)</a></li><li><a href="/film/blow-dry-2001">Blow Dry (2001)</a></li><li><a href="/film/enduring-love-2004">Enduring Love (2004)</a></li><li><a href="/film/still-crazy-1998">Still Crazy (1998)</a></li><li><a href="/film/guest-house-paradiso-1999">Guest House Paradiso (1999)</a></li><li><a href="/film/turks-caicos-2014">Turks &amp; Caicos (2014)</a></li><li><a href="/film/thirteen-at-dinner-1985">Thirteen at Dinner (1985)</a></li></ul></div></div>
+    
+  </body>
 </html>

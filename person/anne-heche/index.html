@@ -2,65 +2,35 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Anne Heche</title>
-<meta name="description" content="Anne Heche: the 30 films they appear in on Notes Book, with cast, year and details.">
+<meta name="description" content="Anne Heche: the 32 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Notes Book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Anne Heche">
-<meta property="og:description" content="Anne Heche: the 30 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Anne Heche">
-<meta name="twitter:description" content="Anne Heche: the 30 films they appear in on Notes Book, with cast, year and details.">
+<meta property="og:description" content="Anne Heche: the 32 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/anne-heche/">
 <meta property="og:url" content="https://notes-film.github.io/person/anne-heche/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Anne Heche">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Anne Heche</bdi></h1><p>30 films in the Notes Book catalogue.</p><ul><li><a href="/film/spread-2009"><bdi>Spread (2009)</bdi></a></li><li><a href="/film/birth-2004"><bdi>Birth (2004)</bdi></a></li><li><a href="/film/superman-doomsday-2007"><bdi>Superman: Doomsday (2007)</bdi></a></li><li><a href="/film/my-friend-dahmer-2017"><bdi>My Friend Dahmer (2017)</bdi></a></li><li><a href="/film/the-best-of-enemies-2019"><bdi>The Best of Enemies (2019)</bdi></a></li><li><a href="/film/donnie-brasco-1997"><bdi>Donnie Brasco (1997)</bdi></a></li><li><a href="/film/i-know-what-you-did-last-summer-1997"><bdi>I Know What You Did Last Summer (1997)</bdi></a></li><li><a href="/film/volcano-1997"><bdi>Volcano (1997)</bdi></a></li><li><a href="/film/six-days-seven-nights-1998"><bdi>Six Days Seven Nights (1998)</bdi></a></li><li><a href="/film/psycho-1998"><bdi>Psycho (1998)</bdi></a></li><li><a href="/film/wag-the-dog-1997"><bdi>Wag the Dog (1997)</bdi></a></li><li><a href="/film/cedar-rapids-2011"><bdi>Cedar Rapids (2011)</bdi></a></li><li><a href="/film/the-juror-1996"><bdi>The Juror (1996)</bdi></a></li><li><a href="/film/the-last-word-2017"><bdi>The Last Word (2017)</bdi></a></li><li><a href="/film/the-vanished-2020"><bdi>The Vanished (2020)</bdi></a></li><li><a href="/film/rampart-2011"><bdi>Rampart (2011)</bdi></a></li><li><a href="/film/milk-money-1994"><bdi>Milk Money (1994)</bdi></a></li><li><a href="/film/return-to-paradise-1998"><bdi>Return to Paradise (1998)</bdi></a></li><li><a href="/film/prozac-nation-2003"><bdi>Prozac Nation (2003)</bdi></a></li><li><a href="/film/supercell-2023"><bdi>Supercell (2023)</bdi></a></li><li><a href="/film/13-minutes-2021"><bdi>13 Minutes (2021)</bdi></a></li><li><a href="/film/arthur-newman-2012"><bdi>Arthur Newman (2012)</bdi></a></li><li><a href="/film/the-adventures-of-huck-finn-1993"><bdi>The Adventures of Huck Finn (1993)</bdi></a></li><li><a href="/film/catfight-2017"><bdi>Catfight (2017)</bdi></a></li><li><a href="/film/armed-response-2017"><bdi>Armed Response (2017)</bdi></a></li><li><a href="/film/nothing-left-to-fear-2013"><bdi>Nothing Left to Fear (2013)</bdi></a></li><li><a href="/film/you-re-killing-me-2023"><bdi>You&#39;re Killing Me (2023)</bdi></a></li><li><a href="/film/against-the-wall-1994"><bdi>Against the Wall (1994)</bdi></a></li><li><a href="/film/wild-side-1996"><bdi>Wild Side (1996)</bdi></a></li><li><a href="/film/the-third-miracle-1999"><bdi>The Third Miracle (1999)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Anne Heche</bdi></h1><p>32 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/spread-2009">Spread (2009)</a></li><li><a href="/film/birth-2004">Birth (2004)</a></li><li><a href="/film/superman-doomsday-2007">Superman: Doomsday (2007)</a></li><li><a href="/film/my-friend-dahmer-2017">My Friend Dahmer (2017)</a></li><li><a href="/film/the-best-of-enemies-2019">The Best of Enemies (2019)</a></li><li><a href="/film/donnie-brasco-1997">Donnie Brasco (1997)</a></li><li><a href="/film/i-know-what-you-did-last-summer-1997">I Know What You Did Last Summer (1997)</a></li><li><a href="/film/volcano-1997">Volcano (1997)</a></li><li><a href="/film/six-days-seven-nights-1998">Six Days Seven Nights (1998)</a></li><li><a href="/film/psycho-1998">Psycho (1998)</a></li><li><a href="/film/wag-the-dog-1997">Wag the Dog (1997)</a></li><li><a href="/film/cedar-rapids-2011">Cedar Rapids (2011)</a></li><li><a href="/film/the-juror-1996">The Juror (1996)</a></li><li><a href="/film/the-last-word-2017">The Last Word (2017)</a></li><li><a href="/film/the-vanished-2020">The Vanished (2020)</a></li><li><a href="/film/rampart-2011">Rampart (2011)</a></li><li><a href="/film/milk-money-1994">Milk Money (1994)</a></li><li><a href="/film/return-to-paradise-1998">Return to Paradise (1998)</a></li><li><a href="/film/prozac-nation-2003">Prozac Nation (2003)</a></li><li><a href="/film/supercell-2023">Supercell (2023)</a></li><li><a href="/film/13-minutes-2021">13 Minutes (2021)</a></li><li><a href="/film/arthur-newman-2012">Arthur Newman (2012)</a></li><li><a href="/film/the-adventures-of-huck-finn-1993">The Adventures of Huck Finn (1993)</a></li><li><a href="/film/catfight-2017">Catfight (2017)</a></li><li><a href="/film/armed-response-2017">Armed Response (2017)</a></li><li><a href="/film/nothing-left-to-fear-2013">Nothing Left to Fear (2013)</a></li><li><a href="/film/you-re-killing-me-2023">You&#39;re Killing Me (2023)</a></li><li><a href="/film/against-the-wall-1994">Against the Wall (1994)</a></li><li><a href="/film/wild-side-1996">Wild Side (1996)</a></li><li><a href="/film/the-third-miracle-1999">The Third Miracle (1999)</a></li><li><a href="/film/walking-and-talking-1996">Walking and Talking (1996)</a></li><li><a href="/film/gracie-s-choice-2004">Gracie&#39;s Choice (2004)</a></li></ul></div></div>
+    
+  </body>
 </html>

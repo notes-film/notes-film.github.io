@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Fatin Abdel Wahab, director</title>
 <meta name="description" content="Fatin Abdel Wahab, director: 53 films they directed in the Notes Book catalogue, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Fatin Abdel Wahab, director">
 <meta property="og:description" content="Fatin Abdel Wahab, director: 53 films they directed in the Notes Book catalogue, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Fatin Abdel Wahab, director">
-<meta name="twitter:description" content="Fatin Abdel Wahab, director: 53 films they directed in the Notes Book catalogue, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/director/fatin-abdel-wahab/">
 <meta property="og:url" content="https://notes-film.github.io/director/fatin-abdel-wahab/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Fatin Abdel Wahab, director">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Fatin Abdel Wahab</bdi></h1><p>53 films in the Notes Book catalogue.</p><ul><li><a href="/film/land-of-hypocrisy-1968"><bdi>Land of Hypocrisy (1968)</bdi></a></li><li><a href="/film/nadia-1949"><bdi>Nadia (1949)</bdi></a></li><li><a href="/film/gooz-el-arba-a-1950"><bdi>Gooz El-Arba&#39;a (1950)</bdi></a></li><li><a href="/film/ismail-yassine-in-the-house-of-ghosts-1952"><bdi>Ismail Yassine in the House of Ghosts (1952)</bdi></a></li><li><a href="/film/professor-fatima-1952"><bdi>Professor Fatima (1952)</bdi></a></li><li><a href="/film/money-slaves-1953"><bdi>Money slaves (1953)</bdi></a></li><li><a href="/film/hakam-qaraqush-1953"><bdi>Hakam Qaraqush (1953)</bdi></a></li><li><a href="/film/kalimat-el-hak-1953"><bdi>Kalimat el hak (1953)</bdi></a></li><li><a href="/film/miss-hanafi-1954"><bdi>Miss Hanafi (1954)</bdi></a></li><li><a href="/film/naharak-saeed-1955"><bdi>Naharak saeed (1955)</bdi></a></li><li><a href="/film/ismail-yassine-in-the-army-1955"><bdi>Ismail Yassine in the Army (1955)</bdi></a></li><li><a href="/film/the-stranger-1956"><bdi>The Stranger (1956)</bdi></a></li><li><a href="/film/ismail-yassine-in-the-police-1956"><bdi>Ismail Yassine in the Police (1956)</bdi></a></li><li><a href="/film/nisaa-fi-hayaty-1957"><bdi>Nisaa Fi Hayaty (1957)</bdi></a></li><li><a href="/film/tahera-1957"><bdi>Tahera (1957)</bdi></a></li><li><a href="/film/ismail-yassine-in-the-navy-1957"><bdi>Ismail Yassine In the Navy (1957)</bdi></a></li><li><a href="/film/the-charmer-1958"><bdi>The Charmer (1958)</bdi></a></li><li><a href="/film/imsk-haramy-1958"><bdi>Imsk haramy (1958)</bdi></a></li><li><a href="/film/the-green-doorstep-1959"><bdi>The Green Doorstep (1959)</bdi></a></li><li><a href="/film/ismail-yassine-is-a-military-policeman-1958"><bdi>Ismail Yassine Is A Military Policeman (1958)</bdi></a></li><li><a href="/film/the-big-brother-1958"><bdi>The Big Brother (1958)</bdi></a></li><li><a href="/film/ismail-yassine-in-the-air-force-1959"><bdi>Ismail Yassine in the Air Force (1959)</bdi></a></li><li><a href="/film/the-secret-police-1959"><bdi>The Secret Police (1959)</bdi></a></li><li><a href="/film/they-re-driving-me-crazy-1960"><bdi>They&#39;re Driving Me Crazy (1960)</bdi></a></li><li><a href="/film/ladies-barber-1960"><bdi>Ladies Barber (1960)</bdi></a></li><li><a href="/film/the-magical-lantern-1960"><bdi>The Magical Lantern (1960)</bdi></a></li><li><a href="/film/wa-ead-al-hob-1960"><bdi>Wa Ead Al Hob (1960)</bdi></a></li><li><a href="/film/el-dow-el-khafet-1961"><bdi>El dow&#39; El khafet (1961)</bdi></a></li><li><a href="/film/wife-number-13-1962"><bdi>Wife Number 13 (1962)</bdi></a></li><li><a href="/film/beware-of-eve-1962"><bdi>Beware of Eve (1962)</bdi></a></li><li><a href="/film/alforsan-althalatha-1962"><bdi>Alforsan Althalatha (1962)</bdi></a></li><li><a href="/film/aaela-zeze-1963"><bdi>Aaela Zeze (1963)</bdi></a></li><li><a href="/film/his-majesty-1963"><bdi>His Majesty (1963)</bdi></a></li><li><a href="/film/arouss-el-nil-1963"><bdi>Arouss el Nil (1963)</bdi></a></li><li><a href="/film/the-honored-family-1964"><bdi>The Honored Family (1964)</bdi></a></li><li><a href="/film/i-he-and-she-1964"><bdi>I, He and She (1964)</bdi></a></li><li><a href="/film/a-husbands-confession-1964"><bdi>A Husband’s Confession (1964)</bdi></a></li><li><a href="/film/my-mother-s-fiance-1965"><bdi>My Mother&#39;s Fiancé (1965)</bdi></a></li><li><a href="/film/al-modeer-al-fanni-1965"><bdi>Al-modeer Al-Fanni (1965)</bdi></a></li><li><a href="/film/driven-from-paradise-1965"><bdi>Driven from Paradise (1965)</bdi></a></li><li><a href="/film/three-thieves-1966"><bdi>Three Thieves (1966)</bdi></a></li><li><a href="/film/tofahet-adam-1966"><bdi>Tofahet Adam (1966)</bdi></a></li><li><a href="/film/endama-nouheb-1967"><bdi>Endama Nouheb (1967)</bdi></a></li><li><a href="/film/my-wife-s-dignity-1967"><bdi>My Wife&#39;s Dignity (1967)</bdi></a></li><li><a href="/film/7-days-in-heaven-1969"><bdi>7 Days in Heaven (1969)</bdi></a></li><li><a href="/film/my-wife-s-ghost-1968"><bdi>My Wife&#39;s Ghost (1968)</bdi></a></li><li><a href="/film/marriage-for-half-an-hour-1969"><bdi>Marriage for Half an Hour (1969)</bdi></a></li><li><a href="/film/eve-s-lies-1969"><bdi>Eve&#39;s Lies (1969)</bdi></a></li><li><a href="/film/hayati-1970"><bdi>Hayati (1970)</bdi></a></li><li><a href="/film/fun-band-1970"><bdi>Fun Band (1970)</bdi></a></li><li><a href="/film/sweet-trip-1971"><bdi>Sweet Trip (1971)</bdi></a></li><li><a href="/film/joy-hotel-1972"><bdi>Joy Hotel (1972)</bdi></a></li><li><a href="/film/city-lights-1972"><bdi>City Lights (1972)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Fatin Abdel Wahab</bdi></h1><p>53 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/land-of-hypocrisy-1968">Land of Hypocrisy (1968)</a></li><li><a href="/film/nadia-1949">Nadia (1949)</a></li><li><a href="/film/gooz-el-arba-a-1950">Gooz El-Arba&#39;a (1950)</a></li><li><a href="/film/ismail-yassine-in-the-house-of-ghosts-1952">Ismail Yassine in the House of Ghosts (1952)</a></li><li><a href="/film/professor-fatima-1952">Professor Fatima (1952)</a></li><li><a href="/film/money-slaves-1953">Money slaves (1953)</a></li><li><a href="/film/hakam-qaraqush-1953">Hakam Qaraqush (1953)</a></li><li><a href="/film/kalimat-el-hak-1953">Kalimat el hak (1953)</a></li><li><a href="/film/miss-hanafi-1954">Miss Hanafi (1954)</a></li><li><a href="/film/naharak-saeed-1955">Naharak saeed (1955)</a></li><li><a href="/film/ismail-yassine-in-the-army-1955">Ismail Yassine in the Army (1955)</a></li><li><a href="/film/the-stranger-1956">The Stranger (1956)</a></li><li><a href="/film/ismail-yassine-in-the-police-1956">Ismail Yassine in the Police (1956)</a></li><li><a href="/film/nisaa-fi-hayaty-1957">Nisaa Fi Hayaty (1957)</a></li><li><a href="/film/tahera-1957">Tahera (1957)</a></li><li><a href="/film/ismail-yassine-in-the-navy-1957">Ismail Yassine In the Navy (1957)</a></li><li><a href="/film/the-charmer-1958">The Charmer (1958)</a></li><li><a href="/film/imsk-haramy-1958">Imsk haramy (1958)</a></li><li><a href="/film/the-green-doorstep-1959">The Green Doorstep (1959)</a></li><li><a href="/film/ismail-yassine-is-a-military-policeman-1958">Ismail Yassine Is A Military Policeman (1958)</a></li><li><a href="/film/the-big-brother-1958">The Big Brother (1958)</a></li><li><a href="/film/ismail-yassine-in-the-air-force-1959">Ismail Yassine in the Air Force (1959)</a></li><li><a href="/film/the-secret-police-1959">The Secret Police (1959)</a></li><li><a href="/film/they-re-driving-me-crazy-1960">They&#39;re Driving Me Crazy (1960)</a></li><li><a href="/film/ladies-barber-1960">Ladies Barber (1960)</a></li><li><a href="/film/the-magical-lantern-1960">The Magical Lantern (1960)</a></li><li><a href="/film/wa-ead-al-hob-1960">Wa Ead Al Hob (1960)</a></li><li><a href="/film/el-dow-el-khafet-1961">El dow&#39; El khafet (1961)</a></li><li><a href="/film/wife-number-13-1962">Wife Number 13 (1962)</a></li><li><a href="/film/beware-of-eve-1962">Beware of Eve (1962)</a></li><li><a href="/film/alforsan-althalatha-1962">Alforsan Althalatha (1962)</a></li><li><a href="/film/aaela-zeze-1963">Aaela Zeze (1963)</a></li><li><a href="/film/his-majesty-1963">His Majesty (1963)</a></li><li><a href="/film/arouss-el-nil-1963">Arouss el Nil (1963)</a></li><li><a href="/film/the-honored-family-1964">The Honored Family (1964)</a></li><li><a href="/film/i-he-and-she-1964">I, He and She (1964)</a></li><li><a href="/film/a-husbands-confession-1964">A Husband’s Confession (1964)</a></li><li><a href="/film/my-mother-s-fiance-1965">My Mother&#39;s Fiancé (1965)</a></li><li><a href="/film/al-modeer-al-fanni-1965">Al-modeer Al-Fanni (1965)</a></li><li><a href="/film/driven-from-paradise-1965">Driven from Paradise (1965)</a></li><li><a href="/film/three-thieves-1966">Three Thieves (1966)</a></li><li><a href="/film/tofahet-adam-1966">Tofahet Adam (1966)</a></li><li><a href="/film/endama-nouheb-1967">Endama Nouheb (1967)</a></li><li><a href="/film/my-wife-s-dignity-1967">My Wife&#39;s Dignity (1967)</a></li><li><a href="/film/7-days-in-heaven-1969">7 Days in Heaven (1969)</a></li><li><a href="/film/my-wife-s-ghost-1968">My Wife&#39;s Ghost (1968)</a></li><li><a href="/film/marriage-for-half-an-hour-1969">Marriage for Half an Hour (1969)</a></li><li><a href="/film/eve-s-lies-1969">Eve&#39;s Lies (1969)</a></li><li><a href="/film/hayati-1970">Hayati (1970)</a></li><li><a href="/film/fun-band-1970">Fun Band (1970)</a></li><li><a href="/film/sweet-trip-1971">Sweet Trip (1971)</a></li><li><a href="/film/joy-hotel-1972">Joy Hotel (1972)</a></li><li><a href="/film/city-lights-1972">City Lights (1972)</a></li></ul></div></div>
+    
+  </body>
 </html>

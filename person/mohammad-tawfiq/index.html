@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Mohammad Tawfiq</title>
 <meta name="description" content="Mohammad Tawfiq: the 60 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Mohammad Tawfiq">
 <meta property="og:description" content="Mohammad Tawfiq: the 60 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Mohammad Tawfiq">
-<meta name="twitter:description" content="Mohammad Tawfiq: the 60 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/mohammad-tawfiq/">
 <meta property="og:url" content="https://notes-film.github.io/person/mohammad-tawfiq/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Mohammad Tawfiq">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Mohammad Tawfiq</bdi></h1><p>60 films in the Notes Book catalogue.</p><ul><li><a href="/film/the-black-market-1945"><bdi>The Black Market (1945)</bdi></a></li><li><a href="/film/who-s-done-it-1944"><bdi>Who&#39;s Done it ? (1944)</bdi></a></li><li><a href="/film/bayn-narayn-1945"><bdi>Bayn Narayn (1945)</bdi></a></li><li><a href="/film/zohrah-1947"><bdi>Zohrah (1947)</bdi></a></li><li><a href="/film/marouf-the-cobbler-1947"><bdi>Marouf the Cobbler (1947)</bdi></a></li><li><a href="/film/film-1949-2"><bdi>الستات كده (1949)</bdi></a></li><li><a href="/film/film-1949-4"><bdi>المرأة (1949)</bdi></a></li><li><a href="/film/baba-amin-1950"><bdi>Baba Amin (1950)</bdi></a></li><li><a href="/film/my-children-1951"><bdi>My Children (1951)</bdi></a></li><li><a href="/film/lak-yom-ya-zalem-1951"><bdi>Lak Yom Ya Zalem (1951)</bdi></a></li><li><a href="/film/nafeza-a-la-al-ganna-1953"><bdi>Nafeza A&#39;la Al-Ganna (1953)</bdi></a></li><li><a href="/film/the-honorable-thief-1953"><bdi>The honorable thief (1953)</bdi></a></li><li><a href="/film/kedt-ahdem-baity-1954"><bdi>Kedt Ahdem Baity (1954)</bdi></a></li><li><a href="/film/the-farewell-dance-1954"><bdi>The Farewell Dance (1954)</bdi></a></li><li><a href="/film/life-is-love-1954"><bdi>Life is Love (1954)</bdi></a></li><li><a href="/film/life-s-wishes-1955"><bdi>Life&#39;s Wishes (1955)</bdi></a></li><li><a href="/film/birds-of-paradise-1955"><bdi>Birds of Paradise (1955)</bdi></a></li><li><a href="/film/film-1955-4"><bdi>الميعاد (1955)</bdi></a></li><li><a href="/film/samara-1956"><bdi>Samara (1956)</bdi></a></li><li><a href="/film/zanuba-1956"><bdi>Zanuba (1956)</bdi></a></li><li><a href="/film/ismail-yassine-fi-mat-haff-elshame-1956"><bdi>Ismail Yassine fi Mat&#39;haff Elshame&#39; (1956)</bdi></a></li><li><a href="/film/tahera-1957"><bdi>Tahera (1957)</bdi></a></li><li><a href="/film/kahraman-1958"><bdi>Kahraman (1958)</bdi></a></li><li><a href="/film/habibi-el-asmar-1958"><bdi>Habibi El Asmar (1958)</bdi></a></li><li><a href="/film/the-female-boss-1958"><bdi>The Female Boss (1958)</bdi></a></li><li><a href="/film/a-woman-on-the-road-1958"><bdi>A Woman on the Road (1958)</bdi></a></li><li><a href="/film/the-surprises-motel-1959"><bdi>The Surprises Motel (1959)</bdi></a></li><li><a href="/film/the-big-brother-1958"><bdi>The Big Brother (1958)</bdi></a></li><li><a href="/film/hassan-and-nayima-1959"><bdi>Hassan and Nayima (1959)</bdi></a></li><li><a href="/film/katia-tarik-1959"><bdi>Katia tarik (1959)</bdi></a></li><li><a href="/film/qayes-wi-laila-1960"><bdi>Qayes Wi Laila (1960)</bdi></a></li><li><a href="/film/abu-ahmad-1960"><bdi>Abu Ahmad (1960)</bdi></a></li><li><a href="/film/kholkhal-habibi-1960"><bdi>Kholkhal habibi (1960)</bdi></a></li><li><a href="/film/gharamiat-emaraa-1960"><bdi>Gharamiat emaraa (1960)</bdi></a></li><li><a href="/film/wa-ead-al-hob-1960"><bdi>Wa Ead Al Hob (1960)</bdi></a></li><li><a href="/film/alhaqibat-alsawda-1964"><bdi>Alhaqibat alsawda (1964)</bdi></a></li><li><a href="/film/the-road-1964"><bdi>The Road (1964)</bdi></a></li><li><a href="/film/driven-from-paradise-1965"><bdi>Driven from Paradise (1965)</bdi></a></li><li><a href="/film/khan-el-khalili-1966"><bdi>Khan El-Khalili (1966)</bdi></a></li><li><a href="/film/the-price-of-freedom-1967"><bdi>The Price of Freedom (1967)</bdi></a></li><li><a href="/film/the-rebels-1968"><bdi>The Rebels (1968)</bdi></a></li><li><a href="/film/bit-of-fear-1969"><bdi>Bit of Fear (1969)</bdi></a></li><li><a href="/film/hayati-1970"><bdi>Hayati (1970)</bdi></a></li><li><a href="/film/escape-1970"><bdi>Escape (1970)</bdi></a></li><li><a href="/film/past-love-1973"><bdi>Past Love (1973)</bdi></a></li><li><a href="/film/back-streets-1974"><bdi>Back Streets (1974)</bdi></a></li><li><a href="/film/ebnati-wil-zaeeb-1977"><bdi>Ebnati Wil Zaeeb (1977)</bdi></a></li><li><a href="/film/neither-a-devil-nor-an-angel-1980"><bdi>Neither a Devil Nor an Angel (1980)</bdi></a></li><li><a href="/film/rial-faddah-1985"><bdi>Rial faddah (1985)</bdi></a></li><li><a href="/film/tali-al-nakhl-1988"><bdi>Tali&#39; al-Nakhl (1988)</bdi></a></li><li><a href="/film/mr-aliwa-s-apartment-1989"><bdi>Mr. Aliwa&#39;s apartment (1989)</bdi></a></li><li><a href="/film/below-zero-1990"><bdi>Below Zero (1990)</bdi></a></li><li><a href="/film/supermarket-1990"><bdi>Supermarket (1990)</bdi></a></li><li><a href="/film/noor-el-e-youn-1991"><bdi>Noor El-E&#39;youn (1991)</bdi></a></li><li><a href="/film/film-1991-2"><bdi>اليوم المشهود (1991)</bdi></a></li><li><a href="/film/eshtibah-1991"><bdi>Eshtibah (1991)</bdi></a></li><li><a href="/film/toot-toot-1993"><bdi>Toot Toot (1993)</bdi></a></li><li><a href="/film/land-of-dreams-1993"><bdi>Land of Dreams (1993)</bdi></a></li><li><a href="/film/the-asphalt-kings-1996"><bdi>The Asphalt Kings (1996)</bdi></a></li><li><a href="/film/the-six-o-clock-train-1998"><bdi>The Six O&#39; Clock Train (1998)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Mohammad Tawfiq</bdi></h1><p>60 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/the-black-market-1945">The Black Market (1945)</a></li><li><a href="/film/who-s-done-it-1944">Who&#39;s Done it ? (1944)</a></li><li><a href="/film/bayn-narayn-1945">Bayn Narayn (1945)</a></li><li><a href="/film/zohrah-1947">Zohrah (1947)</a></li><li><a href="/film/marouf-the-cobbler-1947">Marouf the Cobbler (1947)</a></li><li><a href="/film/film-1949-2">الستات كده (1949)</a></li><li><a href="/film/film-1949-4">المرأة (1949)</a></li><li><a href="/film/baba-amin-1950">Baba Amin (1950)</a></li><li><a href="/film/my-children-1951">My Children (1951)</a></li><li><a href="/film/lak-yom-ya-zalem-1951">Lak Yom Ya Zalem (1951)</a></li><li><a href="/film/nafeza-a-la-al-ganna-1953">Nafeza A&#39;la Al-Ganna (1953)</a></li><li><a href="/film/the-honorable-thief-1953">The honorable thief (1953)</a></li><li><a href="/film/kedt-ahdem-baity-1954">Kedt Ahdem Baity (1954)</a></li><li><a href="/film/the-farewell-dance-1954">The Farewell Dance (1954)</a></li><li><a href="/film/life-is-love-1954">Life is Love (1954)</a></li><li><a href="/film/life-s-wishes-1955">Life&#39;s Wishes (1955)</a></li><li><a href="/film/birds-of-paradise-1955">Birds of Paradise (1955)</a></li><li><a href="/film/film-1955-4">الميعاد (1955)</a></li><li><a href="/film/samara-1956">Samara (1956)</a></li><li><a href="/film/zanuba-1956">Zanuba (1956)</a></li><li><a href="/film/ismail-yassine-fi-mat-haff-elshame-1956">Ismail Yassine fi Mat&#39;haff Elshame&#39; (1956)</a></li><li><a href="/film/tahera-1957">Tahera (1957)</a></li><li><a href="/film/kahraman-1958">Kahraman (1958)</a></li><li><a href="/film/habibi-el-asmar-1958">Habibi El Asmar (1958)</a></li><li><a href="/film/the-female-boss-1958">The Female Boss (1958)</a></li><li><a href="/film/a-woman-on-the-road-1958">A Woman on the Road (1958)</a></li><li><a href="/film/the-surprises-motel-1959">The Surprises Motel (1959)</a></li><li><a href="/film/the-big-brother-1958">The Big Brother (1958)</a></li><li><a href="/film/hassan-and-nayima-1959">Hassan and Nayima (1959)</a></li><li><a href="/film/katia-tarik-1959">Katia tarik (1959)</a></li><li><a href="/film/qayes-wi-laila-1960">Qayes Wi Laila (1960)</a></li><li><a href="/film/abu-ahmad-1960">Abu Ahmad (1960)</a></li><li><a href="/film/kholkhal-habibi-1960">Kholkhal habibi (1960)</a></li><li><a href="/film/gharamiat-emaraa-1960">Gharamiat emaraa (1960)</a></li><li><a href="/film/wa-ead-al-hob-1960">Wa Ead Al Hob (1960)</a></li><li><a href="/film/alhaqibat-alsawda-1964">Alhaqibat alsawda (1964)</a></li><li><a href="/film/the-road-1964">The Road (1964)</a></li><li><a href="/film/driven-from-paradise-1965">Driven from Paradise (1965)</a></li><li><a href="/film/khan-el-khalili-1966">Khan El-Khalili (1966)</a></li><li><a href="/film/the-price-of-freedom-1967">The Price of Freedom (1967)</a></li><li><a href="/film/the-rebels-1968">The Rebels (1968)</a></li><li><a href="/film/bit-of-fear-1969">Bit of Fear (1969)</a></li><li><a href="/film/hayati-1970">Hayati (1970)</a></li><li><a href="/film/escape-1970">Escape (1970)</a></li><li><a href="/film/past-love-1973">Past Love (1973)</a></li><li><a href="/film/back-streets-1974">Back Streets (1974)</a></li><li><a href="/film/ebnati-wil-zaeeb-1977">Ebnati Wil Zaeeb (1977)</a></li><li><a href="/film/neither-a-devil-nor-an-angel-1980">Neither a Devil Nor an Angel (1980)</a></li><li><a href="/film/rial-faddah-1985">Rial faddah (1985)</a></li><li><a href="/film/tali-al-nakhl-1988">Tali&#39; al-Nakhl (1988)</a></li><li><a href="/film/mr-aliwa-s-apartment-1989">Mr. Aliwa&#39;s apartment (1989)</a></li><li><a href="/film/below-zero-1990">Below Zero (1990)</a></li><li><a href="/film/supermarket-1990">Supermarket (1990)</a></li><li><a href="/film/noor-el-e-youn-1991">Noor El-E&#39;youn (1991)</a></li><li><a href="/film/film-1991-2">اليوم المشهود (1991)</a></li><li><a href="/film/eshtibah-1991">Eshtibah (1991)</a></li><li><a href="/film/toot-toot-1993">Toot Toot (1993)</a></li><li><a href="/film/land-of-dreams-1993">Land of Dreams (1993)</a></li><li><a href="/film/the-asphalt-kings-1996">The Asphalt Kings (1996)</a></li><li><a href="/film/the-six-o-clock-train-1998">The Six O&#39; Clock Train (1998)</a></li></ul></div></div>
+    
+  </body>
 </html>

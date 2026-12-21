@@ -2,65 +2,35 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Catherine Keener</title>
-<meta name="description" content="Catherine Keener: the 45 films they appear in on Notes Book, with cast, year and details.">
+<meta name="description" content="Catherine Keener: the 48 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Notes Book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Catherine Keener">
-<meta property="og:description" content="Catherine Keener: the 45 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Catherine Keener">
-<meta name="twitter:description" content="Catherine Keener: the 45 films they appear in on Notes Book, with cast, year and details.">
+<meta property="og:description" content="Catherine Keener: the 48 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/catherine-keener/">
 <meta property="og:url" content="https://notes-film.github.io/person/catherine-keener/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Catherine Keener">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Catherine Keener</bdi></h1><p>45 films in the Notes Book catalogue.</p><ul><li><a href="/film/enough-said-2013"><bdi>Enough Said (2013)</bdi></a></li><li><a href="/film/an-american-crime-2007"><bdi>An American Crime (2007)</bdi></a></li><li><a href="/film/the-soloist-2009"><bdi>The Soloist (2009)</bdi></a></li><li><a href="/film/november-criminals-2017"><bdi>November Criminals (2017)</bdi></a></li><li><a href="/film/friends-with-money-2006"><bdi>Friends with Money (2006)</bdi></a></li><li><a href="/film/the-oranges-2011"><bdi>The Oranges (2011)</bdi></a></li><li><a href="/film/incredibles-2-2018"><bdi>Incredibles 2 (2018)</bdi></a></li><li><a href="/film/into-the-wild-2007"><bdi>Into the Wild (2007)</bdi></a></li><li><a href="/film/the-40-year-old-virgin-2005"><bdi>The 40 Year-Old Virgin (2005)</bdi></a></li><li><a href="/film/the-adam-project-2022"><bdi>The Adam Project (2022)</bdi></a></li><li><a href="/film/being-john-malkovich-1999"><bdi>Being John Malkovich (1999)</bdi></a></li><li><a href="/film/sicario-day-of-the-soldado-2018"><bdi>Sicario: Day of the Soldado (2018)</bdi></a></li><li><a href="/film/the-croods-a-new-age-2020"><bdi>The Croods: A New Age (2020)</bdi></a></li><li><a href="/film/joker-folie-a-deux-2024"><bdi>Joker: Folie à Deux (2024)</bdi></a></li><li><a href="/film/the-croods-2013"><bdi>The Croods (2013)</bdi></a></li><li><a href="/film/begin-again-2014"><bdi>Begin Again (2014)</bdi></a></li><li><a href="/film/where-the-wild-things-are-2009"><bdi>Where the Wild Things Are (2009)</bdi></a></li><li><a href="/film/jackass-presents-bad-grandpa-2013"><bdi>Jackass Presents: Bad Grandpa (2013)</bdi></a></li><li><a href="/film/capote-2005"><bdi>Capote (2005)</bdi></a></li><li><a href="/film/the-interpreter-2005"><bdi>The Interpreter (2005)</bdi></a></li><li><a href="/film/synecdoche-new-york-2008"><bdi>Synecdoche, New York (2008)</bdi></a></li><li><a href="/film/8mm-1999"><bdi>8MM (1999)</bdi></a></li><li><a href="/film/out-of-sight-1998"><bdi>Out of Sight (1998)</bdi></a></li><li><a href="/film/trust-2010"><bdi>Trust (2010)</bdi></a></li><li><a href="/film/s1m0ne-2002"><bdi>S1m0ne (2002)</bdi></a></li><li><a href="/film/cyrus-2010"><bdi>Cyrus (2010)</bdi></a></li><li><a href="/film/death-to-smoochy-2002"><bdi>Death to Smoochy (2002)</bdi></a></li><li><a href="/film/accidental-love-2015"><bdi>Accidental Love (2015)</bdi></a></li><li><a href="/film/living-in-oblivion-1995"><bdi>Living in Oblivion (1995)</bdi></a></li><li><a href="/film/love-of-your-life-2026"><bdi>Love of Your Life (2026)</bdi></a></li><li><a href="/film/jackass-presents-bad-grandpa-5-2014"><bdi>Jackass Presents: Bad Grandpa .5 (2014)</bdi></a></li><li><a href="/film/a-late-quartet-2012"><bdi>A Late Quartet (2012)</bdi></a></li><li><a href="/film/hamlet-2-2008"><bdi>Hamlet 2 (2008)</bdi></a></li><li><a href="/film/please-give-2010"><bdi>Please Give (2010)</bdi></a></li><li><a href="/film/full-frontal-2002"><bdi>Full Frontal (2002)</bdi></a></li><li><a href="/film/the-ballad-of-jack-and-rose-2005"><bdi>The Ballad of Jack and Rose (2005)</bdi></a></li><li><a href="/film/if-these-walls-could-talk-1996"><bdi>If These Walls Could Talk (1996)</bdi></a></li><li><a href="/film/lovely-amazing-2002"><bdi>Lovely &amp; Amazing (2002)</bdi></a></li><li><a href="/film/your-friends-neighbors-1998"><bdi>Your Friends &amp; Neighbors (1998)</bdi></a></li><li><a href="/film/johnny-suede-1991"><bdi>Johnny Suede (1991)</bdi></a></li><li><a href="/film/boys-1996"><bdi>Boys (1996)</bdi></a></li><li><a href="/film/polar-bear-2022"><bdi>Polar Bear (2022)</bdi></a></li><li><a href="/film/elephant-song-2015"><bdi>Elephant Song (2015)</bdi></a></li><li><a href="/film/peace-love-misunderstanding-2011"><bdi>Peace, Love &amp; Misunderstanding (2011)</bdi></a></li><li><a href="/film/the-real-blonde-1998"><bdi>The Real Blonde (1998)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Catherine Keener</bdi></h1><p>48 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/enough-said-2013">Enough Said (2013)</a></li><li><a href="/film/an-american-crime-2007">An American Crime (2007)</a></li><li><a href="/film/the-soloist-2009">The Soloist (2009)</a></li><li><a href="/film/november-criminals-2017">November Criminals (2017)</a></li><li><a href="/film/friends-with-money-2006">Friends with Money (2006)</a></li><li><a href="/film/the-oranges-2011">The Oranges (2011)</a></li><li><a href="/film/incredibles-2-2018">Incredibles 2 (2018)</a></li><li><a href="/film/into-the-wild-2007">Into the Wild (2007)</a></li><li><a href="/film/the-40-year-old-virgin-2005">The 40 Year-Old Virgin (2005)</a></li><li><a href="/film/the-adam-project-2022">The Adam Project (2022)</a></li><li><a href="/film/being-john-malkovich-1999">Being John Malkovich (1999)</a></li><li><a href="/film/sicario-day-of-the-soldado-2018">Sicario: Day of the Soldado (2018)</a></li><li><a href="/film/the-croods-a-new-age-2020">The Croods: A New Age (2020)</a></li><li><a href="/film/joker-folie-a-deux-2024">Joker: Folie à Deux (2024)</a></li><li><a href="/film/the-croods-2013">The Croods (2013)</a></li><li><a href="/film/begin-again-2014">Begin Again (2014)</a></li><li><a href="/film/where-the-wild-things-are-2009">Where the Wild Things Are (2009)</a></li><li><a href="/film/jackass-presents-bad-grandpa-2013">Jackass Presents: Bad Grandpa (2013)</a></li><li><a href="/film/capote-2005">Capote (2005)</a></li><li><a href="/film/the-interpreter-2005">The Interpreter (2005)</a></li><li><a href="/film/synecdoche-new-york-2008">Synecdoche, New York (2008)</a></li><li><a href="/film/8mm-1999">8MM (1999)</a></li><li><a href="/film/out-of-sight-1998">Out of Sight (1998)</a></li><li><a href="/film/trust-2010">Trust (2010)</a></li><li><a href="/film/s1m0ne-2002">S1m0ne (2002)</a></li><li><a href="/film/cyrus-2010">Cyrus (2010)</a></li><li><a href="/film/death-to-smoochy-2002">Death to Smoochy (2002)</a></li><li><a href="/film/accidental-love-2015">Accidental Love (2015)</a></li><li><a href="/film/living-in-oblivion-1995">Living in Oblivion (1995)</a></li><li><a href="/film/love-of-your-life-2026">Love of Your Life (2026)</a></li><li><a href="/film/jackass-presents-bad-grandpa-5-2014">Jackass Presents: Bad Grandpa .5 (2014)</a></li><li><a href="/film/a-late-quartet-2012">A Late Quartet (2012)</a></li><li><a href="/film/hamlet-2-2008">Hamlet 2 (2008)</a></li><li><a href="/film/please-give-2010">Please Give (2010)</a></li><li><a href="/film/full-frontal-2002">Full Frontal (2002)</a></li><li><a href="/film/the-ballad-of-jack-and-rose-2005">The Ballad of Jack and Rose (2005)</a></li><li><a href="/film/if-these-walls-could-talk-1996">If These Walls Could Talk (1996)</a></li><li><a href="/film/lovely-amazing-2002">Lovely &amp; Amazing (2002)</a></li><li><a href="/film/your-friends-neighbors-1998">Your Friends &amp; Neighbors (1998)</a></li><li><a href="/film/johnny-suede-1991">Johnny Suede (1991)</a></li><li><a href="/film/boys-1996">Boys (1996)</a></li><li><a href="/film/polar-bear-2022">Polar Bear (2022)</a></li><li><a href="/film/elephant-song-2015">Elephant Song (2015)</a></li><li><a href="/film/peace-love-misunderstanding-2011">Peace, Love &amp; Misunderstanding (2011)</a></li><li><a href="/film/the-real-blonde-1998">The Real Blonde (1998)</a></li><li><a href="/film/genova-2009">Genova (2009)</a></li><li><a href="/film/walking-and-talking-1996">Walking and Talking (1996)</a></li><li><a href="/film/box-of-moonlight-1996">Box of Moonlight (1996)</a></li></ul></div></div>
+    
+  </body>
 </html>

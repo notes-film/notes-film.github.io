@@ -2,65 +2,35 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Mel Blanc</title>
-<meta name="description" content="Mel Blanc: the 31 films they appear in on Notes Book, with cast, year and details.">
+<meta name="description" content="Mel Blanc: the 74 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Notes Book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Mel Blanc">
-<meta property="og:description" content="Mel Blanc: the 31 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Mel Blanc">
-<meta name="twitter:description" content="Mel Blanc: the 31 films they appear in on Notes Book, with cast, year and details.">
+<meta property="og:description" content="Mel Blanc: the 74 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/mel-blanc/">
 <meta property="og:url" content="https://notes-film.github.io/person/mel-blanc/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Mel Blanc">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Mel Blanc</bdi></h1><p>31 films in the Notes Book catalogue.</p><ul><li><a href="/film/pinocchio-1940"><bdi>Pinocchio (1940)</bdi></a></li><li><a href="/film/duck-amuck-1953"><bdi>Duck Amuck (1953)</bdi></a></li><li><a href="/film/the-bugs-bunny-road-runner-movie-1979"><bdi>The Bugs Bunny/Road Runner Movie (1979)</bdi></a></li><li><a href="/film/jetsons-the-movie-1990"><bdi>Jetsons: The Movie (1990)</bdi></a></li><li><a href="/film/what-s-opera-doc-1957"><bdi>What&#39;s Opera, Doc? (1957)</bdi></a></li><li><a href="/film/bugs-bunny-s-3rd-movie-1001-rabbit-tales-1982"><bdi>Bugs Bunny&#39;s 3rd Movie: 1001 Rabbit Tales (1982)</bdi></a></li><li><a href="/film/duck-dodgers-in-the-2412th-century-1953"><bdi>Duck Dodgers in the 24½th Century (1953)</bdi></a></li><li><a href="/film/rabbit-of-seville-1950"><bdi>Rabbit of Seville (1950)</bdi></a></li><li><a href="/film/the-looney-looney-looney-bugs-bunny-movie-1981"><bdi>The Looney, Looney, Looney Bugs Bunny Movie (1981)</bdi></a></li><li><a href="/film/a-flintstone-christmas-1977"><bdi>A Flintstone Christmas (1977)</bdi></a></li><li><a href="/film/little-quacker-1950"><bdi>Little Quacker (1950)</bdi></a></li><li><a href="/film/bugs-bunny-s-looney-christmas-tales-1979"><bdi>Bugs Bunny&#39;s Looney Christmas Tales (1979)</bdi></a></li><li><a href="/film/bugs-bunny-gets-the-boid-1942"><bdi>Bugs Bunny Gets the Boid (1942)</bdi></a></li><li><a href="/film/daffy-duck-s-movie-fantastic-island-1983"><bdi>Daffy Duck&#39;s Movie: Fantastic Island (1983)</bdi></a></li><li><a href="/film/the-dover-boys-at-pimento-university-or-the-rivals-of-roquefort-hall-1942"><bdi>The Dover Boys at Pimento University or The Rivals of Roquefort Hall (1942)</bdi></a></li><li><a href="/film/daffy-duck-s-quackbusters-1988"><bdi>Daffy Duck&#39;s Quackbusters (1988)</bdi></a></li><li><a href="/film/water-water-every-hare-1952"><bdi>Water, Water Every Hare (1952)</bdi></a></li><li><a href="/film/the-jetsons-meet-the-flintstones-1987"><bdi>The Jetsons Meet the Flintstones (1987)</bdi></a></li><li><a href="/film/gay-purr-ee-1962"><bdi>Gay Purr-ee (1962)</bdi></a></li><li><a href="/film/hey-there-it-s-yogi-bear-1964"><bdi>Hey There, It&#39;s Yogi Bear! (1964)</bdi></a></li><li><a href="/film/the-man-called-flintstone-1966"><bdi>The Man Called Flintstone (1966)</bdi></a></li><li><a href="/film/little-red-riding-rabbit-1944"><bdi>Little Red Riding Rabbit (1944)</bdi></a></li><li><a href="/film/the-great-piggy-bank-robbery-1946"><bdi>The Great Piggy Bank Robbery (1946)</bdi></a></li><li><a href="/film/scaredy-cat-1948"><bdi>Scaredy Cat (1948)</bdi></a></li><li><a href="/film/slicked-up-pup-1951"><bdi>Slicked-up Pup (1951)</bdi></a></li><li><a href="/film/a-tale-of-two-kitties-1942"><bdi>A Tale of Two Kitties (1942)</bdi></a></li><li><a href="/film/mad-as-a-mars-hare-1963"><bdi>Mad as a Mars Hare (1963)</bdi></a></li><li><a href="/film/for-scent-imental-reasons-1949"><bdi>For Scent-imental Reasons (1949)</bdi></a></li><li><a href="/film/fast-and-furry-ous-1949"><bdi>Fast and Furry-ous (1949)</bdi></a></li><li><a href="/film/the-phantom-tollbooth-1970"><bdi>The Phantom Tollbooth (1970)</bdi></a></li><li><a href="/film/the-barber-of-seville-1944"><bdi>The Barber of Seville (1944)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Mel Blanc</bdi></h1><p>74 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/pinocchio-1940">Pinocchio (1940)</a></li><li><a href="/film/duck-amuck-1953">Duck Amuck (1953)</a></li><li><a href="/film/the-bugs-bunny-road-runner-movie-1979">The Bugs Bunny/Road Runner Movie (1979)</a></li><li><a href="/film/jetsons-the-movie-1990">Jetsons: The Movie (1990)</a></li><li><a href="/film/what-s-opera-doc-1957">What&#39;s Opera, Doc? (1957)</a></li><li><a href="/film/bugs-bunny-s-3rd-movie-1001-rabbit-tales-1982">Bugs Bunny&#39;s 3rd Movie: 1001 Rabbit Tales (1982)</a></li><li><a href="/film/duck-dodgers-in-the-2412th-century-1953">Duck Dodgers in the 24½th Century (1953)</a></li><li><a href="/film/rabbit-of-seville-1950">Rabbit of Seville (1950)</a></li><li><a href="/film/the-looney-looney-looney-bugs-bunny-movie-1981">The Looney, Looney, Looney Bugs Bunny Movie (1981)</a></li><li><a href="/film/a-flintstone-christmas-1977">A Flintstone Christmas (1977)</a></li><li><a href="/film/little-quacker-1950">Little Quacker (1950)</a></li><li><a href="/film/bugs-bunny-s-looney-christmas-tales-1979">Bugs Bunny&#39;s Looney Christmas Tales (1979)</a></li><li><a href="/film/bugs-bunny-gets-the-boid-1942">Bugs Bunny Gets the Boid (1942)</a></li><li><a href="/film/daffy-duck-s-movie-fantastic-island-1983">Daffy Duck&#39;s Movie: Fantastic Island (1983)</a></li><li><a href="/film/the-dover-boys-at-pimento-university-or-the-rivals-of-roquefort-hall-1942">The Dover Boys at Pimento University or The Rivals of Roquefort Hall (1942)</a></li><li><a href="/film/daffy-duck-s-quackbusters-1988">Daffy Duck&#39;s Quackbusters (1988)</a></li><li><a href="/film/water-water-every-hare-1952">Water, Water Every Hare (1952)</a></li><li><a href="/film/the-jetsons-meet-the-flintstones-1987">The Jetsons Meet the Flintstones (1987)</a></li><li><a href="/film/gay-purr-ee-1962">Gay Purr-ee (1962)</a></li><li><a href="/film/hey-there-it-s-yogi-bear-1964">Hey There, It&#39;s Yogi Bear! (1964)</a></li><li><a href="/film/the-man-called-flintstone-1966">The Man Called Flintstone (1966)</a></li><li><a href="/film/little-red-riding-rabbit-1944">Little Red Riding Rabbit (1944)</a></li><li><a href="/film/the-great-piggy-bank-robbery-1946">The Great Piggy Bank Robbery (1946)</a></li><li><a href="/film/scaredy-cat-1948">Scaredy Cat (1948)</a></li><li><a href="/film/slicked-up-pup-1951">Slicked-up Pup (1951)</a></li><li><a href="/film/a-tale-of-two-kitties-1942">A Tale of Two Kitties (1942)</a></li><li><a href="/film/mad-as-a-mars-hare-1963">Mad as a Mars Hare (1963)</a></li><li><a href="/film/for-scent-imental-reasons-1949">For Scent-imental Reasons (1949)</a></li><li><a href="/film/fast-and-furry-ous-1949">Fast and Furry-ous (1949)</a></li><li><a href="/film/the-phantom-tollbooth-1970">The Phantom Tollbooth (1970)</a></li><li><a href="/film/the-barber-of-seville-1944">The Barber of Seville (1944)</a></li><li><a href="/film/the-flintstones-meet-rockula-and-frankenstone-1979">The Flintstones Meet Rockula and Frankenstone (1979)</a></li><li><a href="/film/peace-on-earth-1939">Peace on Earth (1939)</a></li><li><a href="/film/feed-the-kitty-1952">Feed the Kitty (1952)</a></li><li><a href="/film/8-ball-bunny-1950">8 Ball Bunny (1950)</a></li><li><a href="/film/baseball-bugs-1946">Baseball Bugs (1946)</a></li><li><a href="/film/coal-black-and-de-sebben-dwarfs-1943">Coal Black and de Sebben Dwarfs (1943)</a></li><li><a href="/film/broom-stick-bunny-1956">Broom-Stick Bunny (1956)</a></li><li><a href="/film/the-foghorn-leghorn-1948">The Foghorn Leghorn (1948)</a></li><li><a href="/film/the-milky-waif-1946">The Milky Waif (1946)</a></li><li><a href="/film/you-ought-to-be-in-pictures-1940">You Ought to Be in Pictures (1940)</a></li><li><a href="/film/hair-raising-hare-1946">Hair-Raising Hare (1946)</a></li><li><a href="/film/drip-along-daffy-1951">Drip-Along Daffy (1951)</a></li><li><a href="/film/ali-baba-bunny-1957">Ali Baba Bunny (1957)</a></li><li><a href="/film/high-diving-hare-1949">High Diving Hare (1949)</a></li><li><a href="/film/hare-way-to-the-stars-1958">Hare-Way to the Stars (1958)</a></li><li><a href="/film/speedy-gonzales-1955">Speedy Gonzales (1955)</a></li><li><a href="/film/hare-tonic-1945">Hare Tonic (1945)</a></li><li><a href="/film/buccaneer-bunny-1948">Buccaneer Bunny (1948)</a></li><li><a href="/film/bully-for-bugs-1953">Bully for Bugs (1953)</a></li><li><a href="/film/a-corny-concerto-1943">A Corny Concerto (1943)</a></li><li><a href="/film/tweetie-pie-1947">Tweetie Pie (1947)</a></li><li><a href="/film/rabbit-hood-1949">Rabbit Hood (1949)</a></li><li><a href="/film/birds-anonymous-1957">Birds Anonymous (1957)</a></li><li><a href="/film/haredevil-hare-1948">Haredevil Hare (1948)</a></li><li><a href="/film/long-haired-hare-1949">Long-Haired Hare (1949)</a></li><li><a href="/film/rabbit-fire-1951">Rabbit Fire (1951)</a></li><li><a href="/film/the-scarlet-pumpernickel-1950">The Scarlet Pumpernickel (1950)</a></li><li><a href="/film/rhapsody-rabbit-1946">Rhapsody Rabbit (1946)</a></li><li><a href="/film/transylvania-6-5000-1963">Transylvania 6-5000 (1963)</a></li></ul></div></div>
+    
+  </body>
 </html>

@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Susan Sarandon</title>
 <meta name="description" content="Susan Sarandon: the 74 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Susan Sarandon">
 <meta property="og:description" content="Susan Sarandon: the 74 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Susan Sarandon">
-<meta name="twitter:description" content="Susan Sarandon: the 74 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/susan-sarandon/">
 <meta property="og:url" content="https://notes-film.github.io/person/susan-sarandon/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Susan Sarandon">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Susan Sarandon</bdi></h1><p>74 films in the Notes Book catalogue.</p><ul><li><a href="/film/thelma-louise-1991"><bdi>Thelma &amp; Louise (1991)</bdi></a></li><li><a href="/film/atlantic-city-1980"><bdi>Atlantic City (1980)</bdi></a></li><li><a href="/film/the-company-you-keep-2012"><bdi>The Company You Keep (2012)</bdi></a></li><li><a href="/film/the-death-life-of-john-f-donovan-2019"><bdi>The Death &amp; Life of John F. Donovan (2019)</bdi></a></li><li><a href="/film/bull-durham-1988"><bdi>Bull Durham (1988)</bdi></a></li><li><a href="/film/jeff-who-lives-at-home-2012"><bdi>Jeff, Who Lives at Home (2012)</bdi></a></li><li><a href="/film/the-hunger-1983"><bdi>The Hunger (1983)</bdi></a></li><li><a href="/film/the-six-triple-eight-2024"><bdi>The Six Triple Eight (2024)</bdi></a></li><li><a href="/film/lorenzo-s-oil-1992"><bdi>Lorenzo&#39;s Oil (1992)</bdi></a></li><li><a href="/film/nonnas-2025"><bdi>Nonnas (2025)</bdi></a></li><li><a href="/film/mr-woodcock-2007"><bdi>Mr. Woodcock (2007)</bdi></a></li><li><a href="/film/enchanted-2007"><bdi>Enchanted (2007)</bdi></a></li><li><a href="/film/the-lovely-bones-2009"><bdi>The Lovely Bones (2009)</bdi></a></li><li><a href="/film/the-rocky-horror-picture-show-1975"><bdi>The Rocky Horror Picture Show (1975)</bdi></a></li><li><a href="/film/blue-beetle-2023"><bdi>Blue Beetle (2023)</bdi></a></li><li><a href="/film/a-bad-moms-christmas-2017"><bdi>A Bad Moms Christmas (2017)</bdi></a></li><li><a href="/film/that-s-my-boy-2012"><bdi>That&#39;s My Boy (2012)</bdi></a></li><li><a href="/film/speed-racer-2008"><bdi>Speed Racer (2008)</bdi></a></li><li><a href="/film/wall-street-money-never-sleeps-2010"><bdi>Wall Street: Money Never Sleeps (2010)</bdi></a></li><li><a href="/film/the-witches-of-eastwick-1987"><bdi>The Witches of Eastwick (1987)</bdi></a></li><li><a href="/film/stepmom-1998"><bdi>Stepmom (1998)</bdi></a></li><li><a href="/film/dead-man-walking-1995"><bdi>Dead Man Walking (1995)</bdi></a></li><li><a href="/film/snitch-2013"><bdi>Snitch (2013)</bdi></a></li><li><a href="/film/james-and-the-giant-peach-1996"><bdi>James and the Giant Peach (1996)</bdi></a></li><li><a href="/film/little-women-1994"><bdi>Little Women (1994)</bdi></a></li><li><a href="/film/tammy-2014"><bdi>Tammy (2014)</bdi></a></li><li><a href="/film/the-client-1994"><bdi>The Client (1994)</bdi></a></li><li><a href="/film/shall-we-dance-2004"><bdi>Shall We Dance? (2004)</bdi></a></li><li><a href="/film/cats-dogs-2001"><bdi>Cats &amp; Dogs (2001)</bdi></a></li><li><a href="/film/the-big-wedding-2013"><bdi>The Big Wedding (2013)</bdi></a></li><li><a href="/film/robot-frank-2012"><bdi>Robot &amp; Frank (2012)</bdi></a></li><li><a href="/film/elizabethtown-2005"><bdi>Elizabethtown (2005)</bdi></a></li><li><a href="/film/in-the-valley-of-elah-2007"><bdi>In the Valley of Elah (2007)</bdi></a></li><li><a href="/film/arbitrage-2012"><bdi>Arbitrage (2012)</bdi></a></li><li><a href="/film/leaves-of-grass-2009"><bdi>Leaves of Grass (2009)</bdi></a></li><li><a href="/film/you-don-t-know-jack-2010"><bdi>You Don&#39;t Know Jack (2010)</bdi></a></li><li><a href="/film/pretty-baby-1978"><bdi>Pretty Baby (1978)</bdi></a></li><li><a href="/film/the-front-page-1974"><bdi>The Front Page (1974)</bdi></a></li><li><a href="/film/3-generations-2016"><bdi>3 Generations (2016)</bdi></a></li><li><a href="/film/igby-goes-down-2002"><bdi>Igby Goes Down (2002)</bdi></a></li><li><a href="/film/the-meddler-2016"><bdi>The Meddler (2016)</bdi></a></li><li><a href="/film/noel-2004"><bdi>Noel (2004)</bdi></a></li><li><a href="/film/solitary-man-2009"><bdi>Solitary Man (2009)</bdi></a></li><li><a href="/film/maybe-i-do-2023"><bdi>Maybe I Do (2023)</bdi></a></li><li><a href="/film/the-banger-sisters-2002"><bdi>The Banger Sisters (2002)</bdi></a></li><li><a href="/film/peacock-2010"><bdi>Peacock (2010)</bdi></a></li><li><a href="/film/anywhere-but-here-1999"><bdi>Anywhere but Here (1999)</bdi></a></li><li><a href="/film/moonlight-mile-2002"><bdi>Moonlight Mile (2002)</bdi></a></li><li><a href="/film/twilight-1998"><bdi>Twilight (1998)</bdi></a></li><li><a href="/film/the-calling-2014"><bdi>The Calling (2014)</bdi></a></li><li><a href="/film/light-sleeper-1992"><bdi>Light Sleeper (1992)</bdi></a></li><li><a href="/film/blackbird-2019"><bdi>Blackbird (2019)</bdi></a></li><li><a href="/film/hell-and-back-2015"><bdi>Hell and Back (2015)</bdi></a></li><li><a href="/film/white-palace-1990"><bdi>White Palace (1990)</bdi></a></li><li><a href="/film/the-january-man-1989"><bdi>The January Man (1989)</bdi></a></li><li><a href="/film/the-jesus-rolls-2019"><bdi>The Jesus Rolls (2019)</bdi></a></li><li><a href="/film/a-dry-white-season-1989"><bdi>A Dry White Season (1989)</bdi></a></li><li><a href="/film/romance-cigarettes-2006"><bdi>Romance &amp; Cigarettes (2006)</bdi></a></li><li><a href="/film/fearless-2020"><bdi>Fearless (2020)</bdi></a></li><li><a href="/film/the-greatest-2009"><bdi>The Greatest (2009)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Susan Sarandon</bdi></h1><p>74 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/thelma-louise-1991">Thelma &amp; Louise (1991)</a></li><li><a href="/film/atlantic-city-1980">Atlantic City (1980)</a></li><li><a href="/film/the-company-you-keep-2012">The Company You Keep (2012)</a></li><li><a href="/film/the-death-life-of-john-f-donovan-2019">The Death &amp; Life of John F. Donovan (2019)</a></li><li><a href="/film/bull-durham-1988">Bull Durham (1988)</a></li><li><a href="/film/jeff-who-lives-at-home-2012">Jeff, Who Lives at Home (2012)</a></li><li><a href="/film/the-hunger-1983">The Hunger (1983)</a></li><li><a href="/film/the-six-triple-eight-2024">The Six Triple Eight (2024)</a></li><li><a href="/film/lorenzo-s-oil-1992">Lorenzo&#39;s Oil (1992)</a></li><li><a href="/film/nonnas-2025">Nonnas (2025)</a></li><li><a href="/film/mr-woodcock-2007">Mr. Woodcock (2007)</a></li><li><a href="/film/enchanted-2007">Enchanted (2007)</a></li><li><a href="/film/the-lovely-bones-2009">The Lovely Bones (2009)</a></li><li><a href="/film/the-rocky-horror-picture-show-1975">The Rocky Horror Picture Show (1975)</a></li><li><a href="/film/blue-beetle-2023">Blue Beetle (2023)</a></li><li><a href="/film/a-bad-moms-christmas-2017">A Bad Moms Christmas (2017)</a></li><li><a href="/film/that-s-my-boy-2012">That&#39;s My Boy (2012)</a></li><li><a href="/film/speed-racer-2008">Speed Racer (2008)</a></li><li><a href="/film/wall-street-money-never-sleeps-2010">Wall Street: Money Never Sleeps (2010)</a></li><li><a href="/film/the-witches-of-eastwick-1987">The Witches of Eastwick (1987)</a></li><li><a href="/film/stepmom-1998">Stepmom (1998)</a></li><li><a href="/film/dead-man-walking-1995">Dead Man Walking (1995)</a></li><li><a href="/film/snitch-2013">Snitch (2013)</a></li><li><a href="/film/james-and-the-giant-peach-1996">James and the Giant Peach (1996)</a></li><li><a href="/film/little-women-1994">Little Women (1994)</a></li><li><a href="/film/tammy-2014">Tammy (2014)</a></li><li><a href="/film/the-client-1994">The Client (1994)</a></li><li><a href="/film/shall-we-dance-2004">Shall We Dance? (2004)</a></li><li><a href="/film/cats-dogs-2001">Cats &amp; Dogs (2001)</a></li><li><a href="/film/the-big-wedding-2013">The Big Wedding (2013)</a></li><li><a href="/film/robot-frank-2012">Robot &amp; Frank (2012)</a></li><li><a href="/film/elizabethtown-2005">Elizabethtown (2005)</a></li><li><a href="/film/in-the-valley-of-elah-2007">In the Valley of Elah (2007)</a></li><li><a href="/film/arbitrage-2012">Arbitrage (2012)</a></li><li><a href="/film/leaves-of-grass-2009">Leaves of Grass (2009)</a></li><li><a href="/film/you-don-t-know-jack-2010">You Don&#39;t Know Jack (2010)</a></li><li><a href="/film/pretty-baby-1978">Pretty Baby (1978)</a></li><li><a href="/film/the-front-page-1974">The Front Page (1974)</a></li><li><a href="/film/3-generations-2016">3 Generations (2016)</a></li><li><a href="/film/igby-goes-down-2002">Igby Goes Down (2002)</a></li><li><a href="/film/the-meddler-2016">The Meddler (2016)</a></li><li><a href="/film/noel-2004">Noel (2004)</a></li><li><a href="/film/solitary-man-2009">Solitary Man (2009)</a></li><li><a href="/film/maybe-i-do-2023">Maybe I Do (2023)</a></li><li><a href="/film/the-banger-sisters-2002">The Banger Sisters (2002)</a></li><li><a href="/film/peacock-2010">Peacock (2010)</a></li><li><a href="/film/anywhere-but-here-1999">Anywhere but Here (1999)</a></li><li><a href="/film/moonlight-mile-2002">Moonlight Mile (2002)</a></li><li><a href="/film/twilight-1998">Twilight (1998)</a></li><li><a href="/film/the-calling-2014">The Calling (2014)</a></li><li><a href="/film/light-sleeper-1992">Light Sleeper (1992)</a></li><li><a href="/film/blackbird-2019">Blackbird (2019)</a></li><li><a href="/film/hell-and-back-2015">Hell and Back (2015)</a></li><li><a href="/film/white-palace-1990">White Palace (1990)</a></li><li><a href="/film/the-january-man-1989">The January Man (1989)</a></li><li><a href="/film/the-jesus-rolls-2019">The Jesus Rolls (2019)</a></li><li><a href="/film/a-dry-white-season-1989">A Dry White Season (1989)</a></li><li><a href="/film/romance-cigarettes-2006">Romance &amp; Cigarettes (2006)</a></li><li><a href="/film/fearless-2020">Fearless (2020)</a></li><li><a href="/film/the-greatest-2009">The Greatest (2009)</a></li></ul></div></div>
+    
+  </body>
 </html>

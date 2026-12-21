@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | John Wayne</title>
 <meta name="description" content="John Wayne: the 65 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | John Wayne">
 <meta property="og:description" content="John Wayne: the 65 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | John Wayne">
-<meta name="twitter:description" content="John Wayne: the 65 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/john-wayne/">
 <meta property="og:url" content="https://notes-film.github.io/person/john-wayne/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | John Wayne">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>John Wayne</bdi></h1><p>65 films in the Notes Book catalogue.</p><ul><li><a href="/film/true-grit-1969"><bdi>True Grit (1969)</bdi></a></li><li><a href="/film/the-quiet-man-1952"><bdi>The Quiet Man (1952)</bdi></a></li><li><a href="/film/red-river-1948"><bdi>Red River (1948)</bdi></a></li><li><a href="/film/el-dorado-1966"><bdi>El Dorado (1966)</bdi></a></li><li><a href="/film/the-searchers-1956"><bdi>The Searchers (1956)</bdi></a></li><li><a href="/film/the-man-who-shot-liberty-valance-1962"><bdi>The Man Who Shot Liberty Valance (1962)</bdi></a></li><li><a href="/film/rio-bravo-1959"><bdi>Rio Bravo (1959)</bdi></a></li><li><a href="/film/stagecoach-1939"><bdi>Stagecoach (1939)</bdi></a></li><li><a href="/film/the-longest-day-1962"><bdi>The Longest Day (1962)</bdi></a></li><li><a href="/film/fort-apache-1948"><bdi>Fort Apache (1948)</bdi></a></li><li><a href="/film/the-alamo-1960"><bdi>The Alamo (1960)</bdi></a></li><li><a href="/film/she-wore-a-yellow-ribbon-1949"><bdi>She Wore a Yellow Ribbon (1949)</bdi></a></li><li><a href="/film/rio-grande-1950"><bdi>Rio Grande (1950)</bdi></a></li><li><a href="/film/the-shootist-1976"><bdi>The Shootist (1976)</bdi></a></li><li><a href="/film/the-sons-of-katie-elder-1965"><bdi>The Sons of Katie Elder (1965)</bdi></a></li><li><a href="/film/rio-lobo-1970"><bdi>Rio Lobo (1970)</bdi></a></li><li><a href="/film/the-horse-soldiers-1959"><bdi>The Horse Soldiers (1959)</bdi></a></li><li><a href="/film/the-cowboys-1972"><bdi>The Cowboys (1972)</bdi></a></li><li><a href="/film/hatari-1962"><bdi>Hatari! (1962)</bdi></a></li><li><a href="/film/mclintock-1963"><bdi>McLintock! (1963)</bdi></a></li><li><a href="/film/hondo-1953"><bdi>Hondo (1953)</bdi></a></li><li><a href="/film/rooster-cogburn-1975"><bdi>Rooster Cogburn (1975)</bdi></a></li><li><a href="/film/big-jake-1971"><bdi>Big Jake (1971)</bdi></a></li><li><a href="/film/the-comancheros-1961"><bdi>The Comancheros (1961)</bdi></a></li><li><a href="/film/the-war-wagon-1967"><bdi>The War Wagon (1967)</bdi></a></li><li><a href="/film/chisum-1970"><bdi>Chisum (1970)</bdi></a></li><li><a href="/film/3-godfathers-1948"><bdi>3 Godfathers (1948)</bdi></a></li><li><a href="/film/the-green-berets-1968"><bdi>The Green Berets (1968)</bdi></a></li><li><a href="/film/sands-of-iwo-jima-1950"><bdi>Sands of Iwo Jima (1950)</bdi></a></li><li><a href="/film/the-big-trail-1930"><bdi>The Big Trail (1930)</bdi></a></li><li><a href="/film/legend-of-the-lost-1957"><bdi>Legend of the Lost (1957)</bdi></a></li><li><a href="/film/the-undefeated-1969"><bdi>The Undefeated (1969)</bdi></a></li><li><a href="/film/angel-and-the-badman-1947"><bdi>Angel and the Badman (1947)</bdi></a></li><li><a href="/film/cast-a-giant-shadow-1966"><bdi>Cast a Giant Shadow (1966)</bdi></a></li><li><a href="/film/the-sea-chase-1955"><bdi>The Sea Chase (1955)</bdi></a></li><li><a href="/film/they-were-expendable-1945"><bdi>They Were Expendable (1945)</bdi></a></li><li><a href="/film/brannigan-1975"><bdi>Brannigan (1975)</bdi></a></li><li><a href="/film/tall-in-the-saddle-1944"><bdi>Tall in the Saddle (1944)</bdi></a></li><li><a href="/film/hellfighters-1968"><bdi>Hellfighters (1968)</bdi></a></li><li><a href="/film/reap-the-wild-wind-1942"><bdi>Reap the Wild Wind (1942)</bdi></a></li><li><a href="/film/mcq-1974"><bdi>McQ (1974)</bdi></a></li><li><a href="/film/the-high-and-the-mighty-1954"><bdi>The High and the Mighty (1954)</bdi></a></li><li><a href="/film/the-shepherd-of-the-hills-1941"><bdi>The Shepherd of the Hills (1941)</bdi></a></li><li><a href="/film/north-to-alaska-1960"><bdi>North to Alaska (1960)</bdi></a></li><li><a href="/film/donovan-s-reef-1963"><bdi>Donovan&#39;s Reef (1963)</bdi></a></li><li><a href="/film/back-to-bataan-1945"><bdi>Back to Bataan (1945)</bdi></a></li><li><a href="/film/the-fighting-kentuckian-1949"><bdi>The Fighting Kentuckian (1949)</bdi></a></li><li><a href="/film/in-harm-s-way-1965"><bdi>In Harm&#39;s Way (1965)</bdi></a></li><li><a href="/film/cahill-united-states-marshal-1973"><bdi>Cahill: United States Marshal (1973)</bdi></a></li><li><a href="/film/wake-of-the-red-witch-1948"><bdi>Wake of the Red Witch (1948)</bdi></a></li><li><a href="/film/the-fighting-seabees-1944"><bdi>The Fighting Seabees (1944)</bdi></a></li><li><a href="/film/the-conqueror-1956"><bdi>The Conqueror (1956)</bdi></a></li><li><a href="/film/dark-command-1940"><bdi>Dark Command (1940)</bdi></a></li><li><a href="/film/island-in-the-sky-1953"><bdi>Island in the Sky (1953)</bdi></a></li><li><a href="/film/jet-pilot-1957"><bdi>Jet Pilot (1957)</bdi></a></li><li><a href="/film/the-spoilers-1942"><bdi>The Spoilers (1942)</bdi></a></li><li><a href="/film/circus-world-1964"><bdi>Circus World (1964)</bdi></a></li><li><a href="/film/baby-face-1933"><bdi>Baby Face (1933)</bdi></a></li><li><a href="/film/operation-pacific-1951"><bdi>Operation Pacific (1951)</bdi></a></li><li><a href="/film/flying-leathernecks-1951"><bdi>Flying Leathernecks (1951)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>John Wayne</bdi></h1><p>65 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/true-grit-1969">True Grit (1969)</a></li><li><a href="/film/the-quiet-man-1952">The Quiet Man (1952)</a></li><li><a href="/film/red-river-1948">Red River (1948)</a></li><li><a href="/film/el-dorado-1966">El Dorado (1966)</a></li><li><a href="/film/the-searchers-1956">The Searchers (1956)</a></li><li><a href="/film/the-man-who-shot-liberty-valance-1962">The Man Who Shot Liberty Valance (1962)</a></li><li><a href="/film/rio-bravo-1959">Rio Bravo (1959)</a></li><li><a href="/film/stagecoach-1939">Stagecoach (1939)</a></li><li><a href="/film/the-longest-day-1962">The Longest Day (1962)</a></li><li><a href="/film/fort-apache-1948">Fort Apache (1948)</a></li><li><a href="/film/the-alamo-1960">The Alamo (1960)</a></li><li><a href="/film/she-wore-a-yellow-ribbon-1949">She Wore a Yellow Ribbon (1949)</a></li><li><a href="/film/rio-grande-1950">Rio Grande (1950)</a></li><li><a href="/film/the-shootist-1976">The Shootist (1976)</a></li><li><a href="/film/the-sons-of-katie-elder-1965">The Sons of Katie Elder (1965)</a></li><li><a href="/film/rio-lobo-1970">Rio Lobo (1970)</a></li><li><a href="/film/the-horse-soldiers-1959">The Horse Soldiers (1959)</a></li><li><a href="/film/the-cowboys-1972">The Cowboys (1972)</a></li><li><a href="/film/hatari-1962">Hatari! (1962)</a></li><li><a href="/film/mclintock-1963">McLintock! (1963)</a></li><li><a href="/film/hondo-1953">Hondo (1953)</a></li><li><a href="/film/rooster-cogburn-1975">Rooster Cogburn (1975)</a></li><li><a href="/film/big-jake-1971">Big Jake (1971)</a></li><li><a href="/film/the-comancheros-1961">The Comancheros (1961)</a></li><li><a href="/film/the-war-wagon-1967">The War Wagon (1967)</a></li><li><a href="/film/chisum-1970">Chisum (1970)</a></li><li><a href="/film/3-godfathers-1948">3 Godfathers (1948)</a></li><li><a href="/film/the-green-berets-1968">The Green Berets (1968)</a></li><li><a href="/film/sands-of-iwo-jima-1950">Sands of Iwo Jima (1950)</a></li><li><a href="/film/the-big-trail-1930">The Big Trail (1930)</a></li><li><a href="/film/legend-of-the-lost-1957">Legend of the Lost (1957)</a></li><li><a href="/film/the-undefeated-1969">The Undefeated (1969)</a></li><li><a href="/film/angel-and-the-badman-1947">Angel and the Badman (1947)</a></li><li><a href="/film/cast-a-giant-shadow-1966">Cast a Giant Shadow (1966)</a></li><li><a href="/film/the-sea-chase-1955">The Sea Chase (1955)</a></li><li><a href="/film/they-were-expendable-1945">They Were Expendable (1945)</a></li><li><a href="/film/brannigan-1975">Brannigan (1975)</a></li><li><a href="/film/tall-in-the-saddle-1944">Tall in the Saddle (1944)</a></li><li><a href="/film/hellfighters-1968">Hellfighters (1968)</a></li><li><a href="/film/reap-the-wild-wind-1942">Reap the Wild Wind (1942)</a></li><li><a href="/film/mcq-1974">McQ (1974)</a></li><li><a href="/film/the-high-and-the-mighty-1954">The High and the Mighty (1954)</a></li><li><a href="/film/the-shepherd-of-the-hills-1941">The Shepherd of the Hills (1941)</a></li><li><a href="/film/north-to-alaska-1960">North to Alaska (1960)</a></li><li><a href="/film/donovan-s-reef-1963">Donovan&#39;s Reef (1963)</a></li><li><a href="/film/back-to-bataan-1945">Back to Bataan (1945)</a></li><li><a href="/film/the-fighting-kentuckian-1949">The Fighting Kentuckian (1949)</a></li><li><a href="/film/in-harm-s-way-1965">In Harm&#39;s Way (1965)</a></li><li><a href="/film/cahill-united-states-marshal-1973">Cahill: United States Marshal (1973)</a></li><li><a href="/film/wake-of-the-red-witch-1948">Wake of the Red Witch (1948)</a></li><li><a href="/film/the-fighting-seabees-1944">The Fighting Seabees (1944)</a></li><li><a href="/film/the-conqueror-1956">The Conqueror (1956)</a></li><li><a href="/film/dark-command-1940">Dark Command (1940)</a></li><li><a href="/film/island-in-the-sky-1953">Island in the Sky (1953)</a></li><li><a href="/film/jet-pilot-1957">Jet Pilot (1957)</a></li><li><a href="/film/the-spoilers-1942">The Spoilers (1942)</a></li><li><a href="/film/circus-world-1964">Circus World (1964)</a></li><li><a href="/film/baby-face-1933">Baby Face (1933)</a></li><li><a href="/film/operation-pacific-1951">Operation Pacific (1951)</a></li><li><a href="/film/flying-leathernecks-1951">Flying Leathernecks (1951)</a></li></ul></div></div>
+    
+  </body>
 </html>

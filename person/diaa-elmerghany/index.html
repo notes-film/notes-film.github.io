@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Diaa ElMerghany</title>
 <meta name="description" content="Diaa ElMerghany: the 52 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Diaa ElMerghany">
 <meta property="og:description" content="Diaa ElMerghany: the 52 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Diaa ElMerghany">
-<meta name="twitter:description" content="Diaa ElMerghany: the 52 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/diaa-elmerghany/">
 <meta property="og:url" content="https://notes-film.github.io/person/diaa-elmerghany/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Diaa ElMerghany">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Diaa ElMerghany</bdi></h1><p>52 films in the Notes Book catalogue.</p><ul><li><a href="/film/the-peacock-1982"><bdi>The Peacock (1982)</bdi></a></li><li><a href="/film/al-kashash-1983"><bdi>Al-Kashash (1983)</bdi></a></li><li><a href="/film/the-clever-1985"><bdi>The Clever (1985)</bdi></a></li><li><a href="/film/film-1986-12"><bdi>موعد مع الوزير (1986)</bdi></a></li><li><a href="/film/al-waratha-1986"><bdi>Al-Waratha (1986)</bdi></a></li><li><a href="/film/almutaradat-al-akhira-1986"><bdi>Almutaradat Al&#39;akhira (1986)</bdi></a></li><li><a href="/film/the-coal-miners-1987"><bdi>The Coal Miners (1987)</bdi></a></li><li><a href="/film/the-manor-of-tin-1987"><bdi>The Manor Of Tin (1987)</bdi></a></li><li><a href="/film/conqueror-of-the-knights-1988"><bdi>Conqueror of the Knights (1988)</bdi></a></li><li><a href="/film/el-shaweesh-hassan-1988"><bdi>El Shaweesh Hassan (1988)</bdi></a></li><li><a href="/film/a-woman-with-the-devil-1989"><bdi>A Woman with the Devil (1989)</bdi></a></li><li><a href="/film/playing-with-fire-1989"><bdi>Playing with fire (1989)</bdi></a></li><li><a href="/film/el-agooz-wil-baltagi-1989"><bdi>El Agooz Wil Baltagi (1989)</bdi></a></li><li><a href="/film/the-bogeyman-1990"><bdi>The Bogeyman (1990)</bdi></a></li><li><a href="/film/public-notice-1990"><bdi>Public Notice (1990)</bdi></a></li><li><a href="/film/alwad-syd-alnasab-1990"><bdi>Alwad syd alnasab (1990)</bdi></a></li><li><a href="/film/helaly-grip-1991"><bdi>Helaly Grip (1991)</bdi></a></li><li><a href="/film/rioters-in-the-navy-1992"><bdi>Rioters in the Navy (1992)</bdi></a></li><li><a href="/film/those-are-the-farmers-1992"><bdi>Those are the Farmers (1992)</bdi></a></li><li><a href="/film/welcome-pasha-1993"><bdi>Welcome Pasha (1993)</bdi></a></li><li><a href="/film/the-two-fugitives-1993"><bdi>The Two Fugitives (1993)</bdi></a></li><li><a href="/film/the-battle-of-beauties-1993"><bdi>The Battle of Beauties (1993)</bdi></a></li><li><a href="/film/film-1994"><bdi>حب في التخشيبة (1994)</bdi></a></li><li><a href="/film/the-gypsies-1996"><bdi>The Gypsies (1996)</bdi></a></li><li><a href="/film/the-luminous-1996"><bdi>The Luminous (1996)</bdi></a></li><li><a href="/film/revenge-hour-1998"><bdi>Revenge Hour (1998)</bdi></a></li><li><a href="/film/the-woman-and-the-hornet-1998"><bdi>The Woman And The Hornet (1998)</bdi></a></li><li><a href="/film/back-to-school-troublemakers-2002"><bdi>Back to School Troublemakers (2002)</bdi></a></li><li><a href="/film/al-daramaly-fa-ary-tamaly-2007"><bdi>Al-Daramaly Fa&#39;ary Tamaly (2007)</bdi></a></li><li><a href="/film/this-is-love-2007"><bdi>This Is Love (2007)</bdi></a></li><li><a href="/film/the-president-s-chef-2008"><bdi>The President&#39;s Chef (2008)</bdi></a></li><li><a href="/film/nems-bond-2008"><bdi>Nems Bond (2008)</bdi></a></li><li><a href="/film/hassan-and-marcus-2008"><bdi>Hassan and Marcus (2008)</bdi></a></li><li><a href="/film/dr-silicon-2009"><bdi>Dr. Silicon (2009)</bdi></a></li><li><a href="/film/the-dictator-2009"><bdi>The Dictator (2009)</bdi></a></li><li><a href="/film/mickey-s-family-2010"><bdi>Mickey&#39;s Family (2010)</bdi></a></li><li><a href="/film/wadia-i-m-in-trouble-2011"><bdi>Wadia, I&#39;m in Trouble (2011)</bdi></a></li><li><a href="/film/sami-oxide-al-carbon-2011"><bdi>Sami Oxide Al Carbon (2011)</bdi></a></li><li><a href="/film/good-luck-2012"><bdi>Good luck (2012)</bdi></a></li><li><a href="/film/saboba-2012"><bdi>Saboba (2012)</bdi></a></li><li><a href="/film/the-thief-and-the-fool-2013"><bdi>The Thief and the Fool (2013)</bdi></a></li><li><a href="/film/life-thou-art-wicked-2013"><bdi>Life, Thou Art Wicked (2013)</bdi></a></li><li><a href="/film/the-princess-2013"><bdi>The Princess (2013)</bdi></a></li><li><a href="/film/medical-situation-2014"><bdi>Medical Situation (2014)</bdi></a></li><li><a href="/film/the-best-is-yet-to-come-2014"><bdi>The Best is Yet to Come (2014)</bdi></a></li><li><a href="/film/qet-and-far-2015"><bdi>Qet And Far (2015)</bdi></a></li><li><a href="/film/cold-winter-2015"><bdi>Cold Winter (2015)</bdi></a></li><li><a href="/film/hassan-delivery-2016"><bdi>Hassan Delivery (2016)</bdi></a></li><li><a href="/film/ashan-khargen-2016"><bdi>Ashan Khargen (2016)</bdi></a></li><li><a href="/film/film-9"><bdi>مسرحية نساء عالمات</bdi></a></li><li><a href="/film/film-44"><bdi>الوظيفة معايا</bdi></a></li><li><a href="/film/we-need-criminals-urgently"><bdi>We need criminals urgently</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Diaa ElMerghany</bdi></h1><p>52 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/the-peacock-1982">The Peacock (1982)</a></li><li><a href="/film/al-kashash-1983">Al-Kashash (1983)</a></li><li><a href="/film/the-clever-1985">The Clever (1985)</a></li><li><a href="/film/film-1986-12">موعد مع الوزير (1986)</a></li><li><a href="/film/al-waratha-1986">Al-Waratha (1986)</a></li><li><a href="/film/almutaradat-al-akhira-1986">Almutaradat Al&#39;akhira (1986)</a></li><li><a href="/film/the-coal-miners-1987">The Coal Miners (1987)</a></li><li><a href="/film/the-manor-of-tin-1987">The Manor Of Tin (1987)</a></li><li><a href="/film/conqueror-of-the-knights-1988">Conqueror of the Knights (1988)</a></li><li><a href="/film/el-shaweesh-hassan-1988">El Shaweesh Hassan (1988)</a></li><li><a href="/film/a-woman-with-the-devil-1989">A Woman with the Devil (1989)</a></li><li><a href="/film/playing-with-fire-1989">Playing with fire (1989)</a></li><li><a href="/film/el-agooz-wil-baltagi-1989">El Agooz Wil Baltagi (1989)</a></li><li><a href="/film/the-bogeyman-1990">The Bogeyman (1990)</a></li><li><a href="/film/public-notice-1990">Public Notice (1990)</a></li><li><a href="/film/alwad-syd-alnasab-1990">Alwad syd alnasab (1990)</a></li><li><a href="/film/helaly-grip-1991">Helaly Grip (1991)</a></li><li><a href="/film/rioters-in-the-navy-1992">Rioters in the Navy (1992)</a></li><li><a href="/film/those-are-the-farmers-1992">Those are the Farmers (1992)</a></li><li><a href="/film/welcome-pasha-1993">Welcome Pasha (1993)</a></li><li><a href="/film/the-two-fugitives-1993">The Two Fugitives (1993)</a></li><li><a href="/film/the-battle-of-beauties-1993">The Battle of Beauties (1993)</a></li><li><a href="/film/film-1994">حب في التخشيبة (1994)</a></li><li><a href="/film/the-gypsies-1996">The Gypsies (1996)</a></li><li><a href="/film/the-luminous-1996">The Luminous (1996)</a></li><li><a href="/film/revenge-hour-1998">Revenge Hour (1998)</a></li><li><a href="/film/the-woman-and-the-hornet-1998">The Woman And The Hornet (1998)</a></li><li><a href="/film/back-to-school-troublemakers-2002">Back to School Troublemakers (2002)</a></li><li><a href="/film/al-daramaly-fa-ary-tamaly-2007">Al-Daramaly Fa&#39;ary Tamaly (2007)</a></li><li><a href="/film/this-is-love-2007">This Is Love (2007)</a></li><li><a href="/film/the-president-s-chef-2008">The President&#39;s Chef (2008)</a></li><li><a href="/film/nems-bond-2008">Nems Bond (2008)</a></li><li><a href="/film/hassan-and-marcus-2008">Hassan and Marcus (2008)</a></li><li><a href="/film/dr-silicon-2009">Dr. Silicon (2009)</a></li><li><a href="/film/the-dictator-2009">The Dictator (2009)</a></li><li><a href="/film/mickey-s-family-2010">Mickey&#39;s Family (2010)</a></li><li><a href="/film/wadia-i-m-in-trouble-2011">Wadia, I&#39;m in Trouble (2011)</a></li><li><a href="/film/sami-oxide-al-carbon-2011">Sami Oxide Al Carbon (2011)</a></li><li><a href="/film/good-luck-2012">Good luck (2012)</a></li><li><a href="/film/saboba-2012">Saboba (2012)</a></li><li><a href="/film/the-thief-and-the-fool-2013">The Thief and the Fool (2013)</a></li><li><a href="/film/life-thou-art-wicked-2013">Life, Thou Art Wicked (2013)</a></li><li><a href="/film/the-princess-2013">The Princess (2013)</a></li><li><a href="/film/medical-situation-2014">Medical Situation (2014)</a></li><li><a href="/film/the-best-is-yet-to-come-2014">The Best is Yet to Come (2014)</a></li><li><a href="/film/qet-and-far-2015">Qet And Far (2015)</a></li><li><a href="/film/cold-winter-2015">Cold Winter (2015)</a></li><li><a href="/film/hassan-delivery-2016">Hassan Delivery (2016)</a></li><li><a href="/film/ashan-khargen-2016">Ashan Khargen (2016)</a></li><li><a href="/film/film-9">مسرحية نساء عالمات</a></li><li><a href="/film/film-44">الوظيفة معايا</a></li><li><a href="/film/we-need-criminals-urgently">We need criminals urgently</a></li></ul></div></div>
+    
+  </body>
 </html>

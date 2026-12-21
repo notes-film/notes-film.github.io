@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Peter Stormare</title>
 <meta name="description" content="Peter Stormare: the 57 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Peter Stormare">
 <meta property="og:description" content="Peter Stormare: the 57 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Peter Stormare">
-<meta name="twitter:description" content="Peter Stormare: the 57 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/peter-stormare/">
 <meta property="og:url" content="https://notes-film.github.io/person/peter-stormare/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Peter Stormare">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Peter Stormare</bdi></h1><p>57 films in the Notes Book catalogue.</p><ul><li><a href="/film/dancer-in-the-dark-2000"><bdi>Dancer in the Dark (2000)</bdi></a></li><li><a href="/film/bruiser-2000"><bdi>Bruiser (2000)</bdi></a></li><li><a href="/film/anamorph-2007"><bdi>Anamorph (2007)</bdi></a></li><li><a href="/film/bad-company-2002"><bdi>Bad Company (2002)</bdi></a></li><li><a href="/film/rage-2014"><bdi>Rage (2014)</bdi></a></li><li><a href="/film/songbird-2020"><bdi>Songbird (2020)</bdi></a></li><li><a href="/film/damage-1992"><bdi>Damage (1992)</bdi></a></li><li><a href="/film/siberian-education-2013"><bdi>Siberian Education (2013)</bdi></a></li><li><a href="/film/dylan-dog-dead-of-night-2011"><bdi>Dylan Dog: Dead of Night (2011)</bdi></a></li><li><a href="/film/fargo-1996"><bdi>Fargo (1996)</bdi></a></li><li><a href="/film/john-wick-chapter-2-2017"><bdi>John Wick: Chapter 2 (2017)</bdi></a></li><li><a href="/film/minority-report-2002"><bdi>Minority Report (2002)</bdi></a></li><li><a href="/film/the-lost-world-jurassic-park-1997"><bdi>The Lost World: Jurassic Park (1997)</bdi></a></li><li><a href="/film/hansel-gretel-witch-hunters-2013"><bdi>Hansel &amp; Gretel: Witch Hunters (2013)</bdi></a></li><li><a href="/film/bad-boys-ii-2003"><bdi>Bad Boys II (2003)</bdi></a></li><li><a href="/film/22-jump-street-2014"><bdi>22 Jump Street (2014)</bdi></a></li><li><a href="/film/the-brothers-grimm-2005"><bdi>The Brothers Grimm (2005)</bdi></a></li><li><a href="/film/the-tuxedo-2002"><bdi>The Tuxedo (2002)</bdi></a></li><li><a href="/film/lockout-2012"><bdi>Lockout (2012)</bdi></a></li><li><a href="/film/until-dawn-2025"><bdi>Until Dawn (2025)</bdi></a></li><li><a href="/film/get-the-gringo-2012"><bdi>Get the Gringo (2012)</bdi></a></li><li><a href="/film/8mm-1999"><bdi>8MM (1999)</bdi></a></li><li><a href="/film/windtalkers-2002"><bdi>Windtalkers (2002)</bdi></a></li><li><a href="/film/clown-2014"><bdi>Clown (2014)</bdi></a></li><li><a href="/film/unknown-2006"><bdi>Unknown (2006)</bdi></a></li><li><a href="/film/the-nut-job-2-nutty-by-nature-2017"><bdi>The Nut Job 2: Nutty by Nature (2017)</bdi></a></li><li><a href="/film/henry-s-crime-2010"><bdi>Henry&#39;s Crime (2010)</bdi></a></li><li><a href="/film/the-million-dollar-hotel-2000"><bdi>The Million Dollar Hotel (2000)</bdi></a></li><li><a href="/film/the-poison-rose-2019"><bdi>The Poison Rose (2019)</bdi></a></li><li><a href="/film/the-batman-vs-dracula-2005"><bdi>The Batman vs. Dracula (2005)</bdi></a></li><li><a href="/film/the-ritual-killer-2023"><bdi>The Ritual Killer (2023)</bdi></a></li><li><a href="/film/rupture-2016"><bdi>Rupture (2016)</bdi></a></li><li><a href="/film/the-killing-room-2009"><bdi>The Killing Room (2009)</bdi></a></li><li><a href="/film/bad-milo-2013"><bdi>Bad Milo! (2013)</bdi></a></li><li><a href="/film/2001-maniacs-2005"><bdi>2001 Maniacs (2005)</bdi></a></li><li><a href="/film/v-i-p-2017"><bdi>V.I.P. (2017)</bdi></a></li><li><a href="/film/every-thing-will-be-fine-2015"><bdi>Every Thing Will Be Fine (2015)</bdi></a></li><li><a href="/film/big-top-scooby-doo-2012"><bdi>Big Top Scooby-Doo! (2012)</bdi></a></li><li><a href="/film/boot-camp-2008"><bdi>Boot Camp (2008)</bdi></a></li><li><a href="/film/kill-em-all-2017"><bdi>Kill &#39;em All (2017)</bdi></a></li><li><a href="/film/leaps-and-bounds-2007"><bdi>Leaps and Bounds (2007)</bdi></a></li><li><a href="/film/kill-em-all-2-2024"><bdi>Kill &#39;em All 2 (2024)</bdi></a></li><li><a href="/film/off-the-grid-2025"><bdi>Off the Grid (2025)</bdi></a></li><li><a href="/film/purgatory-1999"><bdi>Purgatory (1999)</bdi></a></li><li><a href="/film/small-apartments-2012"><bdi>Small Apartments (2012)</bdi></a></li><li><a href="/film/heatstroke-2013"><bdi>Heatstroke (2013)</bdi></a></li><li><a href="/film/beyond-the-sky-2018"><bdi>Beyond the Sky (2018)</bdi></a></li><li><a href="/film/stand-your-ground-2025"><bdi>Stand Your Ground (2025)</bdi></a></li><li><a href="/film/witless-protection-2008"><bdi>Witless Protection (2008)</bdi></a></li><li><a href="/film/playing-god-1997"><bdi>Playing God (1997)</bdi></a></li><li><a href="/film/cryptozoo-2021"><bdi>Cryptozoo (2021)</bdi></a></li><li><a href="/film/hamilton-1998"><bdi>Hamilton (1998)</bdi></a></li><li><a href="/film/jewtopia-2012"><bdi>Jewtopia (2012)</bdi></a></li><li><a href="/film/insanitarium-2008"><bdi>Insanitarium (2008)</bdi></a></li><li><a href="/film/small-town-murder-songs-2010"><bdi>Small Town Murder Songs (2010)</bdi></a></li><li><a href="/film/happy-campers-2001"><bdi>Happy Campers (2001)</bdi></a></li><li><a href="/film/i-am-here-2015"><bdi>I Am Here (2015)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Peter Stormare</bdi></h1><p>57 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/dancer-in-the-dark-2000">Dancer in the Dark (2000)</a></li><li><a href="/film/bruiser-2000">Bruiser (2000)</a></li><li><a href="/film/anamorph-2007">Anamorph (2007)</a></li><li><a href="/film/bad-company-2002">Bad Company (2002)</a></li><li><a href="/film/rage-2014">Rage (2014)</a></li><li><a href="/film/songbird-2020">Songbird (2020)</a></li><li><a href="/film/damage-1992">Damage (1992)</a></li><li><a href="/film/siberian-education-2013">Siberian Education (2013)</a></li><li><a href="/film/dylan-dog-dead-of-night-2011">Dylan Dog: Dead of Night (2011)</a></li><li><a href="/film/fargo-1996">Fargo (1996)</a></li><li><a href="/film/john-wick-chapter-2-2017">John Wick: Chapter 2 (2017)</a></li><li><a href="/film/minority-report-2002">Minority Report (2002)</a></li><li><a href="/film/the-lost-world-jurassic-park-1997">The Lost World: Jurassic Park (1997)</a></li><li><a href="/film/hansel-gretel-witch-hunters-2013">Hansel &amp; Gretel: Witch Hunters (2013)</a></li><li><a href="/film/bad-boys-ii-2003">Bad Boys II (2003)</a></li><li><a href="/film/22-jump-street-2014">22 Jump Street (2014)</a></li><li><a href="/film/the-brothers-grimm-2005">The Brothers Grimm (2005)</a></li><li><a href="/film/the-tuxedo-2002">The Tuxedo (2002)</a></li><li><a href="/film/lockout-2012">Lockout (2012)</a></li><li><a href="/film/until-dawn-2025">Until Dawn (2025)</a></li><li><a href="/film/get-the-gringo-2012">Get the Gringo (2012)</a></li><li><a href="/film/8mm-1999">8MM (1999)</a></li><li><a href="/film/windtalkers-2002">Windtalkers (2002)</a></li><li><a href="/film/clown-2014">Clown (2014)</a></li><li><a href="/film/unknown-2006">Unknown (2006)</a></li><li><a href="/film/the-nut-job-2-nutty-by-nature-2017">The Nut Job 2: Nutty by Nature (2017)</a></li><li><a href="/film/henry-s-crime-2010">Henry&#39;s Crime (2010)</a></li><li><a href="/film/the-million-dollar-hotel-2000">The Million Dollar Hotel (2000)</a></li><li><a href="/film/the-poison-rose-2019">The Poison Rose (2019)</a></li><li><a href="/film/the-batman-vs-dracula-2005">The Batman vs. Dracula (2005)</a></li><li><a href="/film/the-ritual-killer-2023">The Ritual Killer (2023)</a></li><li><a href="/film/rupture-2016">Rupture (2016)</a></li><li><a href="/film/the-killing-room-2009">The Killing Room (2009)</a></li><li><a href="/film/bad-milo-2013">Bad Milo! (2013)</a></li><li><a href="/film/2001-maniacs-2005">2001 Maniacs (2005)</a></li><li><a href="/film/v-i-p-2017">V.I.P. (2017)</a></li><li><a href="/film/every-thing-will-be-fine-2015">Every Thing Will Be Fine (2015)</a></li><li><a href="/film/big-top-scooby-doo-2012">Big Top Scooby-Doo! (2012)</a></li><li><a href="/film/boot-camp-2008">Boot Camp (2008)</a></li><li><a href="/film/kill-em-all-2017">Kill &#39;em All (2017)</a></li><li><a href="/film/leaps-and-bounds-2007">Leaps and Bounds (2007)</a></li><li><a href="/film/kill-em-all-2-2024">Kill &#39;em All 2 (2024)</a></li><li><a href="/film/off-the-grid-2025">Off the Grid (2025)</a></li><li><a href="/film/purgatory-1999">Purgatory (1999)</a></li><li><a href="/film/small-apartments-2012">Small Apartments (2012)</a></li><li><a href="/film/heatstroke-2013">Heatstroke (2013)</a></li><li><a href="/film/beyond-the-sky-2018">Beyond the Sky (2018)</a></li><li><a href="/film/stand-your-ground-2025">Stand Your Ground (2025)</a></li><li><a href="/film/witless-protection-2008">Witless Protection (2008)</a></li><li><a href="/film/playing-god-1997">Playing God (1997)</a></li><li><a href="/film/cryptozoo-2021">Cryptozoo (2021)</a></li><li><a href="/film/hamilton-1998">Hamilton (1998)</a></li><li><a href="/film/jewtopia-2012">Jewtopia (2012)</a></li><li><a href="/film/insanitarium-2008">Insanitarium (2008)</a></li><li><a href="/film/small-town-murder-songs-2010">Small Town Murder Songs (2010)</a></li><li><a href="/film/happy-campers-2001">Happy Campers (2001)</a></li><li><a href="/film/i-am-here-2015">I Am Here (2015)</a></li></ul></div></div>
+    
+  </body>
 </html>

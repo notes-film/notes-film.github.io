@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Jack Nicholson</title>
 <meta name="description" content="Jack Nicholson: the 47 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Jack Nicholson">
 <meta property="og:description" content="Jack Nicholson: the 47 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Jack Nicholson">
-<meta name="twitter:description" content="Jack Nicholson: the 47 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/jack-nicholson/">
 <meta property="og:url" content="https://notes-film.github.io/person/jack-nicholson/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Jack Nicholson">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Jack Nicholson</bdi></h1><p>47 films in the Notes Book catalogue.</p><ul><li><a href="/film/the-departed-2006"><bdi>The Departed (2006)</bdi></a></li><li><a href="/film/the-shining-1980"><bdi>The Shining (1980)</bdi></a></li><li><a href="/film/chinatown-1974"><bdi>Chinatown (1974)</bdi></a></li><li><a href="/film/one-flew-over-the-cuckoo-s-nest-1975"><bdi>One Flew Over the Cuckoo&#39;s Nest (1975)</bdi></a></li><li><a href="/film/terms-of-endearment-1983"><bdi>Terms of Endearment (1983)</bdi></a></li><li><a href="/film/five-easy-pieces-1970"><bdi>Five Easy Pieces (1970)</bdi></a></li><li><a href="/film/the-postman-always-rings-twice-1981"><bdi>The Postman Always Rings Twice (1981)</bdi></a></li><li><a href="/film/the-passenger-1975"><bdi>The Passenger (1975)</bdi></a></li><li><a href="/film/mars-attacks-1996"><bdi>Mars Attacks! (1996)</bdi></a></li><li><a href="/film/a-few-good-men-1992"><bdi>A Few Good Men (1992)</bdi></a></li><li><a href="/film/the-bucket-list-2007"><bdi>The Bucket List (2007)</bdi></a></li><li><a href="/film/as-good-as-it-gets-1997"><bdi>As Good as It Gets (1997)</bdi></a></li><li><a href="/film/anger-management-2003"><bdi>Anger Management (2003)</bdi></a></li><li><a href="/film/batman-1989"><bdi>Batman (1989)</bdi></a></li><li><a href="/film/easy-rider-1969"><bdi>Easy Rider (1969)</bdi></a></li><li><a href="/film/the-witches-of-eastwick-1987"><bdi>The Witches of Eastwick (1987)</bdi></a></li><li><a href="/film/something-s-gotta-give-2003"><bdi>Something&#39;s Gotta Give (2003)</bdi></a></li><li><a href="/film/the-pledge-2001"><bdi>The Pledge (2001)</bdi></a></li><li><a href="/film/about-schmidt-2002"><bdi>About Schmidt (2002)</bdi></a></li><li><a href="/film/how-do-you-know-2010"><bdi>How Do You Know (2010)</bdi></a></li><li><a href="/film/wolf-1994"><bdi>Wolf (1994)</bdi></a></li><li><a href="/film/the-last-detail-1973"><bdi>The Last Detail (1973)</bdi></a></li><li><a href="/film/i-m-still-here-2010"><bdi>I&#39;m Still Here (2010)</bdi></a></li><li><a href="/film/reds-1981"><bdi>Reds (1981)</bdi></a></li><li><a href="/film/prizzi-s-honor-1985"><bdi>Prizzi&#39;s Honor (1985)</bdi></a></li><li><a href="/film/hoffa-1992"><bdi>Hoffa (1992)</bdi></a></li><li><a href="/film/the-raven-1963"><bdi>The Raven (1963)</bdi></a></li><li><a href="/film/the-crossing-guard-1995"><bdi>The Crossing Guard (1995)</bdi></a></li><li><a href="/film/the-two-jakes-1990"><bdi>The Two Jakes (1990)</bdi></a></li><li><a href="/film/the-missouri-breaks-1976"><bdi>The Missouri Breaks (1976)</bdi></a></li><li><a href="/film/carnal-knowledge-1971"><bdi>Carnal Knowledge (1971)</bdi></a></li><li><a href="/film/heartburn-1986"><bdi>Heartburn (1986)</bdi></a></li><li><a href="/film/stanley-kubrick-ein-leben-fur-den-film-2001"><bdi>Stanley Kubrick - Ein Leben für den Film (2001)</bdi></a></li><li><a href="/film/blood-and-wine-1996"><bdi>Blood and Wine (1996)</bdi></a></li><li><a href="/film/the-terror-1963"><bdi>The Terror (1963)</bdi></a></li><li><a href="/film/the-last-tycoon-1976"><bdi>The Last Tycoon (1976)</bdi></a></li><li><a href="/film/untold-deal-with-the-devil-2021"><bdi>Untold: Deal with the Devil (2021)</bdi></a></li><li><a href="/film/goin-south-1978"><bdi>Goin&#39; South (1978)</bdi></a></li><li><a href="/film/ironweed-1987"><bdi>Ironweed (1987)</bdi></a></li><li><a href="/film/on-a-clear-day-you-can-see-forever-1970"><bdi>On a Clear Day You Can See Forever (1970)</bdi></a></li><li><a href="/film/ride-in-the-whirlwind-1966"><bdi>Ride in the Whirlwind (1966)</bdi></a></li><li><a href="/film/the-fortune-1975"><bdi>The Fortune (1975)</bdi></a></li><li><a href="/film/the-king-of-marvin-gardens-1972"><bdi>The King of Marvin Gardens (1972)</bdi></a></li><li><a href="/film/the-shooting-1966"><bdi>The Shooting (1966)</bdi></a></li><li><a href="/film/making-the-shining-1980"><bdi>Making &#39;The Shining&#39; (1980)</bdi></a></li><li><a href="/film/man-trouble-1992"><bdi>Man Trouble (1992)</bdi></a></li><li><a href="/film/the-border-1982"><bdi>The Border (1982)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Jack Nicholson</bdi></h1><p>47 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/the-departed-2006">The Departed (2006)</a></li><li><a href="/film/the-shining-1980">The Shining (1980)</a></li><li><a href="/film/chinatown-1974">Chinatown (1974)</a></li><li><a href="/film/one-flew-over-the-cuckoo-s-nest-1975">One Flew Over the Cuckoo&#39;s Nest (1975)</a></li><li><a href="/film/terms-of-endearment-1983">Terms of Endearment (1983)</a></li><li><a href="/film/five-easy-pieces-1970">Five Easy Pieces (1970)</a></li><li><a href="/film/the-postman-always-rings-twice-1981">The Postman Always Rings Twice (1981)</a></li><li><a href="/film/the-passenger-1975">The Passenger (1975)</a></li><li><a href="/film/mars-attacks-1996">Mars Attacks! (1996)</a></li><li><a href="/film/a-few-good-men-1992">A Few Good Men (1992)</a></li><li><a href="/film/the-bucket-list-2007">The Bucket List (2007)</a></li><li><a href="/film/as-good-as-it-gets-1997">As Good as It Gets (1997)</a></li><li><a href="/film/anger-management-2003">Anger Management (2003)</a></li><li><a href="/film/batman-1989">Batman (1989)</a></li><li><a href="/film/easy-rider-1969">Easy Rider (1969)</a></li><li><a href="/film/the-witches-of-eastwick-1987">The Witches of Eastwick (1987)</a></li><li><a href="/film/something-s-gotta-give-2003">Something&#39;s Gotta Give (2003)</a></li><li><a href="/film/the-pledge-2001">The Pledge (2001)</a></li><li><a href="/film/about-schmidt-2002">About Schmidt (2002)</a></li><li><a href="/film/how-do-you-know-2010">How Do You Know (2010)</a></li><li><a href="/film/wolf-1994">Wolf (1994)</a></li><li><a href="/film/the-last-detail-1973">The Last Detail (1973)</a></li><li><a href="/film/i-m-still-here-2010">I&#39;m Still Here (2010)</a></li><li><a href="/film/reds-1981">Reds (1981)</a></li><li><a href="/film/prizzi-s-honor-1985">Prizzi&#39;s Honor (1985)</a></li><li><a href="/film/hoffa-1992">Hoffa (1992)</a></li><li><a href="/film/the-raven-1963">The Raven (1963)</a></li><li><a href="/film/the-crossing-guard-1995">The Crossing Guard (1995)</a></li><li><a href="/film/the-two-jakes-1990">The Two Jakes (1990)</a></li><li><a href="/film/the-missouri-breaks-1976">The Missouri Breaks (1976)</a></li><li><a href="/film/carnal-knowledge-1971">Carnal Knowledge (1971)</a></li><li><a href="/film/heartburn-1986">Heartburn (1986)</a></li><li><a href="/film/stanley-kubrick-ein-leben-fur-den-film-2001">Stanley Kubrick - Ein Leben für den Film (2001)</a></li><li><a href="/film/blood-and-wine-1996">Blood and Wine (1996)</a></li><li><a href="/film/the-terror-1963">The Terror (1963)</a></li><li><a href="/film/the-last-tycoon-1976">The Last Tycoon (1976)</a></li><li><a href="/film/untold-deal-with-the-devil-2021">Untold: Deal with the Devil (2021)</a></li><li><a href="/film/goin-south-1978">Goin&#39; South (1978)</a></li><li><a href="/film/ironweed-1987">Ironweed (1987)</a></li><li><a href="/film/on-a-clear-day-you-can-see-forever-1970">On a Clear Day You Can See Forever (1970)</a></li><li><a href="/film/ride-in-the-whirlwind-1966">Ride in the Whirlwind (1966)</a></li><li><a href="/film/the-fortune-1975">The Fortune (1975)</a></li><li><a href="/film/the-king-of-marvin-gardens-1972">The King of Marvin Gardens (1972)</a></li><li><a href="/film/the-shooting-1966">The Shooting (1966)</a></li><li><a href="/film/making-the-shining-1980">Making &#39;The Shining&#39; (1980)</a></li><li><a href="/film/man-trouble-1992">Man Trouble (1992)</a></li><li><a href="/film/the-border-1982">The Border (1982)</a></li></ul></div></div>
+    
+  </body>
 </html>

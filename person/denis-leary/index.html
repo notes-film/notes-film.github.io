@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Denis Leary</title>
 <meta name="description" content="Denis Leary: the 28 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Denis Leary">
 <meta property="og:description" content="Denis Leary: the 28 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Denis Leary">
-<meta name="twitter:description" content="Denis Leary: the 28 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/denis-leary/">
 <meta property="og:url" content="https://notes-film.github.io/person/denis-leary/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Denis Leary">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Denis Leary</bdi></h1><p>28 films in the Notes Book catalogue.</p><ul><li><a href="/film/true-crime-1999"><bdi>True Crime (1999)</bdi></a></li><li><a href="/film/ice-age-a-mammoth-christmas-2011"><bdi>Ice Age: A Mammoth Christmas (2011)</bdi></a></li><li><a href="/film/ice-age-the-great-egg-scapade-2016"><bdi>Ice Age: The Great Egg-Scapade (2016)</bdi></a></li><li><a href="/film/the-amazing-spider-man-2012"><bdi>The Amazing Spider-Man (2012)</bdi></a></li><li><a href="/film/ice-age-2002"><bdi>Ice Age (2002)</bdi></a></li><li><a href="/film/ice-age-the-meltdown-2006"><bdi>Ice Age: The Meltdown (2006)</bdi></a></li><li><a href="/film/ice-age-dawn-of-the-dinosaurs-2009"><bdi>Ice Age: Dawn of the Dinosaurs (2009)</bdi></a></li><li><a href="/film/ice-age-collision-course-2016"><bdi>Ice Age: Collision Course (2016)</bdi></a></li><li><a href="/film/demolition-man-1993"><bdi>Demolition Man (1993)</bdi></a></li><li><a href="/film/ice-age-continental-drift-2012"><bdi>Ice Age: Continental Drift (2012)</bdi></a></li><li><a href="/film/small-soldiers-1998"><bdi>Small Soldiers (1998)</bdi></a></li><li><a href="/film/the-thomas-crown-affair-1999"><bdi>The Thomas Crown Affair (1999)</bdi></a></li><li><a href="/film/draft-day-2014"><bdi>Draft Day (2014)</bdi></a></li><li><a href="/film/wag-the-dog-1997"><bdi>Wag the Dog (1997)</bdi></a></li><li><a href="/film/the-ref-1994"><bdi>The Ref (1994)</bdi></a></li><li><a href="/film/judgment-night-1993"><bdi>Judgment Night (1993)</bdi></a></li><li><a href="/film/suicide-kings-1997"><bdi>Suicide Kings (1997)</bdi></a></li><li><a href="/film/oh-what-fun-2025"><bdi>Oh. What. Fun. (2025)</bdi></a></li><li><a href="/film/operation-dumbo-drop-1995"><bdi>Operation Dumbo Drop (1995)</bdi></a></li><li><a href="/film/recount-2008"><bdi>Recount (2008)</bdi></a></li><li><a href="/film/two-if-by-sea-1996"><bdi>Two If by Sea (1996)</bdi></a></li><li><a href="/film/cosmic-scrat-tastrophe-2015"><bdi>Cosmic Scrat-tastrophe (2015)</bdi></a></li><li><a href="/film/the-second-civil-war-1997"><bdi>The Second Civil War (1997)</bdi></a></li><li><a href="/film/gunmen-1993"><bdi>Gunmen (1993)</bdi></a></li><li><a href="/film/jesus-son-2000"><bdi>Jesus&#39; Son (2000)</bdi></a></li><li><a href="/film/scrat-s-continental-crack-up-part-2-2011"><bdi>Scrat&#39;s Continental Crack-Up: Part 2 (2011)</bdi></a></li><li><a href="/film/double-whammy-2001"><bdi>Double Whammy (2001)</bdi></a></li><li><a href="/film/wide-awake-1998"><bdi>Wide Awake (1998)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Denis Leary</bdi></h1><p>28 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/true-crime-1999">True Crime (1999)</a></li><li><a href="/film/ice-age-a-mammoth-christmas-2011">Ice Age: A Mammoth Christmas (2011)</a></li><li><a href="/film/ice-age-the-great-egg-scapade-2016">Ice Age: The Great Egg-Scapade (2016)</a></li><li><a href="/film/the-amazing-spider-man-2012">The Amazing Spider-Man (2012)</a></li><li><a href="/film/ice-age-2002">Ice Age (2002)</a></li><li><a href="/film/ice-age-the-meltdown-2006">Ice Age: The Meltdown (2006)</a></li><li><a href="/film/ice-age-dawn-of-the-dinosaurs-2009">Ice Age: Dawn of the Dinosaurs (2009)</a></li><li><a href="/film/ice-age-collision-course-2016">Ice Age: Collision Course (2016)</a></li><li><a href="/film/demolition-man-1993">Demolition Man (1993)</a></li><li><a href="/film/ice-age-continental-drift-2012">Ice Age: Continental Drift (2012)</a></li><li><a href="/film/small-soldiers-1998">Small Soldiers (1998)</a></li><li><a href="/film/the-thomas-crown-affair-1999">The Thomas Crown Affair (1999)</a></li><li><a href="/film/draft-day-2014">Draft Day (2014)</a></li><li><a href="/film/wag-the-dog-1997">Wag the Dog (1997)</a></li><li><a href="/film/the-ref-1994">The Ref (1994)</a></li><li><a href="/film/judgment-night-1993">Judgment Night (1993)</a></li><li><a href="/film/suicide-kings-1997">Suicide Kings (1997)</a></li><li><a href="/film/oh-what-fun-2025">Oh. What. Fun. (2025)</a></li><li><a href="/film/operation-dumbo-drop-1995">Operation Dumbo Drop (1995)</a></li><li><a href="/film/recount-2008">Recount (2008)</a></li><li><a href="/film/two-if-by-sea-1996">Two If by Sea (1996)</a></li><li><a href="/film/cosmic-scrat-tastrophe-2015">Cosmic Scrat-tastrophe (2015)</a></li><li><a href="/film/the-second-civil-war-1997">The Second Civil War (1997)</a></li><li><a href="/film/gunmen-1993">Gunmen (1993)</a></li><li><a href="/film/jesus-son-2000">Jesus&#39; Son (2000)</a></li><li><a href="/film/scrat-s-continental-crack-up-part-2-2011">Scrat&#39;s Continental Crack-Up: Part 2 (2011)</a></li><li><a href="/film/double-whammy-2001">Double Whammy (2001)</a></li><li><a href="/film/wide-awake-1998">Wide Awake (1998)</a></li></ul></div></div>
+    
+  </body>
 </html>

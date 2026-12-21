@@ -2,65 +2,35 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Thierry Lhermitte</title>
-<meta name="description" content="Thierry Lhermitte: the 35 films they appear in on Notes Book, with cast, year and details.">
+<meta name="description" content="Thierry Lhermitte: the 46 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Notes Book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Thierry Lhermitte">
-<meta property="og:description" content="Thierry Lhermitte: the 35 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Thierry Lhermitte">
-<meta name="twitter:description" content="Thierry Lhermitte: the 35 films they appear in on Notes Book, with cast, year and details.">
+<meta property="og:description" content="Thierry Lhermitte: the 46 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/thierry-lhermitte/">
 <meta property="og:url" content="https://notes-film.github.io/person/thierry-lhermitte/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Thierry Lhermitte">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Thierry Lhermitte</bdi></h1><p>35 films in the Notes Book catalogue.</p><ul><li><a href="/film/french-fried-vacation-1978"><bdi>French Fried Vacation (1978)</bdi></a></li><li><a href="/film/french-fried-vacations-3-friends-forever-2006"><bdi>French Fried Vacations 3: Friends Forever (2006)</bdi></a></li><li><a href="/film/little-indian-big-city-1994"><bdi>Little Indian, Big City (1994)</bdi></a></li><li><a href="/film/the-dinner-game-1998"><bdi>The Dinner Game (1998)</bdi></a></li><li><a href="/film/french-fried-vacation-2-1979"><bdi>French Fried Vacation 2 (1979)</bdi></a></li><li><a href="/film/santa-claus-is-a-stinker-1982"><bdi>Santa Claus Is a Stinker (1982)</bdi></a></li><li><a href="/film/all-inclusive-2019"><bdi>All Inclusive (2019)</bdi></a></li><li><a href="/film/my-new-partner-1984"><bdi>My New Partner (1984)</bdi></a></li><li><a href="/film/the-french-minister-2013"><bdi>The French Minister (2013)</bdi></a></li><li><a href="/film/de-gaulle-liberte-2026"><bdi>De Gaulle: Liberté (2026)</bdi></a></li><li><a href="/film/ma-famille-t-adore-deja-2016"><bdi>Ma famille t&#39;adore déjà ! (2016)</bdi></a></li><li><a href="/film/in-the-game-2018"><bdi>In the Game (2018)</bdi></a></li><li><a href="/film/brutus-vs-cesar-2020"><bdi>Brutus vs Cesar (2020)</bdi></a></li><li><a href="/film/do-you-do-you-saint-tropez-2021"><bdi>Do You Do You Saint-Tropez (2021)</bdi></a></li><li><a href="/film/open-season-2023"><bdi>Open Season (2023)</bdi></a></li><li><a href="/film/just-a-gigolo-2019"><bdi>Just a Gigolo (2019)</bdi></a></li><li><a href="/film/just-retired-2019"><bdi>Just Retired (2019)</bdi></a></li><li><a href="/film/the-honour-of-the-tribe-1993"><bdi>The Honour of the Tribe (1993)</bdi></a></li><li><a href="/film/the-whistler-2010"><bdi>The Whistler (2010)</bdi></a></li><li><a href="/film/le-divorce-2003"><bdi>Le Divorce (2003)</bdi></a></li><li><a href="/film/mean-spirit-2003"><bdi>Mean Spirit (2003)</bdi></a></li><li><a href="/film/tough-luck-2026"><bdi>Tough Luck (2026)</bdi></a></li><li><a href="/film/1001-nights-1990"><bdi>1001 Nights (1990)</bdi></a></li><li><a href="/film/men-on-the-verge-of-a-nervous-breakdown-2022"><bdi>Men on the Verge of a Nervous Breakdown (2022)</bdi></a></li><li><a href="/film/dancing-on-2022"><bdi>Dancing On (2022)</bdi></a></li><li><a href="/film/riviera-revenge-2024"><bdi>Riviera Revenge (2024)</bdi></a></li><li><a href="/film/speaking-of-the-devil-1991"><bdi>Speaking of the Devil (1991)</bdi></a></li><li><a href="/film/my-new-partner-iii-2003"><bdi>My New Partner III (2003)</bdi></a></li><li><a href="/film/men-prefer-fat-girls-1981"><bdi>Men Prefer Fat Girls (1981)</bdi></a></li><li><a href="/film/the-jackpot-1991"><bdi>The Jackpot! (1991)</bdi></a></li><li><a href="/film/nuit-d-ivresse-1986"><bdi>Nuit d&#39;ivresse (1986)</bdi></a></li><li><a href="/film/most-promising-young-actress-2000"><bdi>Most Promising Young Actress (2000)</bdi></a></li><li><a href="/film/open-season-2-2025"><bdi>Open Season 2 (2025)</bdi></a></li><li><a href="/film/incontrolable-2006"><bdi>Incontrôlable (2006)</bdi></a></li><li><a href="/film/marquise-1997"><bdi>Marquise (1997)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Thierry Lhermitte</bdi></h1><p>46 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/french-fried-vacation-1978">French Fried Vacation (1978)</a></li><li><a href="/film/french-fried-vacations-3-friends-forever-2006">French Fried Vacations 3: Friends Forever (2006)</a></li><li><a href="/film/little-indian-big-city-1994">Little Indian, Big City (1994)</a></li><li><a href="/film/the-dinner-game-1998">The Dinner Game (1998)</a></li><li><a href="/film/french-fried-vacation-2-1979">French Fried Vacation 2 (1979)</a></li><li><a href="/film/santa-claus-is-a-stinker-1982">Santa Claus Is a Stinker (1982)</a></li><li><a href="/film/all-inclusive-2019">All Inclusive (2019)</a></li><li><a href="/film/my-new-partner-1984">My New Partner (1984)</a></li><li><a href="/film/the-french-minister-2013">The French Minister (2013)</a></li><li><a href="/film/de-gaulle-liberte-2026">De Gaulle: Liberté (2026)</a></li><li><a href="/film/ma-famille-t-adore-deja-2016">Ma famille t&#39;adore déjà ! (2016)</a></li><li><a href="/film/in-the-game-2018">In the Game (2018)</a></li><li><a href="/film/brutus-vs-cesar-2020">Brutus vs Cesar (2020)</a></li><li><a href="/film/do-you-do-you-saint-tropez-2021">Do You Do You Saint-Tropez (2021)</a></li><li><a href="/film/open-season-2023">Open Season (2023)</a></li><li><a href="/film/just-a-gigolo-2019">Just a Gigolo (2019)</a></li><li><a href="/film/just-retired-2019">Just Retired (2019)</a></li><li><a href="/film/the-honour-of-the-tribe-1993">The Honour of the Tribe (1993)</a></li><li><a href="/film/the-whistler-2010">The Whistler (2010)</a></li><li><a href="/film/le-divorce-2003">Le Divorce (2003)</a></li><li><a href="/film/mean-spirit-2003">Mean Spirit (2003)</a></li><li><a href="/film/tough-luck-2026">Tough Luck (2026)</a></li><li><a href="/film/1001-nights-1990">1001 Nights (1990)</a></li><li><a href="/film/men-on-the-verge-of-a-nervous-breakdown-2022">Men on the Verge of a Nervous Breakdown (2022)</a></li><li><a href="/film/dancing-on-2022">Dancing On (2022)</a></li><li><a href="/film/riviera-revenge-2024">Riviera Revenge (2024)</a></li><li><a href="/film/speaking-of-the-devil-1991">Speaking of the Devil (1991)</a></li><li><a href="/film/my-new-partner-iii-2003">My New Partner III (2003)</a></li><li><a href="/film/men-prefer-fat-girls-1981">Men Prefer Fat Girls (1981)</a></li><li><a href="/film/the-jackpot-1991">The Jackpot! (1991)</a></li><li><a href="/film/nuit-d-ivresse-1986">Nuit d&#39;ivresse (1986)</a></li><li><a href="/film/most-promising-young-actress-2000">Most Promising Young Actress (2000)</a></li><li><a href="/film/open-season-2-2025">Open Season 2 (2025)</a></li><li><a href="/film/incontrolable-2006">Incontrôlable (2006)</a></li><li><a href="/film/marquise-1997">Marquise (1997)</a></li><li><a href="/film/the-new-life-of-paul-sneijder-2016">The New Life of Paul Sneijder (2016)</a></li><li><a href="/film/just-retired-2-2022">Just Retired 2 (2022)</a></li><li><a href="/film/promotion-canape-1990">Promotion canapé (1990)</a></li><li><a href="/film/a-private-affair-2002">A Private Affair (2002)</a></li><li><a href="/film/my-new-partner-ii-1990">My New Partner II (1990)</a></li><li><a href="/film/le-zebre-1992">Le Zèbre (1992)</a></li><li><a href="/film/my-best-friend-s-girl-1983">My Best Friend&#39;s Girl (1983)</a></li><li><a href="/film/the-prince-of-the-pacific-2000">The Prince of the Pacific (2000)</a></li><li><a href="/film/quatre-garcons-pleins-d-avenir-1997">Quatre Garçons pleins d&#39;avenir (1997)</a></li><li><a href="/film/the-dinner-guest-2007">The Dinner Guest (2007)</a></li><li><a href="/film/strange-gardens-2003">Strange Gardens (2003)</a></li></ul></div></div>
+    
+  </body>
 </html>

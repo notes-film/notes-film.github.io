@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Matthew Lillard</title>
 <meta name="description" content="Matthew Lillard: the 63 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Matthew Lillard">
 <meta property="og:description" content="Matthew Lillard: the 63 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Matthew Lillard">
-<meta name="twitter:description" content="Matthew Lillard: the 63 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/matthew-lillard/">
 <meta property="og:url" content="https://notes-film.github.io/person/matthew-lillard/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Matthew Lillard">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Matthew Lillard</bdi></h1><p>63 films in the Notes Book catalogue.</p><ul><li><a href="/film/scooby-doo-return-to-zombie-island-2019"><bdi>Scooby-Doo! Return to Zombie Island (2019)</bdi></a></li><li><a href="/film/in-the-name-of-the-king-a-dungeon-siege-tale-2007"><bdi>In the Name of the King: A Dungeon Siege Tale (2007)</bdi></a></li><li><a href="/film/serial-mom-1994"><bdi>Serial Mom (1994)</bdi></a></li><li><a href="/film/wicker-park-2004"><bdi>Wicker Park (2004)</bdi></a></li><li><a href="/film/without-a-paddle-2004"><bdi>Without a Paddle (2004)</bdi></a></li><li><a href="/film/the-perfect-score-2004"><bdi>The Perfect Score (2004)</bdi></a></li><li><a href="/film/return-to-nim-s-island-2013"><bdi>Return to Nim&#39;s Island (2013)</bdi></a></li><li><a href="/film/five-nights-at-freddy-s-2023"><bdi>Five Nights at Freddy&#39;s (2023)</bdi></a></li><li><a href="/film/scooby-doo-2002"><bdi>Scooby-Doo (2002)</bdi></a></li><li><a href="/film/scream-1996"><bdi>Scream (1996)</bdi></a></li><li><a href="/film/scooby-doo-2-monsters-unleashed-2004"><bdi>Scooby-Doo 2: Monsters Unleashed (2004)</bdi></a></li><li><a href="/film/thir13en-ghosts-2001"><bdi>Thir13en Ghosts (2001)</bdi></a></li><li><a href="/film/trouble-with-the-curve-2012"><bdi>Trouble with the Curve (2012)</bdi></a></li><li><a href="/film/hackers-1995"><bdi>Hackers (1995)</bdi></a></li><li><a href="/film/he-s-all-that-2021"><bdi>He&#39;s All That (2021)</bdi></a></li><li><a href="/film/five-nights-at-freddy-s-2-2025"><bdi>Five Nights at Freddy&#39;s 2 (2025)</bdi></a></li><li><a href="/film/slc-punk-1998"><bdi>SLC Punk (1998)</bdi></a></li><li><a href="/film/senseless-1998"><bdi>Senseless (1998)</bdi></a></li><li><a href="/film/straight-outta-nowhere-scooby-doo-meets-courage-the-cowardly-dog-2021"><bdi>Straight Outta Nowhere: Scooby-Doo! Meets Courage the Cowardly Dog (2021)</bdi></a></li><li><a href="/film/scooby-doo-and-kiss-rock-and-roll-mystery-2015"><bdi>Scooby-Doo! and KISS: Rock and Roll Mystery (2015)</bdi></a></li><li><a href="/film/scooby-doo-camp-scare-2010"><bdi>Scooby-Doo! Camp Scare (2010)</bdi></a></li><li><a href="/film/scooby-doo-wrestlemania-mystery-2014"><bdi>Scooby-Doo! WrestleMania Mystery (2014)</bdi></a></li><li><a href="/film/wing-commander-1999"><bdi>Wing Commander (1999)</bdi></a></li><li><a href="/film/scooby-doo-batman-the-brave-and-the-bold-2018"><bdi>Scooby-Doo! &amp; Batman: The Brave and the Bold (2018)</bdi></a></li><li><a href="/film/scooby-doo-abracadabra-doo-2010"><bdi>Scooby-Doo! Abracadabra-Doo (2010)</bdi></a></li><li><a href="/film/scooby-doo-and-the-curse-of-the-13th-ghost-2019"><bdi>Scooby-Doo! and the Curse of the 13th Ghost (2019)</bdi></a></li><li><a href="/film/happy-halloween-scooby-doo-2020"><bdi>Happy Halloween, Scooby-Doo! (2020)</bdi></a></li><li><a href="/film/scooby-doo-stage-fright-2013"><bdi>Scooby-Doo! Stage Fright (2013)</bdi></a></li><li><a href="/film/summer-catch-2001"><bdi>Summer Catch (2001)</bdi></a></li><li><a href="/film/scooby-doo-legend-of-the-phantosaur-2011"><bdi>Scooby-Doo! Legend of the Phantosaur (2011)</bdi></a></li><li><a href="/film/scooby-doo-frankencreepy-2014"><bdi>Scooby-Doo! Frankencreepy (2014)</bdi></a></li><li><a href="/film/big-top-scooby-doo-2012"><bdi>Big Top Scooby-Doo! (2012)</bdi></a></li><li><a href="/film/lego-scooby-doo-haunted-hollywood-2016"><bdi>LEGO Scooby-Doo! Haunted Hollywood (2016)</bdi></a></li><li><a href="/film/trick-or-treat-scooby-doo-2022"><bdi>Trick or Treat Scooby-Doo! (2022)</bdi></a></li><li><a href="/film/scooby-doo-shaggy-s-showdown-2017"><bdi>Scooby-Doo! Shaggy&#39;s Showdown (2017)</bdi></a></li><li><a href="/film/scooby-doo-the-sword-and-the-scoob-2021"><bdi>Scooby-Doo! The Sword and the Scoob (2021)</bdi></a></li><li><a href="/film/scooby-doo-and-wwe-curse-of-the-speed-demon-2016"><bdi>Scooby-Doo! and WWE: Curse of the Speed Demon (2016)</bdi></a></li><li><a href="/film/scooby-doo-music-of-the-vampire-2012"><bdi>Scooby-Doo! Music of the Vampire (2012)</bdi></a></li><li><a href="/film/extreme-movie-2008"><bdi>Extreme Movie (2008)</bdi></a></li><li><a href="/film/scooby-doo-moon-monster-madness-2015"><bdi>Scooby-Doo! Moon Monster Madness (2015)</bdi></a></li><li><a href="/film/scooby-doo-and-the-gourmet-ghost-2018"><bdi>Scooby-Doo! and the Gourmet Ghost (2018)</bdi></a></li><li><a href="/film/scooby-doo-adventures-the-mystery-map-2013"><bdi>Scooby-Doo! Adventures: The Mystery Map (2013)</bdi></a></li><li><a href="/film/messages-deleted-2010"><bdi>Messages Deleted (2010)</bdi></a></li><li><a href="/film/scooby-doo-and-the-spooky-scarecrow-2013"><bdi>Scooby-Doo! and the Spooky Scarecrow (2013)</bdi></a></li><li><a href="/film/scooby-doo-haunted-holidays-2012"><bdi>Scooby-Doo! Haunted Holidays (2012)</bdi></a></li><li><a href="/film/love-s-labour-s-lost-2000"><bdi>Love&#39;s Labour&#39;s Lost (2000)</bdi></a></li><li><a href="/film/it-s-a-very-merry-muppet-christmas-movie-2002"><bdi>It&#39;s a Very Merry Muppet Christmas Movie (2002)</bdi></a></li><li><a href="/film/scooby-doo-mask-of-the-blue-falcon-2012"><bdi>Scooby-Doo! Mask of the Blue Falcon (2012)</bdi></a></li><li><a href="/film/scooby-doo-and-krypto-too-2023"><bdi>Scooby-Doo! and Krypto, Too! (2023)</bdi></a></li><li><a href="/film/lego-scooby-doo-blowout-beach-bash-2017"><bdi>LEGO Scooby-Doo! Blowout Beach Bash (2017)</bdi></a></li><li><a href="/film/mad-love-1995"><bdi>Mad Love (1995)</bdi></a></li><li><a href="/film/lego-scooby-doo-knight-time-terror-2015"><bdi>LEGO Scooby-Doo! Knight Time Terror (2015)</bdi></a></li><li><a href="/film/scooby-doo-ghastly-goals-2014"><bdi>Scooby-Doo! Ghastly Goals (2014)</bdi></a></li><li><a href="/film/without-limits-1998"><bdi>Without Limits (1998)</bdi></a></li><li><a href="/film/the-groomsmen-2006"><bdi>The Groomsmen (2006)</bdi></a></li><li><a href="/film/scooby-doo-and-the-beach-beastie-2015"><bdi>Scooby-Doo! and the Beach Beastie (2015)</bdi></a></li><li><a href="/film/scooby-doo-mecha-mutt-menace-2013"><bdi>Scooby-Doo! Mecha Mutt Menace (2013)</bdi></a></li><li><a href="/film/the-curve-1998"><bdi>The Curve (1998)</bdi></a></li><li><a href="/film/the-pool-boys-2009"><bdi>The Pool Boys (2009)</bdi></a></li><li><a href="/film/match-2014"><bdi>Match (2014)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Matthew Lillard</bdi></h1><p>63 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/scooby-doo-return-to-zombie-island-2019">Scooby-Doo! Return to Zombie Island (2019)</a></li><li><a href="/film/in-the-name-of-the-king-a-dungeon-siege-tale-2007">In the Name of the King: A Dungeon Siege Tale (2007)</a></li><li><a href="/film/serial-mom-1994">Serial Mom (1994)</a></li><li><a href="/film/wicker-park-2004">Wicker Park (2004)</a></li><li><a href="/film/without-a-paddle-2004">Without a Paddle (2004)</a></li><li><a href="/film/the-perfect-score-2004">The Perfect Score (2004)</a></li><li><a href="/film/return-to-nim-s-island-2013">Return to Nim&#39;s Island (2013)</a></li><li><a href="/film/five-nights-at-freddy-s-2023">Five Nights at Freddy&#39;s (2023)</a></li><li><a href="/film/scooby-doo-2002">Scooby-Doo (2002)</a></li><li><a href="/film/scream-1996">Scream (1996)</a></li><li><a href="/film/scooby-doo-2-monsters-unleashed-2004">Scooby-Doo 2: Monsters Unleashed (2004)</a></li><li><a href="/film/thir13en-ghosts-2001">Thir13en Ghosts (2001)</a></li><li><a href="/film/trouble-with-the-curve-2012">Trouble with the Curve (2012)</a></li><li><a href="/film/hackers-1995">Hackers (1995)</a></li><li><a href="/film/he-s-all-that-2021">He&#39;s All That (2021)</a></li><li><a href="/film/five-nights-at-freddy-s-2-2025">Five Nights at Freddy&#39;s 2 (2025)</a></li><li><a href="/film/slc-punk-1998">SLC Punk (1998)</a></li><li><a href="/film/senseless-1998">Senseless (1998)</a></li><li><a href="/film/straight-outta-nowhere-scooby-doo-meets-courage-the-cowardly-dog-2021">Straight Outta Nowhere: Scooby-Doo! Meets Courage the Cowardly Dog (2021)</a></li><li><a href="/film/scooby-doo-and-kiss-rock-and-roll-mystery-2015">Scooby-Doo! and KISS: Rock and Roll Mystery (2015)</a></li><li><a href="/film/scooby-doo-camp-scare-2010">Scooby-Doo! Camp Scare (2010)</a></li><li><a href="/film/scooby-doo-wrestlemania-mystery-2014">Scooby-Doo! WrestleMania Mystery (2014)</a></li><li><a href="/film/wing-commander-1999">Wing Commander (1999)</a></li><li><a href="/film/scooby-doo-batman-the-brave-and-the-bold-2018">Scooby-Doo! &amp; Batman: The Brave and the Bold (2018)</a></li><li><a href="/film/scooby-doo-abracadabra-doo-2010">Scooby-Doo! Abracadabra-Doo (2010)</a></li><li><a href="/film/scooby-doo-and-the-curse-of-the-13th-ghost-2019">Scooby-Doo! and the Curse of the 13th Ghost (2019)</a></li><li><a href="/film/happy-halloween-scooby-doo-2020">Happy Halloween, Scooby-Doo! (2020)</a></li><li><a href="/film/scooby-doo-stage-fright-2013">Scooby-Doo! Stage Fright (2013)</a></li><li><a href="/film/summer-catch-2001">Summer Catch (2001)</a></li><li><a href="/film/scooby-doo-legend-of-the-phantosaur-2011">Scooby-Doo! Legend of the Phantosaur (2011)</a></li><li><a href="/film/scooby-doo-frankencreepy-2014">Scooby-Doo! Frankencreepy (2014)</a></li><li><a href="/film/big-top-scooby-doo-2012">Big Top Scooby-Doo! (2012)</a></li><li><a href="/film/lego-scooby-doo-haunted-hollywood-2016">LEGO Scooby-Doo! Haunted Hollywood (2016)</a></li><li><a href="/film/trick-or-treat-scooby-doo-2022">Trick or Treat Scooby-Doo! (2022)</a></li><li><a href="/film/scooby-doo-shaggy-s-showdown-2017">Scooby-Doo! Shaggy&#39;s Showdown (2017)</a></li><li><a href="/film/scooby-doo-the-sword-and-the-scoob-2021">Scooby-Doo! The Sword and the Scoob (2021)</a></li><li><a href="/film/scooby-doo-and-wwe-curse-of-the-speed-demon-2016">Scooby-Doo! and WWE: Curse of the Speed Demon (2016)</a></li><li><a href="/film/scooby-doo-music-of-the-vampire-2012">Scooby-Doo! Music of the Vampire (2012)</a></li><li><a href="/film/extreme-movie-2008">Extreme Movie (2008)</a></li><li><a href="/film/scooby-doo-moon-monster-madness-2015">Scooby-Doo! Moon Monster Madness (2015)</a></li><li><a href="/film/scooby-doo-and-the-gourmet-ghost-2018">Scooby-Doo! and the Gourmet Ghost (2018)</a></li><li><a href="/film/scooby-doo-adventures-the-mystery-map-2013">Scooby-Doo! Adventures: The Mystery Map (2013)</a></li><li><a href="/film/messages-deleted-2010">Messages Deleted (2010)</a></li><li><a href="/film/scooby-doo-and-the-spooky-scarecrow-2013">Scooby-Doo! and the Spooky Scarecrow (2013)</a></li><li><a href="/film/scooby-doo-haunted-holidays-2012">Scooby-Doo! Haunted Holidays (2012)</a></li><li><a href="/film/love-s-labour-s-lost-2000">Love&#39;s Labour&#39;s Lost (2000)</a></li><li><a href="/film/it-s-a-very-merry-muppet-christmas-movie-2002">It&#39;s a Very Merry Muppet Christmas Movie (2002)</a></li><li><a href="/film/scooby-doo-mask-of-the-blue-falcon-2012">Scooby-Doo! Mask of the Blue Falcon (2012)</a></li><li><a href="/film/scooby-doo-and-krypto-too-2023">Scooby-Doo! and Krypto, Too! (2023)</a></li><li><a href="/film/lego-scooby-doo-blowout-beach-bash-2017">LEGO Scooby-Doo! Blowout Beach Bash (2017)</a></li><li><a href="/film/mad-love-1995">Mad Love (1995)</a></li><li><a href="/film/lego-scooby-doo-knight-time-terror-2015">LEGO Scooby-Doo! Knight Time Terror (2015)</a></li><li><a href="/film/scooby-doo-ghastly-goals-2014">Scooby-Doo! Ghastly Goals (2014)</a></li><li><a href="/film/without-limits-1998">Without Limits (1998)</a></li><li><a href="/film/the-groomsmen-2006">The Groomsmen (2006)</a></li><li><a href="/film/scooby-doo-and-the-beach-beastie-2015">Scooby-Doo! and the Beach Beastie (2015)</a></li><li><a href="/film/scooby-doo-mecha-mutt-menace-2013">Scooby-Doo! Mecha Mutt Menace (2013)</a></li><li><a href="/film/the-curve-1998">The Curve (1998)</a></li><li><a href="/film/the-pool-boys-2009">The Pool Boys (2009)</a></li><li><a href="/film/match-2014">Match (2014)</a></li></ul></div></div>
+    
+  </body>
 </html>

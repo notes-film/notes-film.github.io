@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | John Leguizamo</title>
 <meta name="description" content="John Leguizamo: the 65 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | John Leguizamo">
 <meta property="og:description" content="John Leguizamo: the 65 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | John Leguizamo">
-<meta name="twitter:description" content="John Leguizamo: the 65 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/john-leguizamo/">
 <meta property="og:url" content="https://notes-film.github.io/person/john-leguizamo/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | John Leguizamo">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>John Leguizamo</bdi></h1><p>65 films in the Notes Book catalogue.</p><ul><li><a href="/film/the-night-clerk-2020"><bdi>The Night Clerk (2020)</bdi></a></li><li><a href="/film/playing-with-fire-2019"><bdi>Playing with Fire (2019)</bdi></a></li><li><a href="/film/the-odyssey-2026"><bdi>The Odyssey (2026)</bdi></a></li><li><a href="/film/to-wong-foo-thanks-for-everything-julie-newmar-1995"><bdi>To Wong Foo, Thanks for Everything! Julie Newmar (1995)</bdi></a></li><li><a href="/film/the-fan-1996"><bdi>The Fan (1996)</bdi></a></li><li><a href="/film/ice-age-a-mammoth-christmas-2011"><bdi>Ice Age: A Mammoth Christmas (2011)</bdi></a></li><li><a href="/film/the-sun-is-also-a-star-2019"><bdi>The Sun Is Also a Star (2019)</bdi></a></li><li><a href="/film/vanishing-on-7th-street-2010"><bdi>Vanishing on 7th Street (2010)</bdi></a></li><li><a href="/film/the-babysitters-2008"><bdi>The Babysitters (2008)</bdi></a></li><li><a href="/film/summer-of-sam-1999"><bdi>Summer of Sam (1999)</bdi></a></li><li><a href="/film/spun-2003"><bdi>Spun (2003)</bdi></a></li><li><a href="/film/ice-age-the-great-egg-scapade-2016"><bdi>Ice Age: The Great Egg-Scapade (2016)</bdi></a></li><li><a href="/film/walking-with-dinosaurs-2013"><bdi>Walking with Dinosaurs (2013)</bdi></a></li><li><a href="/film/ice-age-2002"><bdi>Ice Age (2002)</bdi></a></li><li><a href="/film/encanto-2021"><bdi>Encanto (2021)</bdi></a></li><li><a href="/film/ice-age-the-meltdown-2006"><bdi>Ice Age: The Meltdown (2006)</bdi></a></li><li><a href="/film/ice-age-dawn-of-the-dinosaurs-2009"><bdi>Ice Age: Dawn of the Dinosaurs (2009)</bdi></a></li><li><a href="/film/the-menu-2022"><bdi>The Menu (2022)</bdi></a></li><li><a href="/film/ice-age-collision-course-2016"><bdi>Ice Age: Collision Course (2016)</bdi></a></li><li><a href="/film/moulin-rouge-2001"><bdi>Moulin Rouge! (2001)</bdi></a></li><li><a href="/film/ice-age-continental-drift-2012"><bdi>Ice Age: Continental Drift (2012)</bdi></a></li><li><a href="/film/carlito-s-way-1993"><bdi>Carlito&#39;s Way (1993)</bdi></a></li><li><a href="/film/the-happening-2008"><bdi>The Happening (2008)</bdi></a></li><li><a href="/film/american-ultra-2015"><bdi>American Ultra (2015)</bdi></a></li><li><a href="/film/violent-night-2022"><bdi>Violent Night (2022)</bdi></a></li><li><a href="/film/the-lincoln-lawyer-2011"><bdi>The Lincoln Lawyer (2011)</bdi></a></li><li><a href="/film/chef-2014"><bdi>Chef (2014)</bdi></a></li><li><a href="/film/land-of-the-dead-2005"><bdi>Land of the Dead (2005)</bdi></a></li><li><a href="/film/the-infiltrator-2016"><bdi>The Infiltrator (2016)</bdi></a></li><li><a href="/film/collateral-damage-2002"><bdi>Collateral Damage (2002)</bdi></a></li><li><a href="/film/spawn-1997"><bdi>Spawn (1997)</bdi></a></li><li><a href="/film/sisters-2015"><bdi>Sisters (2015)</bdi></a></li><li><a href="/film/ride-along-2014"><bdi>Ride Along (2014)</bdi></a></li><li><a href="/film/super-mario-bros-1993"><bdi>Super Mario Bros. (1993)</bdi></a></li><li><a href="/film/assault-on-precinct-13-2005"><bdi>Assault on Precinct 13 (2005)</bdi></a></li><li><a href="/film/titan-a-e-2000"><bdi>Titan A.E. (2000)</bdi></a></li><li><a href="/film/executive-decision-1996"><bdi>Executive Decision (1996)</bdi></a></li><li><a href="/film/righteous-kill-2008"><bdi>Righteous Kill (2008)</bdi></a></li><li><a href="/film/casualties-of-war-1989"><bdi>Casualties of War (1989)</bdi></a></li><li><a href="/film/one-for-the-money-2012"><bdi>One for the Money (2012)</bdi></a></li><li><a href="/film/love-in-the-time-of-cholera-2007"><bdi>Love in the Time of Cholera (2007)</bdi></a></li><li><a href="/film/what-s-the-worst-that-could-happen-2001"><bdi>What&#39;s the Worst That Could Happen? (2001)</bdi></a></li><li><a href="/film/the-survivor-2022"><bdi>The Survivor (2022)</bdi></a></li><li><a href="/film/the-hollow-point-2016"><bdi>The Hollow Point (2016)</bdi></a></li><li><a href="/film/tin-soldier-2025"><bdi>Tin Soldier (2025)</bdi></a></li><li><a href="/film/bob-trevino-likes-it-2025"><bdi>Bob Trevino Likes It (2025)</bdi></a></li><li><a href="/film/cymbeline-2014"><bdi>Cymbeline (2014)</bdi></a></li><li><a href="/film/nothing-like-the-holidays-2008"><bdi>Nothing Like the Holidays (2008)</bdi></a></li><li><a href="/film/meadowland-2015"><bdi>Meadowland (2015)</bdi></a></li><li><a href="/film/cosmic-scrat-tastrophe-2015"><bdi>Cosmic Scrat-tastrophe (2015)</bdi></a></li><li><a href="/film/the-pest-1997"><bdi>The Pest (1997)</bdi></a></li><li><a href="/film/nancy-2018"><bdi>Nancy (2018)</bdi></a></li><li><a href="/film/the-groomsmen-2006"><bdi>The Groomsmen (2006)</bdi></a></li><li><a href="/film/critical-thinking-2020"><bdi>Critical Thinking (2020)</bdi></a></li><li><a href="/film/scrat-spaced-out-2016"><bdi>Scrat: Spaced Out (2016)</bdi></a></li><li><a href="/film/the-alibi-2006"><bdi>The Alibi (2006)</bdi></a></li><li><a href="/film/the-crash-2017"><bdi>The Crash (2017)</bdi></a></li><li><a href="/film/the-honeymooners-2005"><bdi>The Honeymooners (2005)</bdi></a></li><li><a href="/film/surviving-sid-2008"><bdi>Surviving Sid (2008)</bdi></a></li><li><a href="/film/the-take-2008"><bdi>The Take (2008)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>John Leguizamo</bdi></h1><p>65 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/the-night-clerk-2020">The Night Clerk (2020)</a></li><li><a href="/film/playing-with-fire-2019">Playing with Fire (2019)</a></li><li><a href="/film/the-odyssey-2026">The Odyssey (2026)</a></li><li><a href="/film/to-wong-foo-thanks-for-everything-julie-newmar-1995">To Wong Foo, Thanks for Everything! Julie Newmar (1995)</a></li><li><a href="/film/the-fan-1996">The Fan (1996)</a></li><li><a href="/film/ice-age-a-mammoth-christmas-2011">Ice Age: A Mammoth Christmas (2011)</a></li><li><a href="/film/the-sun-is-also-a-star-2019">The Sun Is Also a Star (2019)</a></li><li><a href="/film/vanishing-on-7th-street-2010">Vanishing on 7th Street (2010)</a></li><li><a href="/film/the-babysitters-2008">The Babysitters (2008)</a></li><li><a href="/film/summer-of-sam-1999">Summer of Sam (1999)</a></li><li><a href="/film/spun-2003">Spun (2003)</a></li><li><a href="/film/ice-age-the-great-egg-scapade-2016">Ice Age: The Great Egg-Scapade (2016)</a></li><li><a href="/film/walking-with-dinosaurs-2013">Walking with Dinosaurs (2013)</a></li><li><a href="/film/ice-age-2002">Ice Age (2002)</a></li><li><a href="/film/encanto-2021">Encanto (2021)</a></li><li><a href="/film/ice-age-the-meltdown-2006">Ice Age: The Meltdown (2006)</a></li><li><a href="/film/ice-age-dawn-of-the-dinosaurs-2009">Ice Age: Dawn of the Dinosaurs (2009)</a></li><li><a href="/film/the-menu-2022">The Menu (2022)</a></li><li><a href="/film/ice-age-collision-course-2016">Ice Age: Collision Course (2016)</a></li><li><a href="/film/moulin-rouge-2001">Moulin Rouge! (2001)</a></li><li><a href="/film/ice-age-continental-drift-2012">Ice Age: Continental Drift (2012)</a></li><li><a href="/film/carlito-s-way-1993">Carlito&#39;s Way (1993)</a></li><li><a href="/film/the-happening-2008">The Happening (2008)</a></li><li><a href="/film/american-ultra-2015">American Ultra (2015)</a></li><li><a href="/film/violent-night-2022">Violent Night (2022)</a></li><li><a href="/film/the-lincoln-lawyer-2011">The Lincoln Lawyer (2011)</a></li><li><a href="/film/chef-2014">Chef (2014)</a></li><li><a href="/film/land-of-the-dead-2005">Land of the Dead (2005)</a></li><li><a href="/film/the-infiltrator-2016">The Infiltrator (2016)</a></li><li><a href="/film/collateral-damage-2002">Collateral Damage (2002)</a></li><li><a href="/film/spawn-1997">Spawn (1997)</a></li><li><a href="/film/sisters-2015">Sisters (2015)</a></li><li><a href="/film/ride-along-2014">Ride Along (2014)</a></li><li><a href="/film/super-mario-bros-1993">Super Mario Bros. (1993)</a></li><li><a href="/film/assault-on-precinct-13-2005">Assault on Precinct 13 (2005)</a></li><li><a href="/film/titan-a-e-2000">Titan A.E. (2000)</a></li><li><a href="/film/executive-decision-1996">Executive Decision (1996)</a></li><li><a href="/film/righteous-kill-2008">Righteous Kill (2008)</a></li><li><a href="/film/casualties-of-war-1989">Casualties of War (1989)</a></li><li><a href="/film/one-for-the-money-2012">One for the Money (2012)</a></li><li><a href="/film/love-in-the-time-of-cholera-2007">Love in the Time of Cholera (2007)</a></li><li><a href="/film/what-s-the-worst-that-could-happen-2001">What&#39;s the Worst That Could Happen? (2001)</a></li><li><a href="/film/the-survivor-2022">The Survivor (2022)</a></li><li><a href="/film/the-hollow-point-2016">The Hollow Point (2016)</a></li><li><a href="/film/tin-soldier-2025">Tin Soldier (2025)</a></li><li><a href="/film/bob-trevino-likes-it-2025">Bob Trevino Likes It (2025)</a></li><li><a href="/film/cymbeline-2014">Cymbeline (2014)</a></li><li><a href="/film/nothing-like-the-holidays-2008">Nothing Like the Holidays (2008)</a></li><li><a href="/film/meadowland-2015">Meadowland (2015)</a></li><li><a href="/film/cosmic-scrat-tastrophe-2015">Cosmic Scrat-tastrophe (2015)</a></li><li><a href="/film/the-pest-1997">The Pest (1997)</a></li><li><a href="/film/nancy-2018">Nancy (2018)</a></li><li><a href="/film/the-groomsmen-2006">The Groomsmen (2006)</a></li><li><a href="/film/critical-thinking-2020">Critical Thinking (2020)</a></li><li><a href="/film/scrat-spaced-out-2016">Scrat: Spaced Out (2016)</a></li><li><a href="/film/the-alibi-2006">The Alibi (2006)</a></li><li><a href="/film/the-crash-2017">The Crash (2017)</a></li><li><a href="/film/the-honeymooners-2005">The Honeymooners (2005)</a></li><li><a href="/film/surviving-sid-2008">Surviving Sid (2008)</a></li><li><a href="/film/the-take-2008">The Take (2008)</a></li></ul></div></div>
+    
+  </body>
 </html>

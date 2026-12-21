@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Ahmed El-Sabawy, director</title>
 <meta name="description" content="Ahmed El-Sabawy, director: 44 films they directed in the Notes Book catalogue, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Ahmed El-Sabawy, director">
 <meta property="og:description" content="Ahmed El-Sabawy, director: 44 films they directed in the Notes Book catalogue, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Ahmed El-Sabawy, director">
-<meta name="twitter:description" content="Ahmed El-Sabawy, director: 44 films they directed in the Notes Book catalogue, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/director/ahmed-el-sabawy/">
 <meta property="og:url" content="https://notes-film.github.io/director/ahmed-el-sabawy/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Ahmed El-Sabawy, director">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Ahmed El-Sabawy</bdi></h1><p>44 films in the Notes Book catalogue.</p><ul><li><a href="/film/it-s-better-without-marriage-1978"><bdi>It&#39;s Better Without Marriage (1978)</bdi></a></li><li><a href="/film/paying-the-price-1978"><bdi>Paying the Price (1978)</bdi></a></li><li><a href="/film/they-re-all-in-hell-1978"><bdi>They&#39;re All in Hell (1978)</bdi></a></li><li><a href="/film/challenge-the-strong-1980"><bdi>Challenge the strong (1980)</bdi></a></li><li><a href="/film/and-the-days-go-by-1980"><bdi>And the days go by (1980)</bdi></a></li><li><a href="/film/the-mute-1980"><bdi>The Mute (1980)</bdi></a></li><li><a href="/film/breakdown-1982"><bdi>Breakdown (1982)</bdi></a></li><li><a href="/film/the-slaughterhouse-1982"><bdi>The Slaughterhouse (1982)</bdi></a></li><li><a href="/film/tower-of-tanneries-1983"><bdi>Tower of Tanneries (1983)</bdi></a></li><li><a href="/film/antar-holding-his-sword-1983"><bdi>Antar Holding His Sword (1983)</bdi></a></li><li><a href="/film/prison-without-bars-1983"><bdi>prison without bars (1983)</bdi></a></li><li><a href="/film/naeema-fakeha-moharama-1984"><bdi>Naeema Fakeha Moharama (1984)</bdi></a></li><li><a href="/film/al-tayyeb-effendi-1984"><bdi>Al-Tayyeb Effendi (1984)</bdi></a></li><li><a href="/film/al-ashqia-1984"><bdi>Al Ashqia (1984)</bdi></a></li><li><a href="/film/el-halal-yksab-1985"><bdi>El-Halal Yksab (1985)</bdi></a></li><li><a href="/film/el-ayeqa-wil-darreesa-1985"><bdi>El Ayeqa Wil Darreesa (1985)</bdi></a></li><li><a href="/film/i-killed-al-hanash-1985"><bdi>I Killed Al Hanash (1985)</bdi></a></li><li><a href="/film/beit-al-qadi-1984"><bdi>Beit al-qadi (1984)</bdi></a></li><li><a href="/film/ana-1985"><bdi>Ana (1985)</bdi></a></li><li><a href="/film/the-master-knows-best-1985"><bdi>The Master Knows Best (1985)</bdi></a></li><li><a href="/film/ramadan-on-the-volcano-1985"><bdi>Ramadan On The Volcano (1985)</bdi></a></li><li><a href="/film/balagh-didi-aimra-a-1986"><bdi>Balagh didi aimra&#39;a (1986)</bdi></a></li><li><a href="/film/al-waratha-1986"><bdi>Al-Waratha (1986)</bdi></a></li><li><a href="/film/al-kharteet-1987"><bdi>Al-Kharteet (1987)</bdi></a></li><li><a href="/film/confrontation-1987"><bdi>Confrontation (1987)</bdi></a></li><li><a href="/film/giant-1987"><bdi>Giant (1987)</bdi></a></li><li><a href="/film/the-genius-and-love-1987"><bdi>The Genius and Love (1987)</bdi></a></li><li><a href="/film/money-and-monsters-1988"><bdi>Money and Monsters (1988)</bdi></a></li><li><a href="/film/what-is-wrong-with-the-world-1988"><bdi>What is wrong with the world (1988)</bdi></a></li><li><a href="/film/troublemakers-in-danger-1989"><bdi>Troublemakers in danger (1989)</bdi></a></li><li><a href="/film/public-notice-1990"><bdi>Public Notice (1990)</bdi></a></li><li><a href="/film/al-ahtal-1990"><bdi>Al Ahtal (1990)</bdi></a></li><li><a href="/film/forbidden-wife-1991"><bdi>Forbidden Wife (1991)</bdi></a></li><li><a href="/film/harib-min-al-tagneed-1992"><bdi>Harib min Al-tagneed (1992)</bdi></a></li><li><a href="/film/film-1992-4"><bdi>الخطوة الدامية (1992)</bdi></a></li><li><a href="/film/my-wife-and-the-wolf-1992"><bdi>My Wife and the Wolf (1992)</bdi></a></li><li><a href="/film/girls-in-trouble-1992"><bdi>Girls In Trouble (1992)</bdi></a></li><li><a href="/film/the-strongest-men-1993"><bdi>The Strongest Men (1993)</bdi></a></li><li><a href="/film/the-foxes-1993"><bdi>The Foxes (1993)</bdi></a></li><li><a href="/film/abou-zeid-of-his-time-1995"><bdi>Abou Zeid of His Time (1995)</bdi></a></li><li><a href="/film/alsaagha-1996"><bdi>Alsaagha (1996)</bdi></a></li><li><a href="/film/revenge-hour-1998"><bdi>Revenge Hour (1998)</bdi></a></li><li><a href="/film/el-lekaa-el-tani-1998"><bdi>El Lekaa El Tani (1998)</bdi></a></li><li><a href="/film/ashgal-shaqa-1998"><bdi>Ashgal Shaqa (1998)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Ahmed El-Sabawy</bdi></h1><p>44 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/it-s-better-without-marriage-1978">It&#39;s Better Without Marriage (1978)</a></li><li><a href="/film/paying-the-price-1978">Paying the Price (1978)</a></li><li><a href="/film/they-re-all-in-hell-1978">They&#39;re All in Hell (1978)</a></li><li><a href="/film/challenge-the-strong-1980">Challenge the strong (1980)</a></li><li><a href="/film/and-the-days-go-by-1980">And the days go by (1980)</a></li><li><a href="/film/the-mute-1980">The Mute (1980)</a></li><li><a href="/film/breakdown-1982">Breakdown (1982)</a></li><li><a href="/film/the-slaughterhouse-1982">The Slaughterhouse (1982)</a></li><li><a href="/film/tower-of-tanneries-1983">Tower of Tanneries (1983)</a></li><li><a href="/film/antar-holding-his-sword-1983">Antar Holding His Sword (1983)</a></li><li><a href="/film/prison-without-bars-1983">prison without bars (1983)</a></li><li><a href="/film/naeema-fakeha-moharama-1984">Naeema Fakeha Moharama (1984)</a></li><li><a href="/film/al-tayyeb-effendi-1984">Al-Tayyeb Effendi (1984)</a></li><li><a href="/film/al-ashqia-1984">Al Ashqia (1984)</a></li><li><a href="/film/el-halal-yksab-1985">El-Halal Yksab (1985)</a></li><li><a href="/film/el-ayeqa-wil-darreesa-1985">El Ayeqa Wil Darreesa (1985)</a></li><li><a href="/film/i-killed-al-hanash-1985">I Killed Al Hanash (1985)</a></li><li><a href="/film/beit-al-qadi-1984">Beit al-qadi (1984)</a></li><li><a href="/film/ana-1985">Ana (1985)</a></li><li><a href="/film/the-master-knows-best-1985">The Master Knows Best (1985)</a></li><li><a href="/film/ramadan-on-the-volcano-1985">Ramadan On The Volcano (1985)</a></li><li><a href="/film/balagh-didi-aimra-a-1986">Balagh didi aimra&#39;a (1986)</a></li><li><a href="/film/al-waratha-1986">Al-Waratha (1986)</a></li><li><a href="/film/al-kharteet-1987">Al-Kharteet (1987)</a></li><li><a href="/film/confrontation-1987">Confrontation (1987)</a></li><li><a href="/film/giant-1987">Giant (1987)</a></li><li><a href="/film/the-genius-and-love-1987">The Genius and Love (1987)</a></li><li><a href="/film/money-and-monsters-1988">Money and Monsters (1988)</a></li><li><a href="/film/what-is-wrong-with-the-world-1988">What is wrong with the world (1988)</a></li><li><a href="/film/troublemakers-in-danger-1989">Troublemakers in danger (1989)</a></li><li><a href="/film/public-notice-1990">Public Notice (1990)</a></li><li><a href="/film/al-ahtal-1990">Al Ahtal (1990)</a></li><li><a href="/film/forbidden-wife-1991">Forbidden Wife (1991)</a></li><li><a href="/film/harib-min-al-tagneed-1992">Harib min Al-tagneed (1992)</a></li><li><a href="/film/film-1992-4">الخطوة الدامية (1992)</a></li><li><a href="/film/my-wife-and-the-wolf-1992">My Wife and the Wolf (1992)</a></li><li><a href="/film/girls-in-trouble-1992">Girls In Trouble (1992)</a></li><li><a href="/film/the-strongest-men-1993">The Strongest Men (1993)</a></li><li><a href="/film/the-foxes-1993">The Foxes (1993)</a></li><li><a href="/film/abou-zeid-of-his-time-1995">Abou Zeid of His Time (1995)</a></li><li><a href="/film/alsaagha-1996">Alsaagha (1996)</a></li><li><a href="/film/revenge-hour-1998">Revenge Hour (1998)</a></li><li><a href="/film/el-lekaa-el-tani-1998">El Lekaa El Tani (1998)</a></li><li><a href="/film/ashgal-shaqa-1998">Ashgal Shaqa (1998)</a></li></ul></div></div>
+    
+  </body>
 </html>

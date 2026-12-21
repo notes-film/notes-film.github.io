@@ -2,65 +2,35 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Marcello Mastroianni</title>
-<meta name="description" content="Marcello Mastroianni: the 40 films they appear in on Notes Book, with cast, year and details.">
+<meta name="description" content="Marcello Mastroianni: the 46 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Notes Book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Marcello Mastroianni">
-<meta property="og:description" content="Marcello Mastroianni: the 40 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Marcello Mastroianni">
-<meta name="twitter:description" content="Marcello Mastroianni: the 40 films they appear in on Notes Book, with cast, year and details.">
+<meta property="og:description" content="Marcello Mastroianni: the 46 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/marcello-mastroianni/">
 <meta property="og:url" content="https://notes-film.github.io/person/marcello-mastroianni/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Marcello Mastroianni">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Marcello Mastroianni</bdi></h1><p>40 films in the Notes Book catalogue.</p><ul><li><a href="/film/la-dolce-vita-1960"><bdi>La Dolce Vita (1960)</bdi></a></li><li><a href="/film/8-1963"><bdi>8½ (1963)</bdi></a></li><li><a href="/film/bye-bye-monkey-1978"><bdi>Bye Bye Monkey (1978)</bdi></a></li><li><a href="/film/family-diary-1962"><bdi>Family Diary (1962)</bdi></a></li><li><a href="/film/la-notte-1961"><bdi>La Notte (1961)</bdi></a></li><li><a href="/film/big-deal-on-madonna-street-1958"><bdi>Big Deal on Madonna Street (1958)</bdi></a></li><li><a href="/film/a-special-day-1977"><bdi>A Special Day (1977)</bdi></a></li><li><a href="/film/la-grande-bouffe-1973"><bdi>La Grande Bouffe (1973)</bdi></a></li><li><a href="/film/marriage-italian-style-1964"><bdi>Marriage Italian Style (1964)</bdi></a></li><li><a href="/film/divorce-italian-style-1961"><bdi>Divorce Italian Style (1961)</bdi></a></li><li><a href="/film/yesterday-today-and-tomorrow-1963"><bdi>Yesterday, Today and Tomorrow (1963)</bdi></a></li><li><a href="/film/city-of-women-1980"><bdi>City of Women (1980)</bdi></a></li><li><a href="/film/white-nights-1957"><bdi>White Nights (1957)</bdi></a></li><li><a href="/film/the-10th-victim-1965"><bdi>The 10th Victim (1965)</bdi></a></li><li><a href="/film/pret-a-porter-1994"><bdi>Prêt-à-Porter (1994)</bdi></a></li><li><a href="/film/a-drama-of-jealousy-and-other-things-1970"><bdi>A Drama of Jealousy (and other things) (1970)</bdi></a></li><li><a href="/film/a-propos-d-un-crime-1967"><bdi>A Propos D&#39;Un Crime (1967)</bdi></a></li><li><a href="/film/812-1963"><bdi>8½ (1963)</bdi></a></li><li><a href="/film/sunflower-1970"><bdi>Sunflower (1970)</bdi></a></li><li><a href="/film/one-hundred-and-one-nights-1995"><bdi>One Hundred and One Nights (1995)</bdi></a></li><li><a href="/film/stay-as-you-are-1978"><bdi>Stay as You Are (1978)</bdi></a></li><li><a href="/film/goodnight-ladies-and-gentlemen-1976"><bdi>Goodnight, Ladies and Gentlemen (1976)</bdi></a></li><li><a href="/film/too-bad-she-s-bad-1954"><bdi>Too Bad She&#39;s Bad (1954)</bdi></a></li><li><a href="/film/everybody-s-fine-1990"><bdi>Everybody&#39;s Fine (1990)</bdi></a></li><li><a href="/film/adua-and-her-friends-1960"><bdi>Adua and Her Friends (1960)</bdi></a></li><li><a href="/film/the-skin-1981"><bdi>The Skin (1981)</bdi></a></li><li><a href="/film/that-night-of-varennes-1982"><bdi>That Night of Varennes (1982)</bdi></a></li><li><a href="/film/a-slightly-pregnant-man-1973"><bdi>A Slightly Pregnant Man (1973)</bdi></a></li><li><a href="/film/ginger-and-fred-1986"><bdi>Ginger and Fred (1986)</bdi></a></li><li><a href="/film/casanova-70-1965"><bdi>Casanova &#39;70 (1965)</bdi></a></li><li><a href="/film/il-bell-antonio-1960"><bdi>Il bell&#39;Antonio (1960)</bdi></a></li><li><a href="/film/the-organizer-1963"><bdi>The Organizer (1963)</bdi></a></li><li><a href="/film/dark-eyes-1987"><bdi>Dark Eyes (1987)</bdi></a></li><li><a href="/film/the-suspended-step-of-the-stork-1991"><bdi>The Suspended Step of the Stork (1991)</bdi></a></li><li><a href="/film/traffic-jam-1979"><bdi>Traffic Jam (1979)</bdi></a></li><li><a href="/film/one-way-or-another-1976"><bdi>One Way or Another (1976)</bdi></a></li><li><a href="/film/the-stranger-1967"><bdi>The Stranger (1967)</bdi></a></li><li><a href="/film/the-beekeeper-1986"><bdi>The Beekeeper (1986)</bdi></a></li><li><a href="/film/the-terrace-1980"><bdi>The Terrace (1980)</bdi></a></li><li><a href="/film/the-sunday-woman-1975"><bdi>The Sunday Woman (1975)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Marcello Mastroianni</bdi></h1><p>46 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/la-dolce-vita-1960">La Dolce Vita (1960)</a></li><li><a href="/film/8-1963">8½ (1963)</a></li><li><a href="/film/bye-bye-monkey-1978">Bye Bye Monkey (1978)</a></li><li><a href="/film/family-diary-1962">Family Diary (1962)</a></li><li><a href="/film/la-notte-1961">La Notte (1961)</a></li><li><a href="/film/big-deal-on-madonna-street-1958">Big Deal on Madonna Street (1958)</a></li><li><a href="/film/a-special-day-1977">A Special Day (1977)</a></li><li><a href="/film/la-grande-bouffe-1973">La Grande Bouffe (1973)</a></li><li><a href="/film/marriage-italian-style-1964">Marriage Italian Style (1964)</a></li><li><a href="/film/divorce-italian-style-1961">Divorce Italian Style (1961)</a></li><li><a href="/film/yesterday-today-and-tomorrow-1963">Yesterday, Today and Tomorrow (1963)</a></li><li><a href="/film/city-of-women-1980">City of Women (1980)</a></li><li><a href="/film/white-nights-1957">White Nights (1957)</a></li><li><a href="/film/the-10th-victim-1965">The 10th Victim (1965)</a></li><li><a href="/film/pret-a-porter-1994">Prêt-à-Porter (1994)</a></li><li><a href="/film/a-drama-of-jealousy-and-other-things-1970">A Drama of Jealousy (and other things) (1970)</a></li><li><a href="/film/a-propos-d-un-crime-1967">A Propos D&#39;Un Crime (1967)</a></li><li><a href="/film/812-1963">8½ (1963)</a></li><li><a href="/film/sunflower-1970">Sunflower (1970)</a></li><li><a href="/film/one-hundred-and-one-nights-1995">One Hundred and One Nights (1995)</a></li><li><a href="/film/stay-as-you-are-1978">Stay as You Are (1978)</a></li><li><a href="/film/goodnight-ladies-and-gentlemen-1976">Goodnight, Ladies and Gentlemen (1976)</a></li><li><a href="/film/too-bad-she-s-bad-1954">Too Bad She&#39;s Bad (1954)</a></li><li><a href="/film/everybody-s-fine-1990">Everybody&#39;s Fine (1990)</a></li><li><a href="/film/adua-and-her-friends-1960">Adua and Her Friends (1960)</a></li><li><a href="/film/the-skin-1981">The Skin (1981)</a></li><li><a href="/film/that-night-of-varennes-1982">That Night of Varennes (1982)</a></li><li><a href="/film/a-slightly-pregnant-man-1973">A Slightly Pregnant Man (1973)</a></li><li><a href="/film/ginger-and-fred-1986">Ginger and Fred (1986)</a></li><li><a href="/film/casanova-70-1965">Casanova &#39;70 (1965)</a></li><li><a href="/film/il-bell-antonio-1960">Il bell&#39;Antonio (1960)</a></li><li><a href="/film/the-organizer-1963">The Organizer (1963)</a></li><li><a href="/film/dark-eyes-1987">Dark Eyes (1987)</a></li><li><a href="/film/the-suspended-step-of-the-stork-1991">The Suspended Step of the Stork (1991)</a></li><li><a href="/film/traffic-jam-1979">Traffic Jam (1979)</a></li><li><a href="/film/one-way-or-another-1976">One Way or Another (1976)</a></li><li><a href="/film/the-stranger-1967">The Stranger (1967)</a></li><li><a href="/film/the-beekeeper-1986">The Beekeeper (1986)</a></li><li><a href="/film/the-terrace-1980">The Terrace (1980)</a></li><li><a href="/film/the-sunday-woman-1975">The Sunday Woman (1975)</a></li><li><a href="/film/splendor-1989">Splendor (1989)</a></li><li><a href="/film/liza-1972">Liza (1972)</a></li><li><a href="/film/the-assassin-1961">The Assassin (1961)</a></li><li><a href="/film/what-time-is-it-1989">What Time Is It? (1989)</a></li><li><a href="/film/ghosts-of-rome-1961">Ghosts of Rome (1961)</a></li><li><a href="/film/pereira-declares-1995">Pereira Declares (1995)</a></li></ul></div></div>
+    
+  </body>
 </html>

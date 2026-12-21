@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Said Tarabeek</title>
 <meta name="description" content="Said Tarabeek: the 57 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Said Tarabeek">
 <meta property="og:description" content="Said Tarabeek: the 57 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Said Tarabeek">
-<meta name="twitter:description" content="Said Tarabeek: the 57 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/said-tarabeek/">
 <meta property="og:url" content="https://notes-film.github.io/person/said-tarabeek/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Said Tarabeek">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Said Tarabeek</bdi></h1><p>57 films in the Notes Book catalogue.</p><ul><li><a href="/film/cairo-in-a-thousand-years-1969"><bdi>Cairo in a Thousand Years (1969)</bdi></a></li><li><a href="/film/the-gang-of-hamada-and-toto-1982"><bdi>The Gang of Hamada and Toto (1982)</bdi></a></li><li><a href="/film/ka3balon-1985"><bdi>Ka3balon (1985)</bdi></a></li><li><a href="/film/ramadan-on-the-volcano-1985"><bdi>Ramadan On The Volcano (1985)</bdi></a></li><li><a href="/film/criminal-record-1986"><bdi>Criminal Record (1986)</bdi></a></li><li><a href="/film/film-1988-4"><bdi>جواز في السر (1988)</bdi></a></li><li><a href="/film/the-woman-and-the-law-1988"><bdi>The Woman and the Law (1988)</bdi></a></li><li><a href="/film/al-shahhateen-1988"><bdi>Al Shahhateen (1988)</bdi></a></li><li><a href="/film/the-evil-man-1989"><bdi>The Evil Man (1989)</bdi></a></li><li><a href="/film/humiliation-1990"><bdi>Humiliation (1990)</bdi></a></li><li><a href="/film/the-bogeyman-1990"><bdi>The Bogeyman (1990)</bdi></a></li><li><a href="/film/the-devil-s-island-1990"><bdi>The Devil&#39;s Island (1990)</bdi></a></li><li><a href="/film/khamis-invades-cairo-1990"><bdi>Khamis invades Cairo (1990)</bdi></a></li><li><a href="/film/those-are-the-farmers-1992"><bdi>Those are the Farmers (1992)</bdi></a></li><li><a href="/film/the-ship-of-love-and-torment-1993"><bdi>The Ship of Love and Torment (1993)</bdi></a></li><li><a href="/film/the-ferryman-1995"><bdi>The Ferryman (1995)</bdi></a></li><li><a href="/film/a-hot-night-1995"><bdi>A Hot Night (1995)</bdi></a></li><li><a href="/film/all-good-1996"><bdi>All Good (1996)</bdi></a></li><li><a href="/film/time-and-dogs-1996"><bdi>Time and Dogs (1996)</bdi></a></li><li><a href="/film/what-the-heart-wants-1996"><bdi>What the Heart Wants (1996)</bdi></a></li><li><a href="/film/the-chicest-man-in-roxie-1999"><bdi>The Chicest Man in Roxie (1999)</bdi></a></li><li><a href="/film/zaghloul-gab-mahmoul-1999"><bdi>Zaghloul Gab Mahmoul (1999)</bdi></a></li><li><a href="/film/never-crossed-my-mind-1999"><bdi>Never Crossed My Mind (1999)</bdi></a></li><li><a href="/film/the-pleasure-market-2000"><bdi>The Pleasure Market (2000)</bdi></a></li><li><a href="/film/a-generous-gesture-2001"><bdi>A Generous Gesture (2001)</bdi></a></li><li><a href="/film/son-of-wealth-2001"><bdi>Son of Wealth (2001)</bdi></a></li><li><a href="/film/the-average-white-man-2001"><bdi>The Average White Man (2001)</bdi></a></li><li><a href="/film/thieves-in-kg2-2002"><bdi>Thieves in KG2 (2002)</bdi></a></li><li><a href="/film/mafia-2002"><bdi>Mafia (2002)</bdi></a></li><li><a href="/film/what-s-going-on-2002"><bdi>What&#39;s Going on? (2002)</bdi></a></li><li><a href="/film/el-mishakhasaty-2003"><bdi>El-Mishakhasaty (2003)</bdi></a></li><li><a href="/film/a-natural-born-fool-2004"><bdi>A Natural Born Fool (2004)</bdi></a></li><li><a href="/film/the-great-fava-beans-of-china-2004"><bdi>The Great Fava Beans of China (2004)</bdi></a></li><li><a href="/film/film-2004"><bdi>مندور وعزيزة (2004)</bdi></a></li><li><a href="/film/sorry-we-re-being-humiliated-2005"><bdi>Sorry, we&#39;re being humiliated (2005)</bdi></a></li><li><a href="/film/morning-lies-2006"><bdi>Morning Lies (2006)</bdi></a></li><li><a href="/film/born-to-be-a-criminal-2006"><bdi>Born to Be a Criminal (2006)</bdi></a></li><li><a href="/film/at-cairo-s-railway-station-2006"><bdi>At Cairo&#39;s Railway Station (2006)</bdi></a></li><li><a href="/film/the-devils-the-return-2007"><bdi>The Devils (The Return) (2007)</bdi></a></li><li><a href="/film/cant-complain-2007"><bdi>Can’t Complain (2007)</bdi></a></li><li><a href="/film/the-president-s-chef-2008"><bdi>The President&#39;s Chef (2008)</bdi></a></li><li><a href="/film/girls-and-motorcycles-2008"><bdi>Girls and Motorcycles (2008)</bdi></a></li><li><a href="/film/boshkash-2008"><bdi>Boshkash (2008)</bdi></a></li><li><a href="/film/ramy-the-protester-2008"><bdi>Ramy the Protester (2008)</bdi></a></li><li><a href="/film/swimming-boltia-2008"><bdi>Swimming Boltia (2008)</bdi></a></li><li><a href="/film/dr-silicon-2009"><bdi>Dr. Silicon (2009)</bdi></a></li><li><a href="/film/almost-corrupted-2008"><bdi>Almost Corrupted (2008)</bdi></a></li><li><a href="/film/metaab-and-shadya-2013"><bdi>Metaab and Shadya (2013)</bdi></a></li><li><a href="/film/8-2013"><bdi>%8 (2013)</bdi></a></li><li><a href="/film/the-citizen-gecko-2014"><bdi>The Citizen Gecko (2014)</bdi></a></li><li><a href="/film/zigzag-2014"><bdi>Zigzag (2014)</bdi></a></li><li><a href="/film/hadeed-2014"><bdi>Hadeed (2014)</bdi></a></li><li><a href="/film/tuesday-slumber-2015"><bdi>Tuesday Slumber (2015)</bdi></a></li><li><a href="/film/ezbet-abu-hashish-2015"><bdi>Ezbet Abu Hashish (2015)</bdi></a></li><li><a href="/film/narrow-lane-2015"><bdi>Narrow Lane (2015)</bdi></a></li><li><a href="/film/selah-al-talamiz-2016"><bdi>Selah Al Talamiz (2016)</bdi></a></li><li><a href="/film/triple-burglary-2016"><bdi>Triple Burglary (2016)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Said Tarabeek</bdi></h1><p>57 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/cairo-in-a-thousand-years-1969">Cairo in a Thousand Years (1969)</a></li><li><a href="/film/the-gang-of-hamada-and-toto-1982">The Gang of Hamada and Toto (1982)</a></li><li><a href="/film/ka3balon-1985">Ka3balon (1985)</a></li><li><a href="/film/ramadan-on-the-volcano-1985">Ramadan On The Volcano (1985)</a></li><li><a href="/film/criminal-record-1986">Criminal Record (1986)</a></li><li><a href="/film/film-1988-4">جواز في السر (1988)</a></li><li><a href="/film/the-woman-and-the-law-1988">The Woman and the Law (1988)</a></li><li><a href="/film/al-shahhateen-1988">Al Shahhateen (1988)</a></li><li><a href="/film/the-evil-man-1989">The Evil Man (1989)</a></li><li><a href="/film/humiliation-1990">Humiliation (1990)</a></li><li><a href="/film/the-bogeyman-1990">The Bogeyman (1990)</a></li><li><a href="/film/the-devil-s-island-1990">The Devil&#39;s Island (1990)</a></li><li><a href="/film/khamis-invades-cairo-1990">Khamis invades Cairo (1990)</a></li><li><a href="/film/those-are-the-farmers-1992">Those are the Farmers (1992)</a></li><li><a href="/film/the-ship-of-love-and-torment-1993">The Ship of Love and Torment (1993)</a></li><li><a href="/film/the-ferryman-1995">The Ferryman (1995)</a></li><li><a href="/film/a-hot-night-1995">A Hot Night (1995)</a></li><li><a href="/film/all-good-1996">All Good (1996)</a></li><li><a href="/film/time-and-dogs-1996">Time and Dogs (1996)</a></li><li><a href="/film/what-the-heart-wants-1996">What the Heart Wants (1996)</a></li><li><a href="/film/the-chicest-man-in-roxie-1999">The Chicest Man in Roxie (1999)</a></li><li><a href="/film/zaghloul-gab-mahmoul-1999">Zaghloul Gab Mahmoul (1999)</a></li><li><a href="/film/never-crossed-my-mind-1999">Never Crossed My Mind (1999)</a></li><li><a href="/film/the-pleasure-market-2000">The Pleasure Market (2000)</a></li><li><a href="/film/a-generous-gesture-2001">A Generous Gesture (2001)</a></li><li><a href="/film/son-of-wealth-2001">Son of Wealth (2001)</a></li><li><a href="/film/the-average-white-man-2001">The Average White Man (2001)</a></li><li><a href="/film/thieves-in-kg2-2002">Thieves in KG2 (2002)</a></li><li><a href="/film/mafia-2002">Mafia (2002)</a></li><li><a href="/film/what-s-going-on-2002">What&#39;s Going on? (2002)</a></li><li><a href="/film/el-mishakhasaty-2003">El-Mishakhasaty (2003)</a></li><li><a href="/film/a-natural-born-fool-2004">A Natural Born Fool (2004)</a></li><li><a href="/film/the-great-fava-beans-of-china-2004">The Great Fava Beans of China (2004)</a></li><li><a href="/film/film-2004">مندور وعزيزة (2004)</a></li><li><a href="/film/sorry-we-re-being-humiliated-2005">Sorry, we&#39;re being humiliated (2005)</a></li><li><a href="/film/morning-lies-2006">Morning Lies (2006)</a></li><li><a href="/film/born-to-be-a-criminal-2006">Born to Be a Criminal (2006)</a></li><li><a href="/film/at-cairo-s-railway-station-2006">At Cairo&#39;s Railway Station (2006)</a></li><li><a href="/film/the-devils-the-return-2007">The Devils (The Return) (2007)</a></li><li><a href="/film/cant-complain-2007">Can’t Complain (2007)</a></li><li><a href="/film/the-president-s-chef-2008">The President&#39;s Chef (2008)</a></li><li><a href="/film/girls-and-motorcycles-2008">Girls and Motorcycles (2008)</a></li><li><a href="/film/boshkash-2008">Boshkash (2008)</a></li><li><a href="/film/ramy-the-protester-2008">Ramy the Protester (2008)</a></li><li><a href="/film/swimming-boltia-2008">Swimming Boltia (2008)</a></li><li><a href="/film/dr-silicon-2009">Dr. Silicon (2009)</a></li><li><a href="/film/almost-corrupted-2008">Almost Corrupted (2008)</a></li><li><a href="/film/metaab-and-shadya-2013">Metaab and Shadya (2013)</a></li><li><a href="/film/8-2013">%8 (2013)</a></li><li><a href="/film/the-citizen-gecko-2014">The Citizen Gecko (2014)</a></li><li><a href="/film/zigzag-2014">Zigzag (2014)</a></li><li><a href="/film/hadeed-2014">Hadeed (2014)</a></li><li><a href="/film/tuesday-slumber-2015">Tuesday Slumber (2015)</a></li><li><a href="/film/ezbet-abu-hashish-2015">Ezbet Abu Hashish (2015)</a></li><li><a href="/film/narrow-lane-2015">Narrow Lane (2015)</a></li><li><a href="/film/selah-al-talamiz-2016">Selah Al Talamiz (2016)</a></li><li><a href="/film/triple-burglary-2016">Triple Burglary (2016)</a></li></ul></div></div>
+    
+  </body>
 </html>

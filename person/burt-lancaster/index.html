@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Burt Lancaster</title>
 <meta name="description" content="Burt Lancaster: the 51 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Burt Lancaster">
 <meta property="og:description" content="Burt Lancaster: the 51 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Burt Lancaster">
-<meta name="twitter:description" content="Burt Lancaster: the 51 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/burt-lancaster/">
 <meta property="og:url" content="https://notes-film.github.io/person/burt-lancaster/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Burt Lancaster">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Burt Lancaster</bdi></h1><p>51 films in the Notes Book catalogue.</p><ul><li><a href="/film/the-leopard-1963"><bdi>The Leopard (1963)</bdi></a></li><li><a href="/film/atlantic-city-1980"><bdi>Atlantic City (1980)</bdi></a></li><li><a href="/film/from-here-to-eternity-1953"><bdi>From Here to Eternity (1953)</bdi></a></li><li><a href="/film/sweet-smell-of-success-1957"><bdi>Sweet Smell of Success (1957)</bdi></a></li><li><a href="/film/field-of-dreams-1989"><bdi>Field of Dreams (1989)</bdi></a></li><li><a href="/film/judgment-at-nuremberg-1961"><bdi>Judgment at Nuremberg (1961)</bdi></a></li><li><a href="/film/dead-men-don-t-wear-plaid-1982"><bdi>Dead Men Don&#39;t Wear Plaid (1982)</bdi></a></li><li><a href="/film/airport-1970"><bdi>Airport (1970)</bdi></a></li><li><a href="/film/local-hero-1983"><bdi>Local Hero (1983)</bdi></a></li><li><a href="/film/gunfight-at-the-o-k-corral-1957"><bdi>Gunfight at the O.K. Corral (1957)</bdi></a></li><li><a href="/film/the-train-1964"><bdi>The Train (1964)</bdi></a></li><li><a href="/film/the-killers-1946"><bdi>The Killers (1946)</bdi></a></li><li><a href="/film/birdman-of-alcatraz-1962"><bdi>Birdman of Alcatraz (1962)</bdi></a></li><li><a href="/film/the-professionals-1966"><bdi>The Professionals (1966)</bdi></a></li><li><a href="/film/vera-cruz-1954"><bdi>Vera Cruz (1954)</bdi></a></li><li><a href="/film/the-swimmer-1968"><bdi>The Swimmer (1968)</bdi></a></li><li><a href="/film/the-cassandra-crossing-1976"><bdi>The Cassandra Crossing (1976)</bdi></a></li><li><a href="/film/the-unforgiven-1960"><bdi>The Unforgiven (1960)</bdi></a></li><li><a href="/film/seven-days-in-may-1964"><bdi>Seven Days in May (1964)</bdi></a></li><li><a href="/film/brute-force-1947"><bdi>Brute Force (1947)</bdi></a></li><li><a href="/film/sorry-wrong-number-1948"><bdi>Sorry, Wrong Number (1948)</bdi></a></li><li><a href="/film/elmer-gantry-1960"><bdi>Elmer Gantry (1960)</bdi></a></li><li><a href="/film/run-silent-run-deep-1958"><bdi>Run Silent, Run Deep (1958)</bdi></a></li><li><a href="/film/criss-cross-1949"><bdi>Criss Cross (1949)</bdi></a></li><li><a href="/film/the-island-of-dr-moreau-1977"><bdi>The Island of Dr. Moreau (1977)</bdi></a></li><li><a href="/film/the-gypsy-moths-1969"><bdi>The Gypsy Moths (1969)</bdi></a></li><li><a href="/film/lawman-1971"><bdi>Lawman (1971)</bdi></a></li><li><a href="/film/zulu-dawn-1979"><bdi>Zulu Dawn (1979)</bdi></a></li><li><a href="/film/conversation-piece-1974"><bdi>Conversation Piece (1974)</bdi></a></li><li><a href="/film/twilight-s-last-gleaming-1977"><bdi>Twilight&#39;s Last Gleaming (1977)</bdi></a></li><li><a href="/film/the-flame-and-the-arrow-1950"><bdi>The Flame and the Arrow (1950)</bdi></a></li><li><a href="/film/ulzana-s-raid-1972"><bdi>Ulzana&#39;s Raid (1972)</bdi></a></li><li><a href="/film/the-hallelujah-trail-1965"><bdi>The Hallelujah Trail (1965)</bdi></a></li><li><a href="/film/the-crimson-pirate-1952"><bdi>The Crimson Pirate (1952)</bdi></a></li><li><a href="/film/the-scalphunters-1968"><bdi>The Scalphunters (1968)</bdi></a></li><li><a href="/film/apache-1954"><bdi>Apache (1954)</bdi></a></li><li><a href="/film/tough-guys-1986"><bdi>Tough Guys (1986)</bdi></a></li><li><a href="/film/valdez-is-coming-1971"><bdi>Valdez Is Coming (1971)</bdi></a></li><li><a href="/film/castle-keep-1969"><bdi>Castle Keep (1969)</bdi></a></li><li><a href="/film/the-kentuckian-1955"><bdi>The Kentuckian (1955)</bdi></a></li><li><a href="/film/the-rainmaker-1956"><bdi>The Rainmaker (1956)</bdi></a></li><li><a href="/film/the-rose-tattoo-1955"><bdi>The Rose Tattoo (1955)</bdi></a></li><li><a href="/film/scorpio-1973"><bdi>Scorpio (1973)</bdi></a></li><li><a href="/film/a-child-is-waiting-1963"><bdi>A Child Is Waiting (1963)</bdi></a></li><li><a href="/film/the-skin-1981"><bdi>The Skin (1981)</bdi></a></li><li><a href="/film/separate-tables-1958"><bdi>Separate Tables (1958)</bdi></a></li><li><a href="/film/i-walk-alone-1947"><bdi>I Walk Alone (1947)</bdi></a></li><li><a href="/film/vengeance-valley-1951"><bdi>Vengeance Valley (1951)</bdi></a></li><li><a href="/film/executive-action-1973"><bdi>Executive Action (1973)</bdi></a></li><li><a href="/film/trapeze-1956"><bdi>Trapeze (1956)</bdi></a></li><li><a href="/film/go-tell-the-spartans-1978"><bdi>Go Tell the Spartans (1978)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Burt Lancaster</bdi></h1><p>51 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/the-leopard-1963">The Leopard (1963)</a></li><li><a href="/film/atlantic-city-1980">Atlantic City (1980)</a></li><li><a href="/film/from-here-to-eternity-1953">From Here to Eternity (1953)</a></li><li><a href="/film/sweet-smell-of-success-1957">Sweet Smell of Success (1957)</a></li><li><a href="/film/field-of-dreams-1989">Field of Dreams (1989)</a></li><li><a href="/film/judgment-at-nuremberg-1961">Judgment at Nuremberg (1961)</a></li><li><a href="/film/dead-men-don-t-wear-plaid-1982">Dead Men Don&#39;t Wear Plaid (1982)</a></li><li><a href="/film/airport-1970">Airport (1970)</a></li><li><a href="/film/local-hero-1983">Local Hero (1983)</a></li><li><a href="/film/gunfight-at-the-o-k-corral-1957">Gunfight at the O.K. Corral (1957)</a></li><li><a href="/film/the-train-1964">The Train (1964)</a></li><li><a href="/film/the-killers-1946">The Killers (1946)</a></li><li><a href="/film/birdman-of-alcatraz-1962">Birdman of Alcatraz (1962)</a></li><li><a href="/film/the-professionals-1966">The Professionals (1966)</a></li><li><a href="/film/vera-cruz-1954">Vera Cruz (1954)</a></li><li><a href="/film/the-swimmer-1968">The Swimmer (1968)</a></li><li><a href="/film/the-cassandra-crossing-1976">The Cassandra Crossing (1976)</a></li><li><a href="/film/the-unforgiven-1960">The Unforgiven (1960)</a></li><li><a href="/film/seven-days-in-may-1964">Seven Days in May (1964)</a></li><li><a href="/film/brute-force-1947">Brute Force (1947)</a></li><li><a href="/film/sorry-wrong-number-1948">Sorry, Wrong Number (1948)</a></li><li><a href="/film/elmer-gantry-1960">Elmer Gantry (1960)</a></li><li><a href="/film/run-silent-run-deep-1958">Run Silent, Run Deep (1958)</a></li><li><a href="/film/criss-cross-1949">Criss Cross (1949)</a></li><li><a href="/film/the-island-of-dr-moreau-1977">The Island of Dr. Moreau (1977)</a></li><li><a href="/film/the-gypsy-moths-1969">The Gypsy Moths (1969)</a></li><li><a href="/film/lawman-1971">Lawman (1971)</a></li><li><a href="/film/zulu-dawn-1979">Zulu Dawn (1979)</a></li><li><a href="/film/conversation-piece-1974">Conversation Piece (1974)</a></li><li><a href="/film/twilight-s-last-gleaming-1977">Twilight&#39;s Last Gleaming (1977)</a></li><li><a href="/film/the-flame-and-the-arrow-1950">The Flame and the Arrow (1950)</a></li><li><a href="/film/ulzana-s-raid-1972">Ulzana&#39;s Raid (1972)</a></li><li><a href="/film/the-hallelujah-trail-1965">The Hallelujah Trail (1965)</a></li><li><a href="/film/the-crimson-pirate-1952">The Crimson Pirate (1952)</a></li><li><a href="/film/the-scalphunters-1968">The Scalphunters (1968)</a></li><li><a href="/film/apache-1954">Apache (1954)</a></li><li><a href="/film/tough-guys-1986">Tough Guys (1986)</a></li><li><a href="/film/valdez-is-coming-1971">Valdez Is Coming (1971)</a></li><li><a href="/film/castle-keep-1969">Castle Keep (1969)</a></li><li><a href="/film/the-kentuckian-1955">The Kentuckian (1955)</a></li><li><a href="/film/the-rainmaker-1956">The Rainmaker (1956)</a></li><li><a href="/film/the-rose-tattoo-1955">The Rose Tattoo (1955)</a></li><li><a href="/film/scorpio-1973">Scorpio (1973)</a></li><li><a href="/film/a-child-is-waiting-1963">A Child Is Waiting (1963)</a></li><li><a href="/film/the-skin-1981">The Skin (1981)</a></li><li><a href="/film/separate-tables-1958">Separate Tables (1958)</a></li><li><a href="/film/i-walk-alone-1947">I Walk Alone (1947)</a></li><li><a href="/film/vengeance-valley-1951">Vengeance Valley (1951)</a></li><li><a href="/film/executive-action-1973">Executive Action (1973)</a></li><li><a href="/film/trapeze-1956">Trapeze (1956)</a></li><li><a href="/film/go-tell-the-spartans-1978">Go Tell the Spartans (1978)</a></li></ul></div></div>
+    
+  </body>
 </html>

@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Sam Neill</title>
 <meta name="description" content="Sam Neill: the 54 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Sam Neill">
 <meta property="og:description" content="Sam Neill: the 54 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Sam Neill">
-<meta name="twitter:description" content="Sam Neill: the 54 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/sam-neill/">
 <meta property="og:url" content="https://notes-film.github.io/person/sam-neill/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Sam Neill">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Sam Neill</bdi></h1><p>54 films in the Notes Book catalogue.</p><ul><li><a href="/film/jurassic-park-1993"><bdi>Jurassic Park (1993)</bdi></a></li><li><a href="/film/the-piano-1993"><bdi>The Piano (1993)</bdi></a></li><li><a href="/film/backtrack-2015"><bdi>Backtrack (2015)</bdi></a></li><li><a href="/film/return-to-jurassic-park-2011"><bdi>Return to Jurassic Park (2011)</bdi></a></li><li><a href="/film/a-long-way-down-2014"><bdi>A Long Way Down (2014)</bdi></a></li><li><a href="/film/dead-calm-1989"><bdi>Dead Calm (1989)</bdi></a></li><li><a href="/film/the-final-conflict-1981"><bdi>The Final Conflict (1981)</bdi></a></li><li><a href="/film/memoirs-of-an-invisible-man-1992"><bdi>Memoirs of an Invisible Man (1992)</bdi></a></li><li><a href="/film/the-jungle-book-1994"><bdi>The Jungle Book (1994)</bdi></a></li><li><a href="/film/escape-plan-2013"><bdi>Escape Plan (2013)</bdi></a></li><li><a href="/film/the-commuter-2018"><bdi>The Commuter (2018)</bdi></a></li><li><a href="/film/the-vow-2012"><bdi>The Vow (2012)</bdi></a></li><li><a href="/film/jurassic-world-dominion-2022"><bdi>Jurassic World Dominion (2022)</bdi></a></li><li><a href="/film/the-hunt-for-red-october-1990"><bdi>The Hunt for Red October (1990)</bdi></a></li><li><a href="/film/jurassic-park-iii-2001"><bdi>Jurassic Park III (2001)</bdi></a></li><li><a href="/film/event-horizon-1997"><bdi>Event Horizon (1997)</bdi></a></li><li><a href="/film/bicentennial-man-1999"><bdi>Bicentennial Man (1999)</bdi></a></li><li><a href="/film/daybreakers-2010"><bdi>Daybreakers (2010)</bdi></a></li><li><a href="/film/in-the-mouth-of-madness-1995"><bdi>In the Mouth of Madness (1995)</bdi></a></li><li><a href="/film/hunt-for-the-wilderpeople-2016"><bdi>Hunt for the Wilderpeople (2016)</bdi></a></li><li><a href="/film/peter-rabbit-2018"><bdi>Peter Rabbit (2018)</bdi></a></li><li><a href="/film/possession-1981"><bdi>Possession (1981)</bdi></a></li><li><a href="/film/the-horse-whisperer-1998"><bdi>The Horse Whisperer (1998)</bdi></a></li><li><a href="/film/wimbledon-2004"><bdi>Wimbledon (2004)</bdi></a></li><li><a href="/film/snow-white-a-tale-of-terror-1997"><bdi>Snow White: A Tale of Terror (1997)</bdi></a></li><li><a href="/film/the-portable-door-2023"><bdi>The Portable Door (2023)</bdi></a></li><li><a href="/film/the-dish-2000"><bdi>The Dish (2000)</bdi></a></li><li><a href="/film/until-the-end-of-the-world-1991"><bdi>Until the End of the World (1991)</bdi></a></li><li><a href="/film/evil-angels-1988"><bdi>Evil Angels (1988)</bdi></a></li><li><a href="/film/blackbird-2019"><bdi>Blackbird (2019)</bdi></a></li><li><a href="/film/sweet-country-2018"><bdi>Sweet Country (2018)</bdi></a></li><li><a href="/film/the-adventurer-the-curse-of-the-midas-box-2013"><bdi>The Adventurer: The Curse of the Midas Box (2013)</bdi></a></li><li><a href="/film/assassin-club-2023"><bdi>Assassin Club (2023)</bdi></a></li><li><a href="/film/sirens-1994"><bdi>Sirens (1994)</bdi></a></li><li><a href="/film/scarygirl-2023"><bdi>Scarygirl (2023)</bdi></a></li><li><a href="/film/bring-him-to-me-2023"><bdi>Bring Him to Me (2023)</bdi></a></li><li><a href="/film/dean-spanley-2008"><bdi>Dean Spanley (2008)</bdi></a></li><li><a href="/film/ride-like-a-girl-2019"><bdi>Ride Like a Girl (2019)</bdi></a></li><li><a href="/film/ice-2011"><bdi>Ice (2011)</bdi></a></li><li><a href="/film/irresistible-2006"><bdi>Irresistible (2006)</bdi></a></li><li><a href="/film/ivanhoeayvengo-1982"><bdi>IvanhoeAyvengo (1982)</bdi></a></li><li><a href="/film/angel-2007"><bdi>Angel (2007)</bdi></a></li><li><a href="/film/restoration-1995"><bdi>Restoration (1995)</bdi></a></li><li><a href="/film/in-her-skin-2009"><bdi>In Her Skin (2009)</bdi></a></li><li><a href="/film/daisy-quokka-world-s-scariest-animal-2021"><bdi>Daisy Quokka: World&#39;s Scariest Animal (2021)</bdi></a></li><li><a href="/film/my-brilliant-career-1979"><bdi>My Brilliant Career (1979)</bdi></a></li><li><a href="/film/united-passions-2014"><bdi>United Passions (2014)</bdi></a></li><li><a href="/film/skin-2009"><bdi>Skin (2009)</bdi></a></li><li><a href="/film/the-daughter-2015"><bdi>The Daughter (2015)</bdi></a></li><li><a href="/film/sleeping-dogs-1978"><bdi>Sleeping Dogs (1978)</bdi></a></li><li><a href="/film/rams-2020"><bdi>Rams (2020)</bdi></a></li><li><a href="/film/forgotten-silver-1997"><bdi>Forgotten Silver (1997)</bdi></a></li><li><a href="/film/under-the-mountain-2009"><bdi>Under the Mountain (2009)</bdi></a></li><li><a href="/film/little-fish-2005"><bdi>Little Fish (2005)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Sam Neill</bdi></h1><p>54 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/jurassic-park-1993">Jurassic Park (1993)</a></li><li><a href="/film/the-piano-1993">The Piano (1993)</a></li><li><a href="/film/backtrack-2015">Backtrack (2015)</a></li><li><a href="/film/return-to-jurassic-park-2011">Return to Jurassic Park (2011)</a></li><li><a href="/film/a-long-way-down-2014">A Long Way Down (2014)</a></li><li><a href="/film/dead-calm-1989">Dead Calm (1989)</a></li><li><a href="/film/the-final-conflict-1981">The Final Conflict (1981)</a></li><li><a href="/film/memoirs-of-an-invisible-man-1992">Memoirs of an Invisible Man (1992)</a></li><li><a href="/film/the-jungle-book-1994">The Jungle Book (1994)</a></li><li><a href="/film/escape-plan-2013">Escape Plan (2013)</a></li><li><a href="/film/the-commuter-2018">The Commuter (2018)</a></li><li><a href="/film/the-vow-2012">The Vow (2012)</a></li><li><a href="/film/jurassic-world-dominion-2022">Jurassic World Dominion (2022)</a></li><li><a href="/film/the-hunt-for-red-october-1990">The Hunt for Red October (1990)</a></li><li><a href="/film/jurassic-park-iii-2001">Jurassic Park III (2001)</a></li><li><a href="/film/event-horizon-1997">Event Horizon (1997)</a></li><li><a href="/film/bicentennial-man-1999">Bicentennial Man (1999)</a></li><li><a href="/film/daybreakers-2010">Daybreakers (2010)</a></li><li><a href="/film/in-the-mouth-of-madness-1995">In the Mouth of Madness (1995)</a></li><li><a href="/film/hunt-for-the-wilderpeople-2016">Hunt for the Wilderpeople (2016)</a></li><li><a href="/film/peter-rabbit-2018">Peter Rabbit (2018)</a></li><li><a href="/film/possession-1981">Possession (1981)</a></li><li><a href="/film/the-horse-whisperer-1998">The Horse Whisperer (1998)</a></li><li><a href="/film/wimbledon-2004">Wimbledon (2004)</a></li><li><a href="/film/snow-white-a-tale-of-terror-1997">Snow White: A Tale of Terror (1997)</a></li><li><a href="/film/the-portable-door-2023">The Portable Door (2023)</a></li><li><a href="/film/the-dish-2000">The Dish (2000)</a></li><li><a href="/film/until-the-end-of-the-world-1991">Until the End of the World (1991)</a></li><li><a href="/film/evil-angels-1988">Evil Angels (1988)</a></li><li><a href="/film/blackbird-2019">Blackbird (2019)</a></li><li><a href="/film/sweet-country-2018">Sweet Country (2018)</a></li><li><a href="/film/the-adventurer-the-curse-of-the-midas-box-2013">The Adventurer: The Curse of the Midas Box (2013)</a></li><li><a href="/film/assassin-club-2023">Assassin Club (2023)</a></li><li><a href="/film/sirens-1994">Sirens (1994)</a></li><li><a href="/film/scarygirl-2023">Scarygirl (2023)</a></li><li><a href="/film/bring-him-to-me-2023">Bring Him to Me (2023)</a></li><li><a href="/film/dean-spanley-2008">Dean Spanley (2008)</a></li><li><a href="/film/ride-like-a-girl-2019">Ride Like a Girl (2019)</a></li><li><a href="/film/ice-2011">Ice (2011)</a></li><li><a href="/film/irresistible-2006">Irresistible (2006)</a></li><li><a href="/film/ivanhoeayvengo-1982">IvanhoeAyvengo (1982)</a></li><li><a href="/film/angel-2007">Angel (2007)</a></li><li><a href="/film/restoration-1995">Restoration (1995)</a></li><li><a href="/film/in-her-skin-2009">In Her Skin (2009)</a></li><li><a href="/film/daisy-quokka-world-s-scariest-animal-2021">Daisy Quokka: World&#39;s Scariest Animal (2021)</a></li><li><a href="/film/my-brilliant-career-1979">My Brilliant Career (1979)</a></li><li><a href="/film/united-passions-2014">United Passions (2014)</a></li><li><a href="/film/skin-2009">Skin (2009)</a></li><li><a href="/film/the-daughter-2015">The Daughter (2015)</a></li><li><a href="/film/sleeping-dogs-1978">Sleeping Dogs (1978)</a></li><li><a href="/film/rams-2020">Rams (2020)</a></li><li><a href="/film/forgotten-silver-1997">Forgotten Silver (1997)</a></li><li><a href="/film/under-the-mountain-2009">Under the Mountain (2009)</a></li><li><a href="/film/little-fish-2005">Little Fish (2005)</a></li></ul></div></div>
+    
+  </body>
 </html>

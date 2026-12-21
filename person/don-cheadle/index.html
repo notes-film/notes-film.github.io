@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Don Cheadle</title>
 <meta name="description" content="Don Cheadle: the 43 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Don Cheadle">
 <meta property="og:description" content="Don Cheadle: the 43 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Don Cheadle">
-<meta name="twitter:description" content="Don Cheadle: the 43 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/don-cheadle/">
 <meta property="og:url" content="https://notes-film.github.io/person/don-cheadle/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Don Cheadle">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Don Cheadle</bdi></h1><p>43 films in the Notes Book catalogue.</p><ul><li><a href="/film/boogie-nights-1997"><bdi>Boogie Nights (1997)</bdi></a></li><li><a href="/film/after-the-sunset-2004"><bdi>After the Sunset (2004)</bdi></a></li><li><a href="/film/no-sudden-move-2021"><bdi>No Sudden Move (2021)</bdi></a></li><li><a href="/film/hotel-for-dogs-2009"><bdi>Hotel for Dogs (2009)</bdi></a></li><li><a href="/film/traitor-2008"><bdi>Traitor (2008)</bdi></a></li><li><a href="/film/white-noise-2022"><bdi>White Noise (2022)</bdi></a></li><li><a href="/film/colors-1988"><bdi>Colors (1988)</bdi></a></li><li><a href="/film/devil-in-a-blue-dress-1995"><bdi>Devil in a Blue Dress (1995)</bdi></a></li><li><a href="/film/hamburger-hill-1987"><bdi>Hamburger Hill (1987)</bdi></a></li><li><a href="/film/avengers-endgame-2019"><bdi>Avengers: Endgame (2019)</bdi></a></li><li><a href="/film/avengers-infinity-war-2018"><bdi>Avengers: Infinity War (2018)</bdi></a></li><li><a href="/film/captain-america-civil-war-2016"><bdi>Captain America: Civil War (2016)</bdi></a></li><li><a href="/film/iron-man-3-2013"><bdi>Iron Man 3 (2013)</bdi></a></li><li><a href="/film/ocean-s-eleven-2001"><bdi>Ocean&#39;s Eleven (2001)</bdi></a></li><li><a href="/film/iron-man-2-2010"><bdi>Iron Man 2 (2010)</bdi></a></li><li><a href="/film/ocean-s-thirteen-2007"><bdi>Ocean&#39;s Thirteen (2007)</bdi></a></li><li><a href="/film/ocean-s-twelve-2004"><bdi>Ocean&#39;s Twelve (2004)</bdi></a></li><li><a href="/film/space-jam-a-new-legacy-2021"><bdi>Space Jam: A New Legacy (2021)</bdi></a></li><li><a href="/film/hotel-rwanda-2004"><bdi>Hotel Rwanda (2004)</bdi></a></li><li><a href="/film/swordfish-2001"><bdi>Swordfish (2001)</bdi></a></li><li><a href="/film/flight-2012"><bdi>Flight (2012)</bdi></a></li><li><a href="/film/crash-2005"><bdi>Crash (2005)</bdi></a></li><li><a href="/film/the-family-man-2000"><bdi>The Family Man (2000)</bdi></a></li><li><a href="/film/volcano-1997"><bdi>Volcano (1997)</bdi></a></li><li><a href="/film/mission-to-mars-2000"><bdi>Mission to Mars (2000)</bdi></a></li><li><a href="/film/traffic-2000"><bdi>Traffic (2000)</bdi></a></li><li><a href="/film/the-guard-2011"><bdi>The Guard (2011)</bdi></a></li><li><a href="/film/out-of-sight-1998"><bdi>Out of Sight (1998)</bdi></a></li><li><a href="/film/reign-over-me-2007"><bdi>Reign Over Me (2007)</bdi></a></li><li><a href="/film/brooklyn-s-finest-2010"><bdi>Brooklyn&#39;s Finest (2010)</bdi></a></li><li><a href="/film/the-assassination-of-richard-nixon-2004"><bdi>The Assassination of Richard Nixon (2004)</bdi></a></li><li><a href="/film/the-united-states-of-leland-2003"><bdi>The United States of Leland (2003)</bdi></a></li><li><a href="/film/kevin-hart-what-now-2016"><bdi>Kevin Hart: What Now? (2016)</bdi></a></li><li><a href="/film/miles-ahead-2016"><bdi>Miles Ahead (2016)</bdi></a></li><li><a href="/film/the-meteor-man-1993"><bdi>The Meteor Man (1993)</bdi></a></li><li><a href="/film/i-love-boosters-2026"><bdi>I Love Boosters (2026)</bdi></a></li><li><a href="/film/unstoppable-2024"><bdi>Unstoppable (2024)</bdi></a></li><li><a href="/film/chadwick-boseman-a-tribute-for-a-king-2020"><bdi>Chadwick Boseman: A Tribute for a King (2020)</bdi></a></li><li><a href="/film/rosewood-1997"><bdi>Rosewood (1997)</bdi></a></li><li><a href="/film/rebound-the-legend-of-earl-the-goat-manigault-1996"><bdi>Rebound: The Legend of Earl &#39;The Goat&#39; Manigault (1996)</bdi></a></li><li><a href="/film/manic-2002"><bdi>Manic (2002)</bdi></a></li><li><a href="/film/ticker-2002"><bdi>Ticker (2002)</bdi></a></li><li><a href="/film/talk-to-me-2007"><bdi>Talk to Me (2007)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Don Cheadle</bdi></h1><p>43 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/boogie-nights-1997">Boogie Nights (1997)</a></li><li><a href="/film/after-the-sunset-2004">After the Sunset (2004)</a></li><li><a href="/film/no-sudden-move-2021">No Sudden Move (2021)</a></li><li><a href="/film/hotel-for-dogs-2009">Hotel for Dogs (2009)</a></li><li><a href="/film/traitor-2008">Traitor (2008)</a></li><li><a href="/film/white-noise-2022">White Noise (2022)</a></li><li><a href="/film/colors-1988">Colors (1988)</a></li><li><a href="/film/devil-in-a-blue-dress-1995">Devil in a Blue Dress (1995)</a></li><li><a href="/film/hamburger-hill-1987">Hamburger Hill (1987)</a></li><li><a href="/film/avengers-endgame-2019">Avengers: Endgame (2019)</a></li><li><a href="/film/avengers-infinity-war-2018">Avengers: Infinity War (2018)</a></li><li><a href="/film/captain-america-civil-war-2016">Captain America: Civil War (2016)</a></li><li><a href="/film/iron-man-3-2013">Iron Man 3 (2013)</a></li><li><a href="/film/ocean-s-eleven-2001">Ocean&#39;s Eleven (2001)</a></li><li><a href="/film/iron-man-2-2010">Iron Man 2 (2010)</a></li><li><a href="/film/ocean-s-thirteen-2007">Ocean&#39;s Thirteen (2007)</a></li><li><a href="/film/ocean-s-twelve-2004">Ocean&#39;s Twelve (2004)</a></li><li><a href="/film/space-jam-a-new-legacy-2021">Space Jam: A New Legacy (2021)</a></li><li><a href="/film/hotel-rwanda-2004">Hotel Rwanda (2004)</a></li><li><a href="/film/swordfish-2001">Swordfish (2001)</a></li><li><a href="/film/flight-2012">Flight (2012)</a></li><li><a href="/film/crash-2005">Crash (2005)</a></li><li><a href="/film/the-family-man-2000">The Family Man (2000)</a></li><li><a href="/film/volcano-1997">Volcano (1997)</a></li><li><a href="/film/mission-to-mars-2000">Mission to Mars (2000)</a></li><li><a href="/film/traffic-2000">Traffic (2000)</a></li><li><a href="/film/the-guard-2011">The Guard (2011)</a></li><li><a href="/film/out-of-sight-1998">Out of Sight (1998)</a></li><li><a href="/film/reign-over-me-2007">Reign Over Me (2007)</a></li><li><a href="/film/brooklyn-s-finest-2010">Brooklyn&#39;s Finest (2010)</a></li><li><a href="/film/the-assassination-of-richard-nixon-2004">The Assassination of Richard Nixon (2004)</a></li><li><a href="/film/the-united-states-of-leland-2003">The United States of Leland (2003)</a></li><li><a href="/film/kevin-hart-what-now-2016">Kevin Hart: What Now? (2016)</a></li><li><a href="/film/miles-ahead-2016">Miles Ahead (2016)</a></li><li><a href="/film/the-meteor-man-1993">The Meteor Man (1993)</a></li><li><a href="/film/i-love-boosters-2026">I Love Boosters (2026)</a></li><li><a href="/film/unstoppable-2024">Unstoppable (2024)</a></li><li><a href="/film/chadwick-boseman-a-tribute-for-a-king-2020">Chadwick Boseman: A Tribute for a King (2020)</a></li><li><a href="/film/rosewood-1997">Rosewood (1997)</a></li><li><a href="/film/rebound-the-legend-of-earl-the-goat-manigault-1996">Rebound: The Legend of Earl &#39;The Goat&#39; Manigault (1996)</a></li><li><a href="/film/manic-2002">Manic (2002)</a></li><li><a href="/film/ticker-2002">Ticker (2002)</a></li><li><a href="/film/talk-to-me-2007">Talk to Me (2007)</a></li></ul></div></div>
+    
+  </body>
 </html>

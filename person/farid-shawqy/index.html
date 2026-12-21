@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Farid Shawqy</title>
 <meta name="description" content="Farid Shawqy: the 295 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Farid Shawqy">
 <meta property="og:description" content="Farid Shawqy: the 295 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Farid Shawqy">
-<meta name="twitter:description" content="Farid Shawqy: the 295 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/farid-shawqy/">
 <meta property="og:url" content="https://notes-film.github.io/person/farid-shawqy/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Farid Shawqy">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Farid Shawqy</bdi></h1><p>295 films in the Notes Book catalogue.</p><ul><li><a href="/film/angels-in-hell-1946"><bdi>Angels in Hell (1946)</bdi></a></li><li><a href="/film/malak-alrahma-1946"><bdi>Malak alrahma (1946)</bdi></a></li><li><a href="/film/nights-of-pleasure-1947"><bdi>Nights of pleasure (1947)</bdi></a></li><li><a href="/film/sunset-1947"><bdi>Sunset (1947)</bdi></a></li><li><a href="/film/my-heart-is-my-guide-1947"><bdi>My Heart is My Guide (1947)</bdi></a></li><li><a href="/film/elsetat-afaret-1948"><bdi>Elsetat Afaret (1948)</bdi></a></li><li><a href="/film/divorce-of-saad-hanem-1948"><bdi>Divorce of Saad Hanem (1948)</bdi></a></li><li><a href="/film/the-adventures-of-antar-and-abla-1948"><bdi>The Adventures of Antar and Abla (1948)</bdi></a></li><li><a href="/film/the-killer-1948"><bdi>The Killer (1948)</bdi></a></li><li><a href="/film/a-sleepless-man-1948"><bdi>A Sleepless Man (1948)</bdi></a></li><li><a href="/film/film-1948-5"><bdi>خيال إمراة (1948)</bdi></a></li><li><a href="/film/anbar-1948"><bdi>Anbar (1948)</bdi></a></li><li><a href="/film/hoda-1949"><bdi>Hoda (1949)</bdi></a></li><li><a href="/film/eid-night-1949"><bdi>Eid Night (1949)</bdi></a></li><li><a href="/film/bayoumi-afandi-1949"><bdi>Bayoumi Afandi (1949)</bdi></a></li><li><a href="/film/i-am-the-past-1950"><bdi>I Am the Past (1950)</bdi></a></li><li><a href="/film/tough-road-1950"><bdi>Tough Road (1950)</bdi></a></li><li><a href="/film/the-millionaire-1950"><bdi>The Millionaire (1950)</bdi></a></li><li><a href="/film/felfel-1950"><bdi>Felfel (1950)</bdi></a></li><li><a href="/film/the-much-loved-one-1950"><bdi>The Much-Loved One (1950)</bdi></a></li><li><a href="/film/prince-of-revenge-1950"><bdi>Prince of Revenge (1950)</bdi></a></li><li><a href="/film/baba-amin-1950"><bdi>Baba Amin (1950)</bdi></a></li><li><a href="/film/set-elhosn-1950"><bdi>Set Elhosn (1950)</bdi></a></li><li><a href="/film/the-hawk-1950"><bdi>The Hawk (1950)</bdi></a></li><li><a href="/film/el-sab-a-afandi-1951"><bdi>El Sab&#39;a Afandi (1951)</bdi></a></li><li><a href="/film/children-of-the-streets-1951"><bdi>Children Of The Streets (1951)</bdi></a></li><li><a href="/film/shebak-habibi-1951"><bdi>Shebak Habibi (1951)</bdi></a></li><li><a href="/film/come-and-greet-1951"><bdi>Come and Greet (1951)</bdi></a></li><li><a href="/film/hokm-elqawi-1951"><bdi>Hokm Elqawi (1951)</bdi></a></li><li><a href="/film/film-1951-6"><bdi>أشكى لمين (1951)</bdi></a></li><li><a href="/film/farewell-my-love-1951"><bdi>Farewell My Love (1951)</bdi></a></li><li><a href="/film/film-1951"><bdi>انتقام الحبيب (1951)</bdi></a></li><li><a href="/film/people-s-secrets-1951"><bdi>People&#39;s secrets (1951)</bdi></a></li><li><a href="/film/the-victory-of-islam-1952"><bdi>The Victory of Islam (1952)</bdi></a></li><li><a href="/film/al-nemr-1952"><bdi>Al-Nemr (1952)</bdi></a></li><li><a href="/film/foreman-hassan-1952"><bdi>Foreman Hassan (1952)</bdi></a></li><li><a href="/film/amal-1952"><bdi>Amal (1952)</bdi></a></li><li><a href="/film/cup-of-torment-1952"><bdi>Cup of torment (1952)</bdi></a></li><li><a href="/film/bnt-alshshati-1952"><bdi>Bnt alshshati (1952)</bdi></a></li><li><a href="/film/el-zuhur-el-fatina-1952"><bdi>El Zuhur El Fatina (1952)</bdi></a></li><li><a href="/film/zeinab-1952"><bdi>Zeinab (1952)</bdi></a></li><li><a href="/film/zalamt-rohy-1952"><bdi>Zalamt Rohy (1952)</bdi></a></li><li><a href="/film/where-did-you-get-this-1952"><bdi>Where Did You Get This (1952)</bdi></a></li><li><a href="/film/hamido-1953"><bdi>Hamido (1953)</bdi></a></li><li><a href="/film/ghaltet-ab-1952"><bdi>Ghaltet Ab (1952)</bdi></a></li><li><a href="/film/scandal-monger-1953"><bdi>Scandal monger (1953)</bdi></a></li><li><a href="/film/the-path-of-happiness-1953"><bdi>The path of happiness (1953)</bdi></a></li><li><a href="/film/money-slaves-1953"><bdi>Money slaves (1953)</bdi></a></li><li><a href="/film/written-on-the-forehead-1953"><bdi>Written on the forehead (1953)</bdi></a></li><li><a href="/film/love-in-the-darkness-1953"><bdi>Love In The Darkness (1953)</bdi></a></li><li><a href="/film/lisanuk-hisanak-1953"><bdi>Lisanuk Hisanak (1953)</bdi></a></li><li><a href="/film/the-marital-dwelling-1953"><bdi>The Marital Dwelling (1953)</bdi></a></li><li><a href="/film/lady-pickpocket-1953"><bdi>Lady Pickpocket (1953)</bdi></a></li><li><a href="/film/child-for-rent-1953"><bdi>Child For rent (1953)</bdi></a></li><li><a href="/film/ibn-el-harra-1953"><bdi>Ibn el harra (1953)</bdi></a></li><li><a href="/film/almar-a-kl-shay-1953"><bdi>Almar&#39;a kl shay&#39; (1953)</bdi></a></li><li><a href="/film/afreet-am-abdo-1953"><bdi>Afreet Am Abdo (1953)</bdi></a></li><li><a href="/film/film-1953-8"><bdi>ظلموني الحبايب (1953)</bdi></a></li><li><a href="/film/the-black-knight-1954"><bdi>The black knight (1954)</bdi></a></li><li><a href="/film/khataf-merati-1954"><bdi>Khataf Merati (1954)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Farid Shawqy</bdi></h1><p>295 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/angels-in-hell-1946">Angels in Hell (1946)</a></li><li><a href="/film/malak-alrahma-1946">Malak alrahma (1946)</a></li><li><a href="/film/nights-of-pleasure-1947">Nights of pleasure (1947)</a></li><li><a href="/film/sunset-1947">Sunset (1947)</a></li><li><a href="/film/my-heart-is-my-guide-1947">My Heart is My Guide (1947)</a></li><li><a href="/film/elsetat-afaret-1948">Elsetat Afaret (1948)</a></li><li><a href="/film/divorce-of-saad-hanem-1948">Divorce of Saad Hanem (1948)</a></li><li><a href="/film/the-adventures-of-antar-and-abla-1948">The Adventures of Antar and Abla (1948)</a></li><li><a href="/film/the-killer-1948">The Killer (1948)</a></li><li><a href="/film/a-sleepless-man-1948">A Sleepless Man (1948)</a></li><li><a href="/film/film-1948-5">خيال إمراة (1948)</a></li><li><a href="/film/anbar-1948">Anbar (1948)</a></li><li><a href="/film/hoda-1949">Hoda (1949)</a></li><li><a href="/film/eid-night-1949">Eid Night (1949)</a></li><li><a href="/film/bayoumi-afandi-1949">Bayoumi Afandi (1949)</a></li><li><a href="/film/i-am-the-past-1950">I Am the Past (1950)</a></li><li><a href="/film/tough-road-1950">Tough Road (1950)</a></li><li><a href="/film/the-millionaire-1950">The Millionaire (1950)</a></li><li><a href="/film/felfel-1950">Felfel (1950)</a></li><li><a href="/film/the-much-loved-one-1950">The Much-Loved One (1950)</a></li><li><a href="/film/prince-of-revenge-1950">Prince of Revenge (1950)</a></li><li><a href="/film/baba-amin-1950">Baba Amin (1950)</a></li><li><a href="/film/set-elhosn-1950">Set Elhosn (1950)</a></li><li><a href="/film/the-hawk-1950">The Hawk (1950)</a></li><li><a href="/film/el-sab-a-afandi-1951">El Sab&#39;a Afandi (1951)</a></li><li><a href="/film/children-of-the-streets-1951">Children Of The Streets (1951)</a></li><li><a href="/film/shebak-habibi-1951">Shebak Habibi (1951)</a></li><li><a href="/film/come-and-greet-1951">Come and Greet (1951)</a></li><li><a href="/film/hokm-elqawi-1951">Hokm Elqawi (1951)</a></li><li><a href="/film/film-1951-6">أشكى لمين (1951)</a></li><li><a href="/film/farewell-my-love-1951">Farewell My Love (1951)</a></li><li><a href="/film/film-1951">انتقام الحبيب (1951)</a></li><li><a href="/film/people-s-secrets-1951">People&#39;s secrets (1951)</a></li><li><a href="/film/the-victory-of-islam-1952">The Victory of Islam (1952)</a></li><li><a href="/film/al-nemr-1952">Al-Nemr (1952)</a></li><li><a href="/film/foreman-hassan-1952">Foreman Hassan (1952)</a></li><li><a href="/film/amal-1952">Amal (1952)</a></li><li><a href="/film/cup-of-torment-1952">Cup of torment (1952)</a></li><li><a href="/film/bnt-alshshati-1952">Bnt alshshati (1952)</a></li><li><a href="/film/el-zuhur-el-fatina-1952">El Zuhur El Fatina (1952)</a></li><li><a href="/film/zeinab-1952">Zeinab (1952)</a></li><li><a href="/film/zalamt-rohy-1952">Zalamt Rohy (1952)</a></li><li><a href="/film/where-did-you-get-this-1952">Where Did You Get This (1952)</a></li><li><a href="/film/hamido-1953">Hamido (1953)</a></li><li><a href="/film/ghaltet-ab-1952">Ghaltet Ab (1952)</a></li><li><a href="/film/scandal-monger-1953">Scandal monger (1953)</a></li><li><a href="/film/the-path-of-happiness-1953">The path of happiness (1953)</a></li><li><a href="/film/money-slaves-1953">Money slaves (1953)</a></li><li><a href="/film/written-on-the-forehead-1953">Written on the forehead (1953)</a></li><li><a href="/film/love-in-the-darkness-1953">Love In The Darkness (1953)</a></li><li><a href="/film/lisanuk-hisanak-1953">Lisanuk Hisanak (1953)</a></li><li><a href="/film/the-marital-dwelling-1953">The Marital Dwelling (1953)</a></li><li><a href="/film/lady-pickpocket-1953">Lady Pickpocket (1953)</a></li><li><a href="/film/child-for-rent-1953">Child For rent (1953)</a></li><li><a href="/film/ibn-el-harra-1953">Ibn el harra (1953)</a></li><li><a href="/film/almar-a-kl-shay-1953">Almar&#39;a kl shay&#39; (1953)</a></li><li><a href="/film/afreet-am-abdo-1953">Afreet Am Abdo (1953)</a></li><li><a href="/film/film-1953-8">ظلموني الحبايب (1953)</a></li><li><a href="/film/the-black-knight-1954">The black knight (1954)</a></li><li><a href="/film/khataf-merati-1954">Khataf Merati (1954)</a></li></ul></div></div>
+    
+  </body>
 </html>

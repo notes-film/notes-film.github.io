@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Yousra</title>
 <meta name="description" content="Yousra: the 78 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Yousra">
 <meta property="og:description" content="Yousra: the 78 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Yousra">
-<meta name="twitter:description" content="Yousra: the 78 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/yousra/">
 <meta property="og:url" content="https://notes-film.github.io/person/yousra/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Yousra">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Yousra</bdi></h1><p>78 films in the Notes Book catalogue.</p><ul><li><a href="/film/bobbos-2009"><bdi>Bobbos (2009)</bdi></a></li><li><a href="/film/the-yacoubian-building-2006"><bdi>The Yacoubian Building (2006)</bdi></a></li><li><a href="/film/fattah-tabhas-aaan-el-hob-1977"><bdi>Fattah Tabhas Aaan El Hob (1977)</bdi></a></li><li><a href="/film/thousands-kisses-1977"><bdi>Thousands Kisses (1977)</bdi></a></li><li><a href="/film/a-castle-in-the-air-1978"><bdi>A Castle in the Air (1978)</bdi></a></li><li><a href="/film/young-men-dancing-over-the-fire-1978"><bdi>Young men dancing over the fire (1978)</bdi></a></li><li><a href="/film/one-smile-is-enough-1978"><bdi>One Smile Is Enough (1978)</bdi></a></li><li><a href="/film/el-ganna-taht-qadmeha-1979"><bdi>El-Ganna Taht Qadmeha (1979)</bdi></a></li><li><a href="/film/smart-but-stupid-1980"><bdi>Smart but Stupid (1980)</bdi></a></li><li><a href="/film/circle-of-doubt-1980"><bdi>Circle of doubt (1980)</bdi></a></li><li><a href="/film/blood-on-pink-dress-1981"><bdi>Blood on Pink Dress (1981)</bdi></a></li><li><a href="/film/we-only-live-once-1981"><bdi>We Only Live Once (1981)</bdi></a></li><li><a href="/film/a-warm-winter-night-1981"><bdi>A Warm Winter Night (1981)</bdi></a></li><li><a href="/film/hakamt-el-mahkama-1981"><bdi>Hakamt El-Mahkama (1981)</bdi></a></li><li><a href="/film/revenge-1982"><bdi>Revenge (1982)</bdi></a></li><li><a href="/film/luck-oh-world-1982"><bdi>Luck oh World (1982)</bdi></a></li><li><a href="/film/an-egyptian-story-1982"><bdi>An Egyptian Story (1982)</bdi></a></li><li><a href="/film/tower-of-tanneries-1983"><bdi>Tower of Tanneries (1983)</bdi></a></li><li><a href="/film/at-the-minister-s-door-1982"><bdi>At the Minister&#39;s Door (1982)</bdi></a></li><li><a href="/film/thy-lord-is-ever-watchful-1983"><bdi>Thy Lord Is Ever Watchful (1983)</bdi></a></li><li><a href="/film/alley-of-love-1983"><bdi>Alley of Love (1983)</bdi></a></li><li><a href="/film/mr-hassan-s-apartment-1984"><bdi>Mr. Hassan&#39;s Apartment (1984)</bdi></a></li><li><a href="/film/don-t-ask-me-who-i-am-1984"><bdi>Don&#39;t Ask Me Who I Am (1984)</bdi></a></li><li><a href="/film/sign-of-disgrace-1986"><bdi>Sign of Disgrace (1986)</bdi></a></li><li><a href="/film/the-hunger-1986"><bdi>The Hunger (1986)</bdi></a></li><li><a href="/film/very-confidential-1986"><bdi>Very Confidential (1986)</bdi></a></li><li><a href="/film/house-of-the-poisoned-family-1986"><bdi>House of the Poisoned Family (1986)</bdi></a></li><li><a href="/film/the-beginning-1986"><bdi>The Beginning (1986)</bdi></a></li><li><a href="/film/the-secret-session-1986"><bdi>The Secret Session (1986)</bdi></a></li><li><a href="/film/mawad-maa-al-qadar-1986"><bdi>Mawad maa al-qadar (1986)</bdi></a></li><li><a href="/film/karakon-on-the-street-1986"><bdi>Karakon On The Street (1986)</bdi></a></li><li><a href="/film/before-the-farewell-1986"><bdi>Before the farewell (1986)</bdi></a></li><li><a href="/film/the-garden-of-blood-1987"><bdi>The Garden of Blood (1987)</bdi></a></li><li><a href="/film/lack-of-evidence-1987"><bdi>Lack of Evidence (1987)</bdi></a></li><li><a href="/film/allaeiba-1987"><bdi>Allaeiba (1987)</bdi></a></li><li><a href="/film/ossfour-laho-anyab-1987"><bdi>Ossfour Laho Anyab (1987)</bdi></a></li><li><a href="/film/the-talisman-1987"><bdi>The Talisman (1987)</bdi></a></li><li><a href="/film/we-share-your-joy-1988"><bdi>We Share Your Joy (1988)</bdi></a></li><li><a href="/film/a-woman-unfortunately-1988"><bdi>A Woman, Unfortunately (1988)</bdi></a></li><li><a href="/film/sarkhat-nadam-1988"><bdi>Sarkhat Nadam (1988)</bdi></a></li><li><a href="/film/nightmare-1989"><bdi>Nightmare (1989)</bdi></a></li><li><a href="/film/the-fair-1989"><bdi>The Fair (1989)</bdi></a></li><li><a href="/film/days-of-anger-1989"><bdi>Days Of Anger (1989)</bdi></a></li><li><a href="/film/alexandria-again-and-forever-1989"><bdi>Alexandria Again and Forever (1989)</bdi></a></li><li><a href="/film/lady-of-cairo-1990"><bdi>Lady of Cairo (1990)</bdi></a></li><li><a href="/film/one-woman-is-not-enough-1990"><bdi>One Woman Is Not Enough (1990)</bdi></a></li><li><a href="/film/the-devil-s-island-1990"><bdi>The Devil&#39;s Island (1990)</bdi></a></li><li><a href="/film/the-shepherd-and-the-women-1991"><bdi>The Shepherd and the Women (1991)</bdi></a></li><li><a href="/film/the-ruthless-1992"><bdi>The Ruthless (1992)</bdi></a></li><li><a href="/film/dilapidated-woman-1992"><bdi>Dilapidated Woman (1992)</bdi></a></li><li><a href="/film/the-forgotten-1993"><bdi>The Forgotten (1993)</bdi></a></li><li><a href="/film/mercedes-1993"><bdi>Mercedes (1993)</bdi></a></li><li><a href="/film/strawberry-war-1994"><bdi>Strawberry War (1994)</bdi></a></li><li><a href="/film/the-emigrant-1994"><bdi>The Emigrant (1994)</bdi></a></li><li><a href="/film/an-affair-1996"><bdi>An Affair (1996)</bdi></a></li><li><a href="/film/the-mushroom-1997"><bdi>The Mushroom (1997)</bdi></a></li><li><a href="/film/a-message-to-the-governor-1998"><bdi>A Message to the Governor (1998)</bdi></a></li><li><a href="/film/dantela-1998"><bdi>Dantela (1998)</bdi></a></li><li><a href="/film/hassan-and-aziza-national-security-case-1999"><bdi>Hassan and Aziza : National Security Case (1999)</bdi></a></li><li><a href="/film/night-chat-1999"><bdi>Night Chat (1999)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Yousra</bdi></h1><p>78 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/bobbos-2009">Bobbos (2009)</a></li><li><a href="/film/the-yacoubian-building-2006">The Yacoubian Building (2006)</a></li><li><a href="/film/fattah-tabhas-aaan-el-hob-1977">Fattah Tabhas Aaan El Hob (1977)</a></li><li><a href="/film/thousands-kisses-1977">Thousands Kisses (1977)</a></li><li><a href="/film/a-castle-in-the-air-1978">A Castle in the Air (1978)</a></li><li><a href="/film/young-men-dancing-over-the-fire-1978">Young men dancing over the fire (1978)</a></li><li><a href="/film/one-smile-is-enough-1978">One Smile Is Enough (1978)</a></li><li><a href="/film/el-ganna-taht-qadmeha-1979">El-Ganna Taht Qadmeha (1979)</a></li><li><a href="/film/smart-but-stupid-1980">Smart but Stupid (1980)</a></li><li><a href="/film/circle-of-doubt-1980">Circle of doubt (1980)</a></li><li><a href="/film/blood-on-pink-dress-1981">Blood on Pink Dress (1981)</a></li><li><a href="/film/we-only-live-once-1981">We Only Live Once (1981)</a></li><li><a href="/film/a-warm-winter-night-1981">A Warm Winter Night (1981)</a></li><li><a href="/film/hakamt-el-mahkama-1981">Hakamt El-Mahkama (1981)</a></li><li><a href="/film/revenge-1982">Revenge (1982)</a></li><li><a href="/film/luck-oh-world-1982">Luck oh World (1982)</a></li><li><a href="/film/an-egyptian-story-1982">An Egyptian Story (1982)</a></li><li><a href="/film/tower-of-tanneries-1983">Tower of Tanneries (1983)</a></li><li><a href="/film/at-the-minister-s-door-1982">At the Minister&#39;s Door (1982)</a></li><li><a href="/film/thy-lord-is-ever-watchful-1983">Thy Lord Is Ever Watchful (1983)</a></li><li><a href="/film/alley-of-love-1983">Alley of Love (1983)</a></li><li><a href="/film/mr-hassan-s-apartment-1984">Mr. Hassan&#39;s Apartment (1984)</a></li><li><a href="/film/don-t-ask-me-who-i-am-1984">Don&#39;t Ask Me Who I Am (1984)</a></li><li><a href="/film/sign-of-disgrace-1986">Sign of Disgrace (1986)</a></li><li><a href="/film/the-hunger-1986">The Hunger (1986)</a></li><li><a href="/film/very-confidential-1986">Very Confidential (1986)</a></li><li><a href="/film/house-of-the-poisoned-family-1986">House of the Poisoned Family (1986)</a></li><li><a href="/film/the-beginning-1986">The Beginning (1986)</a></li><li><a href="/film/the-secret-session-1986">The Secret Session (1986)</a></li><li><a href="/film/mawad-maa-al-qadar-1986">Mawad maa al-qadar (1986)</a></li><li><a href="/film/karakon-on-the-street-1986">Karakon On The Street (1986)</a></li><li><a href="/film/before-the-farewell-1986">Before the farewell (1986)</a></li><li><a href="/film/the-garden-of-blood-1987">The Garden of Blood (1987)</a></li><li><a href="/film/lack-of-evidence-1987">Lack of Evidence (1987)</a></li><li><a href="/film/allaeiba-1987">Allaeiba (1987)</a></li><li><a href="/film/ossfour-laho-anyab-1987">Ossfour Laho Anyab (1987)</a></li><li><a href="/film/the-talisman-1987">The Talisman (1987)</a></li><li><a href="/film/we-share-your-joy-1988">We Share Your Joy (1988)</a></li><li><a href="/film/a-woman-unfortunately-1988">A Woman, Unfortunately (1988)</a></li><li><a href="/film/sarkhat-nadam-1988">Sarkhat Nadam (1988)</a></li><li><a href="/film/nightmare-1989">Nightmare (1989)</a></li><li><a href="/film/the-fair-1989">The Fair (1989)</a></li><li><a href="/film/days-of-anger-1989">Days Of Anger (1989)</a></li><li><a href="/film/alexandria-again-and-forever-1989">Alexandria Again and Forever (1989)</a></li><li><a href="/film/lady-of-cairo-1990">Lady of Cairo (1990)</a></li><li><a href="/film/one-woman-is-not-enough-1990">One Woman Is Not Enough (1990)</a></li><li><a href="/film/the-devil-s-island-1990">The Devil&#39;s Island (1990)</a></li><li><a href="/film/the-shepherd-and-the-women-1991">The Shepherd and the Women (1991)</a></li><li><a href="/film/the-ruthless-1992">The Ruthless (1992)</a></li><li><a href="/film/dilapidated-woman-1992">Dilapidated Woman (1992)</a></li><li><a href="/film/the-forgotten-1993">The Forgotten (1993)</a></li><li><a href="/film/mercedes-1993">Mercedes (1993)</a></li><li><a href="/film/strawberry-war-1994">Strawberry War (1994)</a></li><li><a href="/film/the-emigrant-1994">The Emigrant (1994)</a></li><li><a href="/film/an-affair-1996">An Affair (1996)</a></li><li><a href="/film/the-mushroom-1997">The Mushroom (1997)</a></li><li><a href="/film/a-message-to-the-governor-1998">A Message to the Governor (1998)</a></li><li><a href="/film/dantela-1998">Dantela (1998)</a></li><li><a href="/film/hassan-and-aziza-national-security-case-1999">Hassan and Aziza : National Security Case (1999)</a></li><li><a href="/film/night-chat-1999">Night Chat (1999)</a></li></ul></div></div>
+    
+  </body>
 </html>

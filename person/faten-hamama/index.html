@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Faten Hamama</title>
 <meta name="description" content="Faten Hamama: the 92 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Faten Hamama">
 <meta property="og:description" content="Faten Hamama: the 92 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Faten Hamama">
-<meta name="twitter:description" content="Faten Hamama: the 92 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/faten-hamama/">
 <meta property="og:url" content="https://notes-film.github.io/person/faten-hamama/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Faten Hamama">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Faten Hamama</bdi></h1><p>92 films in the Notes Book catalogue.</p><ul><li><a href="/film/the-open-door-1963"><bdi>The Open Door (1963)</bdi></a></li><li><a href="/film/happy-day-1940"><bdi>Happy Day (1940)</bdi></a></li><li><a href="/film/a-bullet-in-the-heart-1944"><bdi>A Bullet in the Heart (1944)</bdi></a></li><li><a href="/film/the-beginning-of-the-month-1945"><bdi>The beginning of the month (1945)</bdi></a></li><li><a href="/film/angels-in-hell-1946"><bdi>Angels in Hell (1946)</bdi></a></li><li><a href="/film/dunia-1946"><bdi>Dunia (1946)</bdi></a></li><li><a href="/film/malak-alrahma-1946"><bdi>Malak alrahma (1946)</bdi></a></li><li><a href="/film/the-white-angel-1946"><bdi>The white angel (1946)</bdi></a></li><li><a href="/film/film-1947"><bdi>الهانم (1947)</bdi></a></li><li><a href="/film/light-from-the-sky-1947"><bdi>Light from the sky (1947)</bdi></a></li><li><a href="/film/the-red-mask-1947"><bdi>The red mask (1947)</bdi></a></li><li><a href="/film/she-was-an-angel-1947"><bdi>She was an angel (1947)</bdi></a></li><li><a href="/film/the-little-millionaire-1948"><bdi>The Little Millionaire (1948)</bdi></a></li><li><a href="/film/punishment-1948"><bdi>Punishment (1948)</bdi></a></li><li><a href="/film/confused-life-1948"><bdi>Confused life (1948)</bdi></a></li><li><a href="/film/khulud-1948"><bdi>Khulud (1948)</bdi></a></li><li><a href="/film/abu-zeid-el-hilali-1947"><bdi>Abu Zeid el Hilali (1947)</bdi></a></li><li><a href="/film/film-1948-4"><bdi>الحلقة المفقودة (1948)</bdi></a></li><li><a href="/film/towards-glory-1948"><bdi>Towards glory (1948)</bdi></a></li><li><a href="/film/chair-of-confession-1949"><bdi>Chair of Confession (1949)</bdi></a></li><li><a href="/film/the-lady-of-the-house-1949"><bdi>The Lady of the House (1949)</bdi></a></li><li><a href="/film/every-house-has-a-man-1949"><bdi>Every house has a man (1949)</bdi></a></li><li><a href="/film/the-two-orphans-1948"><bdi>The Two Orphans (1948)</bdi></a></li><li><a href="/film/bayoumi-afandi-1949"><bdi>Bayoumi Afandi (1949)</bdi></a></li><li><a href="/film/i-am-the-past-1950"><bdi>I Am the Past (1950)</bdi></a></li><li><a href="/film/zalamoni-el-nas-1950"><bdi>Zalamoni El Nas (1950)</bdi></a></li><li><a href="/film/baba-amin-1950"><bdi>Baba Amin (1950)</bdi></a></li><li><a href="/film/ethics-for-sale-1950"><bdi>Ethics for Sale (1950)</bdi></a></li><li><a href="/film/ana-bint-nass-1951"><bdi>Ana bint Nass (1951)</bdi></a></li><li><a href="/film/film-1951-6"><bdi>أشكى لمين (1951)</bdi></a></li><li><a href="/film/farewell-my-love-1951"><bdi>Farewell My Love (1951)</bdi></a></li><li><a href="/film/people-s-secrets-1951"><bdi>People&#39;s secrets (1951)</bdi></a></li><li><a href="/film/orphans-money-1952"><bdi>Orphans&#39; money (1952)</bdi></a></li><li><a href="/film/lak-yom-ya-zalem-1951"><bdi>Lak Yom Ya Zalem (1951)</bdi></a></li><li><a href="/film/professor-fatima-1952"><bdi>Professor Fatima (1952)</bdi></a></li><li><a href="/film/the-great-clown-1952"><bdi>The Great Clown (1952)</bdi></a></li><li><a href="/film/isalu-kalbi-1952"><bdi>Isalu kalbi (1952)</bdi></a></li><li><a href="/film/cup-of-torment-1952"><bdi>Cup of torment (1952)</bdi></a></li><li><a href="/film/the-time-of-miracles-1952"><bdi>The Time of Miracles (1952)</bdi></a></li><li><a href="/film/el-zuhur-el-fatina-1952"><bdi>El Zuhur El Fatina (1952)</bdi></a></li><li><a href="/film/house-no-13-1952"><bdi>House No. 13 (1952)</bdi></a></li><li><a href="/film/immortal-song-1952"><bdi>Immortal Song (1952)</bdi></a></li><li><a href="/film/aisha-1953"><bdi>Aisha (1953)</bdi></a></li><li><a href="/film/money-slaves-1953"><bdi>Money slaves (1953)</bdi></a></li><li><a href="/film/love-in-the-darkness-1953"><bdi>Love In The Darkness (1953)</bdi></a></li><li><a href="/film/after-the-farewell-1953"><bdi>After the Farewell (1953)</bdi></a></li><li><a href="/film/appointment-with-life-1953"><bdi>Appointment with Life (1953)</bdi></a></li><li><a href="/film/qolob-el-nas-1954"><bdi>Qolob El Nas (1954)</bdi></a></li><li><a href="/film/al-malak-al-zalem-1954"><bdi>Al-Malak Al-Zalem (1954)</bdi></a></li><li><a href="/film/always-with-you-1954"><bdi>Always With You (1954)</bdi></a></li><li><a href="/film/traces-in-the-sand-1954"><bdi>Traces in the Sand (1954)</bdi></a></li><li><a href="/film/appointment-with-happiness-1954"><bdi>Appointment with Happiness (1954)</bdi></a></li><li><a href="/film/god-is-on-our-side-1955"><bdi>God Is on Our Side (1955)</bdi></a></li><li><a href="/film/pity-my-tears-1954"><bdi>Pity My Tears (1954)</bdi></a></li><li><a href="/film/our-best-days-1955"><bdi>Our Best Days (1955)</bdi></a></li><li><a href="/film/love-and-tears-1955"><bdi>Love and Tears (1955)</bdi></a></li><li><a href="/film/appointment-with-love-1956"><bdi>Appointment with Love (1956)</bdi></a></li><li><a href="/film/ways-of-the-heart-1956"><bdi>Ways of the Heart (1956)</bdi></a></li><li><a href="/film/land-of-peace-1957"><bdi>Land of Peace (1957)</bdi></a></li><li><a href="/film/i-ll-never-cry-1957"><bdi>I&#39;ll Never Cry (1957)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Faten Hamama</bdi></h1><p>92 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/the-open-door-1963">The Open Door (1963)</a></li><li><a href="/film/happy-day-1940">Happy Day (1940)</a></li><li><a href="/film/a-bullet-in-the-heart-1944">A Bullet in the Heart (1944)</a></li><li><a href="/film/the-beginning-of-the-month-1945">The beginning of the month (1945)</a></li><li><a href="/film/angels-in-hell-1946">Angels in Hell (1946)</a></li><li><a href="/film/dunia-1946">Dunia (1946)</a></li><li><a href="/film/malak-alrahma-1946">Malak alrahma (1946)</a></li><li><a href="/film/the-white-angel-1946">The white angel (1946)</a></li><li><a href="/film/film-1947">الهانم (1947)</a></li><li><a href="/film/light-from-the-sky-1947">Light from the sky (1947)</a></li><li><a href="/film/the-red-mask-1947">The red mask (1947)</a></li><li><a href="/film/she-was-an-angel-1947">She was an angel (1947)</a></li><li><a href="/film/the-little-millionaire-1948">The Little Millionaire (1948)</a></li><li><a href="/film/punishment-1948">Punishment (1948)</a></li><li><a href="/film/confused-life-1948">Confused life (1948)</a></li><li><a href="/film/khulud-1948">Khulud (1948)</a></li><li><a href="/film/abu-zeid-el-hilali-1947">Abu Zeid el Hilali (1947)</a></li><li><a href="/film/film-1948-4">الحلقة المفقودة (1948)</a></li><li><a href="/film/towards-glory-1948">Towards glory (1948)</a></li><li><a href="/film/chair-of-confession-1949">Chair of Confession (1949)</a></li><li><a href="/film/the-lady-of-the-house-1949">The Lady of the House (1949)</a></li><li><a href="/film/every-house-has-a-man-1949">Every house has a man (1949)</a></li><li><a href="/film/the-two-orphans-1948">The Two Orphans (1948)</a></li><li><a href="/film/bayoumi-afandi-1949">Bayoumi Afandi (1949)</a></li><li><a href="/film/i-am-the-past-1950">I Am the Past (1950)</a></li><li><a href="/film/zalamoni-el-nas-1950">Zalamoni El Nas (1950)</a></li><li><a href="/film/baba-amin-1950">Baba Amin (1950)</a></li><li><a href="/film/ethics-for-sale-1950">Ethics for Sale (1950)</a></li><li><a href="/film/ana-bint-nass-1951">Ana bint Nass (1951)</a></li><li><a href="/film/film-1951-6">أشكى لمين (1951)</a></li><li><a href="/film/farewell-my-love-1951">Farewell My Love (1951)</a></li><li><a href="/film/people-s-secrets-1951">People&#39;s secrets (1951)</a></li><li><a href="/film/orphans-money-1952">Orphans&#39; money (1952)</a></li><li><a href="/film/lak-yom-ya-zalem-1951">Lak Yom Ya Zalem (1951)</a></li><li><a href="/film/professor-fatima-1952">Professor Fatima (1952)</a></li><li><a href="/film/the-great-clown-1952">The Great Clown (1952)</a></li><li><a href="/film/isalu-kalbi-1952">Isalu kalbi (1952)</a></li><li><a href="/film/cup-of-torment-1952">Cup of torment (1952)</a></li><li><a href="/film/the-time-of-miracles-1952">The Time of Miracles (1952)</a></li><li><a href="/film/el-zuhur-el-fatina-1952">El Zuhur El Fatina (1952)</a></li><li><a href="/film/house-no-13-1952">House No. 13 (1952)</a></li><li><a href="/film/immortal-song-1952">Immortal Song (1952)</a></li><li><a href="/film/aisha-1953">Aisha (1953)</a></li><li><a href="/film/money-slaves-1953">Money slaves (1953)</a></li><li><a href="/film/love-in-the-darkness-1953">Love In The Darkness (1953)</a></li><li><a href="/film/after-the-farewell-1953">After the Farewell (1953)</a></li><li><a href="/film/appointment-with-life-1953">Appointment with Life (1953)</a></li><li><a href="/film/qolob-el-nas-1954">Qolob El Nas (1954)</a></li><li><a href="/film/al-malak-al-zalem-1954">Al-Malak Al-Zalem (1954)</a></li><li><a href="/film/always-with-you-1954">Always With You (1954)</a></li><li><a href="/film/traces-in-the-sand-1954">Traces in the Sand (1954)</a></li><li><a href="/film/appointment-with-happiness-1954">Appointment with Happiness (1954)</a></li><li><a href="/film/god-is-on-our-side-1955">God Is on Our Side (1955)</a></li><li><a href="/film/pity-my-tears-1954">Pity My Tears (1954)</a></li><li><a href="/film/our-best-days-1955">Our Best Days (1955)</a></li><li><a href="/film/love-and-tears-1955">Love and Tears (1955)</a></li><li><a href="/film/appointment-with-love-1956">Appointment with Love (1956)</a></li><li><a href="/film/ways-of-the-heart-1956">Ways of the Heart (1956)</a></li><li><a href="/film/land-of-peace-1957">Land of Peace (1957)</a></li><li><a href="/film/i-ll-never-cry-1957">I&#39;ll Never Cry (1957)</a></li></ul></div></div>
+    
+  </body>
 </html>

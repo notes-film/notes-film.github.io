@@ -2,65 +2,35 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Alfred Molina</title>
-<meta name="description" content="Alfred Molina: the 67 films they appear in on Notes Book, with cast, year and details.">
+<meta name="description" content="Alfred Molina: the 68 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Notes Book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Alfred Molina">
-<meta property="og:description" content="Alfred Molina: the 67 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Alfred Molina">
-<meta name="twitter:description" content="Alfred Molina: the 67 films they appear in on Notes Book, with cast, year and details.">
+<meta property="og:description" content="Alfred Molina: the 68 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/alfred-molina/">
 <meta property="og:url" content="https://notes-film.github.io/person/alfred-molina/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Alfred Molina">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Alfred Molina</bdi></h1><p>67 films in the Notes Book catalogue.</p><ul><li><a href="/film/the-normal-heart-2014"><bdi>The Normal Heart (2014)</bdi></a></li><li><a href="/film/the-instigators-2024"><bdi>The Instigators (2024)</bdi></a></li><li><a href="/film/wonder-woman-2009"><bdi>Wonder Woman (2009)</bdi></a></li><li><a href="/film/strange-magic-2015"><bdi>Strange Magic (2015)</bdi></a></li><li><a href="/film/a-family-man-2016"><bdi>A Family Man (2016)</bdi></a></li><li><a href="/film/message-from-the-king-2017"><bdi>Message from the King (2017)</bdi></a></li><li><a href="/film/the-man-who-knew-too-little-1997"><bdi>The Man Who Knew Too Little (1997)</bdi></a></li><li><a href="/film/spider-man-no-way-home-2021"><bdi>Spider-Man: No Way Home (2021)</bdi></a></li><li><a href="/film/spider-man-2-2004"><bdi>Spider-Man 2 (2004)</bdi></a></li><li><a href="/film/frozen-ii-2019"><bdi>Frozen II (2019)</bdi></a></li><li><a href="/film/the-da-vinci-code-2006"><bdi>The Da Vinci Code (2006)</bdi></a></li><li><a href="/film/rango-2011"><bdi>Rango (2011)</bdi></a></li><li><a href="/film/prince-of-persia-the-sands-of-time-2010"><bdi>Prince of Persia: The Sands of Time (2010)</bdi></a></li><li><a href="/film/the-sorcerer-s-apprentice-2010"><bdi>The Sorcerer&#39;s Apprentice (2010)</bdi></a></li><li><a href="/film/identity-2003"><bdi>Identity (2003)</bdi></a></li><li><a href="/film/chocolat-2000"><bdi>Chocolat (2000)</bdi></a></li><li><a href="/film/abduction-2011"><bdi>Abduction (2011)</bdi></a></li><li><a href="/film/frida-2002"><bdi>Frida (2002)</bdi></a></li><li><a href="/film/species-1995"><bdi>Species (1995)</bdi></a></li><li><a href="/film/an-education-2009"><bdi>An Education (2009)</bdi></a></li><li><a href="/film/maverick-1994"><bdi>Maverick (1994)</bdi></a></li><li><a href="/film/secret-in-their-eyes-2015"><bdi>Secret in Their Eyes (2015)</bdi></a></li><li><a href="/film/the-pink-panther-2-2009"><bdi>The Pink Panther 2 (2009)</bdi></a></li><li><a href="/film/ladyhawke-1985"><bdi>Ladyhawke (1985)</bdi></a></li><li><a href="/film/whiskey-tango-foxtrot-2016"><bdi>Whiskey Tango Foxtrot (2016)</bdi></a></li><li><a href="/film/remarkably-bright-creatures-2026"><bdi>Remarkably Bright Creatures (2026)</bdi></a></li><li><a href="/film/justice-league-dark-2017"><bdi>Justice League Dark (2017)</bdi></a></li><li><a href="/film/don-t-let-go-2019"><bdi>Don&#39;t Let Go (2019)</bdi></a></li><li><a href="/film/harold-and-the-purple-crayon-2024"><bdi>Harold and the Purple Crayon (2024)</bdi></a></li><li><a href="/film/not-without-my-daughter-1991"><bdi>Not Without My Daughter (1991)</bdi></a></li><li><a href="/film/trollhunters-rise-of-the-titans-2021"><bdi>Trollhunters: Rise of the Titans (2021)</bdi></a></li><li><a href="/film/love-is-strange-2014"><bdi>Love Is Strange (2014)</bdi></a></li><li><a href="/film/the-truth-about-emanuel-2013"><bdi>The Truth About Emanuel (2013)</bdi></a></li><li><a href="/film/chill-out-scooby-doo-2007"><bdi>Chill Out, Scooby-Doo! (2007)</bdi></a></li><li><a href="/film/justin-and-the-knights-of-valour-2013"><bdi>Justin and the Knights of Valour (2013)</bdi></a></li><li><a href="/film/luther-2003"><bdi>Luther (2003)</bdi></a></li><li><a href="/film/the-water-man-2020"><bdi>The Water Man (2020)</bdi></a></li><li><a href="/film/the-hoax-2006"><bdi>The Hoax (2006)</bdi></a></li><li><a href="/film/silk-2007"><bdi>Silk (2007)</bdi></a></li><li><a href="/film/before-and-after-1996"><bdi>Before and After (1996)</bdi></a></li><li><a href="/film/hey-arnold-the-jungle-movie-2018"><bdi>Hey Arnold! The Jungle Movie (2018)</bdi></a></li><li><a href="/film/dudley-do-right-1999"><bdi>Dudley Do-Right (1999)</bdi></a></li><li><a href="/film/kahlil-gibran-s-the-prophet-2014"><bdi>Kahlil Gibran&#39;s The Prophet (2014)</bdi></a></li><li><a href="/film/as-you-like-it-2006"><bdi>As You Like It (2006)</bdi></a></li><li><a href="/film/anna-karenina-1997"><bdi>Anna Karenina (1997)</bdi></a></li><li><a href="/film/white-fang-2-myth-of-the-white-wolf-1994"><bdi>White Fang 2: Myth of the White Wolf (1994)</bdi></a></li><li><a href="/film/hideaway-1995"><bdi>Hideaway (1995)</bdi></a></li><li><a href="/film/spider-man-all-roads-lead-to-no-way-home-2022"><bdi>Spider-Man: All Roads Lead to No Way Home (2022)</bdi></a></li><li><a href="/film/saint-judy-2018"><bdi>Saint Judy (2018)</bdi></a></li><li><a href="/film/undertaking-betty-2002"><bdi>Undertaking Betty (2002)</bdi></a></li><li><a href="/film/nothing-like-the-holidays-2008"><bdi>Nothing Like the Holidays (2008)</bdi></a></li><li><a href="/film/the-devil-has-a-name-2019"><bdi>The Devil Has a Name (2019)</bdi></a></li><li><a href="/film/murder-on-the-orient-express-2001"><bdi>Murder on the Orient Express (2001)</bdi></a></li><li><a href="/film/the-forger-2011"><bdi>The Forger (2011)</bdi></a></li><li><a href="/film/the-lodger-2009"><bdi>The Lodger (2009)</bdi></a></li><li><a href="/film/swelter-2014"><bdi>Swelter (2014)</bdi></a></li><li><a href="/film/prick-up-your-ears-1987"><bdi>Prick Up Your Ears (1987)</bdi></a></li><li><a href="/film/we-ll-never-have-paris-2014"><bdi>We&#39;ll Never Have Paris (2014)</bdi></a></li><li><a href="/film/donald-trump-s-the-art-of-the-deal-the-movie-2016"><bdi>Donald Trump&#39;s The Art of the Deal: The Movie (2016)</bdi></a></li><li><a href="/film/mojave-moon-1996"><bdi>Mojave Moon (1996)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Alfred Molina</bdi></h1><p>68 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/the-normal-heart-2014">The Normal Heart (2014)</a></li><li><a href="/film/the-instigators-2024">The Instigators (2024)</a></li><li><a href="/film/wonder-woman-2009">Wonder Woman (2009)</a></li><li><a href="/film/strange-magic-2015">Strange Magic (2015)</a></li><li><a href="/film/a-family-man-2016">A Family Man (2016)</a></li><li><a href="/film/message-from-the-king-2017">Message from the King (2017)</a></li><li><a href="/film/the-man-who-knew-too-little-1997">The Man Who Knew Too Little (1997)</a></li><li><a href="/film/spider-man-no-way-home-2021">Spider-Man: No Way Home (2021)</a></li><li><a href="/film/spider-man-2-2004">Spider-Man 2 (2004)</a></li><li><a href="/film/frozen-ii-2019">Frozen II (2019)</a></li><li><a href="/film/the-da-vinci-code-2006">The Da Vinci Code (2006)</a></li><li><a href="/film/rango-2011">Rango (2011)</a></li><li><a href="/film/prince-of-persia-the-sands-of-time-2010">Prince of Persia: The Sands of Time (2010)</a></li><li><a href="/film/the-sorcerer-s-apprentice-2010">The Sorcerer&#39;s Apprentice (2010)</a></li><li><a href="/film/identity-2003">Identity (2003)</a></li><li><a href="/film/chocolat-2000">Chocolat (2000)</a></li><li><a href="/film/abduction-2011">Abduction (2011)</a></li><li><a href="/film/frida-2002">Frida (2002)</a></li><li><a href="/film/species-1995">Species (1995)</a></li><li><a href="/film/an-education-2009">An Education (2009)</a></li><li><a href="/film/maverick-1994">Maverick (1994)</a></li><li><a href="/film/secret-in-their-eyes-2015">Secret in Their Eyes (2015)</a></li><li><a href="/film/the-pink-panther-2-2009">The Pink Panther 2 (2009)</a></li><li><a href="/film/ladyhawke-1985">Ladyhawke (1985)</a></li><li><a href="/film/whiskey-tango-foxtrot-2016">Whiskey Tango Foxtrot (2016)</a></li><li><a href="/film/remarkably-bright-creatures-2026">Remarkably Bright Creatures (2026)</a></li><li><a href="/film/justice-league-dark-2017">Justice League Dark (2017)</a></li><li><a href="/film/don-t-let-go-2019">Don&#39;t Let Go (2019)</a></li><li><a href="/film/harold-and-the-purple-crayon-2024">Harold and the Purple Crayon (2024)</a></li><li><a href="/film/not-without-my-daughter-1991">Not Without My Daughter (1991)</a></li><li><a href="/film/trollhunters-rise-of-the-titans-2021">Trollhunters: Rise of the Titans (2021)</a></li><li><a href="/film/love-is-strange-2014">Love Is Strange (2014)</a></li><li><a href="/film/the-truth-about-emanuel-2013">The Truth About Emanuel (2013)</a></li><li><a href="/film/chill-out-scooby-doo-2007">Chill Out, Scooby-Doo! (2007)</a></li><li><a href="/film/justin-and-the-knights-of-valour-2013">Justin and the Knights of Valour (2013)</a></li><li><a href="/film/luther-2003">Luther (2003)</a></li><li><a href="/film/the-water-man-2020">The Water Man (2020)</a></li><li><a href="/film/the-hoax-2006">The Hoax (2006)</a></li><li><a href="/film/silk-2007">Silk (2007)</a></li><li><a href="/film/before-and-after-1996">Before and After (1996)</a></li><li><a href="/film/hey-arnold-the-jungle-movie-2018">Hey Arnold! The Jungle Movie (2018)</a></li><li><a href="/film/dudley-do-right-1999">Dudley Do-Right (1999)</a></li><li><a href="/film/kahlil-gibran-s-the-prophet-2014">Kahlil Gibran&#39;s The Prophet (2014)</a></li><li><a href="/film/as-you-like-it-2006">As You Like It (2006)</a></li><li><a href="/film/anna-karenina-1997">Anna Karenina (1997)</a></li><li><a href="/film/white-fang-2-myth-of-the-white-wolf-1994">White Fang 2: Myth of the White Wolf (1994)</a></li><li><a href="/film/hideaway-1995">Hideaway (1995)</a></li><li><a href="/film/spider-man-all-roads-lead-to-no-way-home-2022">Spider-Man: All Roads Lead to No Way Home (2022)</a></li><li><a href="/film/saint-judy-2018">Saint Judy (2018)</a></li><li><a href="/film/undertaking-betty-2002">Undertaking Betty (2002)</a></li><li><a href="/film/nothing-like-the-holidays-2008">Nothing Like the Holidays (2008)</a></li><li><a href="/film/the-devil-has-a-name-2019">The Devil Has a Name (2019)</a></li><li><a href="/film/murder-on-the-orient-express-2001">Murder on the Orient Express (2001)</a></li><li><a href="/film/the-forger-2011">The Forger (2011)</a></li><li><a href="/film/the-lodger-2009">The Lodger (2009)</a></li><li><a href="/film/swelter-2014">Swelter (2014)</a></li><li><a href="/film/prick-up-your-ears-1987">Prick Up Your Ears (1987)</a></li><li><a href="/film/we-ll-never-have-paris-2014">We&#39;ll Never Have Paris (2014)</a></li><li><a href="/film/donald-trump-s-the-art-of-the-deal-the-movie-2016">Donald Trump&#39;s The Art of the Deal: The Movie (2016)</a></li><li><a href="/film/mojave-moon-1996">Mojave Moon (1996)</a></li></ul></div></div>
+    
+  </body>
 </html>

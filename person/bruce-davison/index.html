@@ -2,65 +2,35 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Bruce Davison</title>
-<meta name="description" content="Bruce Davison: the 47 films they appear in on Notes Book, with cast, year and details.">
+<meta name="description" content="Bruce Davison: the 50 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Notes Book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Bruce Davison">
-<meta property="og:description" content="Bruce Davison: the 47 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Bruce Davison">
-<meta name="twitter:description" content="Bruce Davison: the 47 films they appear in on Notes Book, with cast, year and details.">
+<meta property="og:description" content="Bruce Davison: the 50 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/bruce-davison/">
 <meta property="og:url" content="https://notes-film.github.io/person/bruce-davison/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Bruce Davison">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Bruce Davison</bdi></h1><p>47 films in the Notes Book catalogue.</p><ul><li><a href="/film/short-cuts-1993"><bdi>Short Cuts (1993)</bdi></a></li><li><a href="/film/the-lords-of-salem-2013"><bdi>The Lords of Salem (2013)</bdi></a></li><li><a href="/film/justice-league-crisis-on-two-earths-2010"><bdi>Justice League: Crisis on Two Earths (2010)</bdi></a></li><li><a href="/film/spies-like-us-1985"><bdi>Spies Like Us (1985)</bdi></a></li><li><a href="/film/breach-2007"><bdi>Breach (2007)</bdi></a></li><li><a href="/film/high-crimes-2002"><bdi>High Crimes (2002)</bdi></a></li><li><a href="/film/the-crucible-1996"><bdi>The Crucible (1996)</bdi></a></li><li><a href="/film/paulie-1998"><bdi>Paulie (1998)</bdi></a></li><li><a href="/film/the-librarian-the-curse-of-the-judas-chalice-2008"><bdi>The Librarian: The Curse of the Judas Chalice (2008)</bdi></a></li><li><a href="/film/runaway-jury-2003"><bdi>Runaway Jury (2003)</bdi></a></li><li><a href="/film/titanic-ii-2010"><bdi>Titanic II (2010)</bdi></a></li><li><a href="/film/crazy-beautiful-2001"><bdi>Crazy/Beautiful (2001)</bdi></a></li><li><a href="/film/six-degrees-of-separation-1993"><bdi>Six Degrees of Separation (1993)</bdi></a></li><li><a href="/film/the-cure-1995"><bdi>The Cure (1995)</bdi></a></li><li><a href="/film/dahmer-2002"><bdi>Dahmer (2002)</bdi></a></li><li><a href="/film/the-manor-2021"><bdi>The Manor (2021)</bdi></a></li><li><a href="/film/at-first-sight-1999"><bdi>At First Sight (1999)</bdi></a></li><li><a href="/film/words-and-pictures-2014"><bdi>Words and Pictures (2014)</bdi></a></li><li><a href="/film/x-men-the-mutant-watch-2000"><bdi>X-Men: The Mutant Watch (2000)</bdi></a></li><li><a href="/film/9-11-2017"><bdi>9/11 (2017)</bdi></a></li><li><a href="/film/summer-catch-2001"><bdi>Summer Catch (2001)</bdi></a></li><li><a href="/film/crimes-of-passion-1984"><bdi>Crimes of Passion (1984)</bdi></a></li><li><a href="/film/arctic-blast-2010"><bdi>Arctic Blast (2010)</bdi></a></li><li><a href="/film/the-good-neighbor-2022"><bdi>The Good Neighbor (2022)</bdi></a></li><li><a href="/film/christmas-at-the-plaza-2019"><bdi>Christmas at the Plaza (2019)</bdi></a></li><li><a href="/film/megafault-2009"><bdi>MegaFault (2009)</bdi></a></li><li><a href="/film/ulzana-s-raid-1972"><bdi>Ulzana&#39;s Raid (1972)</bdi></a></li><li><a href="/film/earth-s-final-hours-2011"><bdi>Earth&#39;s Final Hours (2011)</bdi></a></li><li><a href="/film/knight-rider-2008"><bdi>Knight Rider (2008)</bdi></a></li><li><a href="/film/itsy-bitsy-2019"><bdi>Itsy Bitsy (2019)</bdi></a></li><li><a href="/film/far-from-home-the-adventures-of-yellow-dog-1995"><bdi>Far from Home: The Adventures of Yellow Dog (1995)</bdi></a></li><li><a href="/film/suitable-flesh-2023"><bdi>Suitable Flesh (2023)</bdi></a></li><li><a href="/film/willard-1971"><bdi>Willard (1971)</bdi></a></li><li><a href="/film/longtime-companion-1989"><bdi>Longtime Companion (1989)</bdi></a></li><li><a href="/film/we-still-say-grace-2020"><bdi>We Still Say Grace (2020)</bdi></a></li><li><a href="/film/grace-of-my-heart-1996"><bdi>Grace of My Heart (1996)</bdi></a></li><li><a href="/film/the-line-2009"><bdi>The Line (2009)</bdi></a></li><li><a href="/film/love-locks-2017"><bdi>Love Locks (2017)</bdi></a></li><li><a href="/film/last-summer-1969"><bdi>Last Summer (1969)</bdi></a></li><li><a href="/film/a-golden-christmas-2009"><bdi>A Golden Christmas (2009)</bdi></a></li><li><a href="/film/along-came-the-devil-2018"><bdi>Along Came the Devil (2018)</bdi></a></li><li><a href="/film/the-wave-1981"><bdi>The Wave (1981)</bdi></a></li><li><a href="/film/the-misfit-brigade-1987"><bdi>The Misfit Brigade (1987)</bdi></a></li><li><a href="/film/along-came-the-devil-ii-2019"><bdi>Along Came the Devil II (2019)</bdi></a></li><li><a href="/film/corbin-nash-2018"><bdi>Corbin Nash (2018)</bdi></a></li><li><a href="/film/the-millionaire-tour-2012"><bdi>The Millionaire Tour (2012)</bdi></a></li><li><a href="/film/bigfoot-2012"><bdi>Bigfoot (2012)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Bruce Davison</bdi></h1><p>50 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/short-cuts-1993">Short Cuts (1993)</a></li><li><a href="/film/the-lords-of-salem-2013">The Lords of Salem (2013)</a></li><li><a href="/film/justice-league-crisis-on-two-earths-2010">Justice League: Crisis on Two Earths (2010)</a></li><li><a href="/film/spies-like-us-1985">Spies Like Us (1985)</a></li><li><a href="/film/breach-2007">Breach (2007)</a></li><li><a href="/film/high-crimes-2002">High Crimes (2002)</a></li><li><a href="/film/the-crucible-1996">The Crucible (1996)</a></li><li><a href="/film/paulie-1998">Paulie (1998)</a></li><li><a href="/film/the-librarian-the-curse-of-the-judas-chalice-2008">The Librarian: The Curse of the Judas Chalice (2008)</a></li><li><a href="/film/runaway-jury-2003">Runaway Jury (2003)</a></li><li><a href="/film/titanic-ii-2010">Titanic II (2010)</a></li><li><a href="/film/crazy-beautiful-2001">Crazy/Beautiful (2001)</a></li><li><a href="/film/six-degrees-of-separation-1993">Six Degrees of Separation (1993)</a></li><li><a href="/film/the-cure-1995">The Cure (1995)</a></li><li><a href="/film/dahmer-2002">Dahmer (2002)</a></li><li><a href="/film/the-manor-2021">The Manor (2021)</a></li><li><a href="/film/at-first-sight-1999">At First Sight (1999)</a></li><li><a href="/film/words-and-pictures-2014">Words and Pictures (2014)</a></li><li><a href="/film/x-men-the-mutant-watch-2000">X-Men: The Mutant Watch (2000)</a></li><li><a href="/film/9-11-2017">9/11 (2017)</a></li><li><a href="/film/summer-catch-2001">Summer Catch (2001)</a></li><li><a href="/film/crimes-of-passion-1984">Crimes of Passion (1984)</a></li><li><a href="/film/arctic-blast-2010">Arctic Blast (2010)</a></li><li><a href="/film/the-good-neighbor-2022">The Good Neighbor (2022)</a></li><li><a href="/film/christmas-at-the-plaza-2019">Christmas at the Plaza (2019)</a></li><li><a href="/film/megafault-2009">MegaFault (2009)</a></li><li><a href="/film/ulzana-s-raid-1972">Ulzana&#39;s Raid (1972)</a></li><li><a href="/film/earth-s-final-hours-2011">Earth&#39;s Final Hours (2011)</a></li><li><a href="/film/knight-rider-2008">Knight Rider (2008)</a></li><li><a href="/film/itsy-bitsy-2019">Itsy Bitsy (2019)</a></li><li><a href="/film/far-from-home-the-adventures-of-yellow-dog-1995">Far from Home: The Adventures of Yellow Dog (1995)</a></li><li><a href="/film/suitable-flesh-2023">Suitable Flesh (2023)</a></li><li><a href="/film/willard-1971">Willard (1971)</a></li><li><a href="/film/longtime-companion-1989">Longtime Companion (1989)</a></li><li><a href="/film/we-still-say-grace-2020">We Still Say Grace (2020)</a></li><li><a href="/film/grace-of-my-heart-1996">Grace of My Heart (1996)</a></li><li><a href="/film/the-line-2009">The Line (2009)</a></li><li><a href="/film/love-locks-2017">Love Locks (2017)</a></li><li><a href="/film/last-summer-1969">Last Summer (1969)</a></li><li><a href="/film/a-golden-christmas-2009">A Golden Christmas (2009)</a></li><li><a href="/film/along-came-the-devil-2018">Along Came the Devil (2018)</a></li><li><a href="/film/the-wave-1981">The Wave (1981)</a></li><li><a href="/film/the-misfit-brigade-1987">The Misfit Brigade (1987)</a></li><li><a href="/film/along-came-the-devil-ii-2019">Along Came the Devil II (2019)</a></li><li><a href="/film/corbin-nash-2018">Corbin Nash (2018)</a></li><li><a href="/film/the-millionaire-tour-2012">The Millionaire Tour (2012)</a></li><li><a href="/film/bigfoot-2012">Bigfoot (2012)</a></li><li><a href="/film/camp-hell-2010">Camp Hell (2010)</a></li><li><a href="/film/mother-jugs-speed-1976">Mother, Jugs &amp; Speed (1976)</a></li><li><a href="/film/kingdom-hospital-2004">Kingdom Hospital (2004)</a></li></ul></div></div>
+    
+  </body>
 </html>

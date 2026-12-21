@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Ismail Yaseen</title>
 <meta name="description" content="Ismail Yaseen: the 161 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Ismail Yaseen">
 <meta property="og:description" content="Ismail Yaseen: the 161 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Ismail Yaseen">
-<meta name="twitter:description" content="Ismail Yaseen: the 161 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/ismail-yaseen/">
 <meta property="og:url" content="https://notes-film.github.io/person/ismail-yaseen/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Ismail Yaseen">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Ismail Yaseen</bdi></h1><p>161 films in the Notes Book catalogue.</p><ul><li><a href="/film/i-love-wrongdoing-1942"><bdi>I Love Wrongdoing (1942)</bdi></a></li><li><a href="/film/ali-baba-and-the-forty-thieves-1942"><bdi>Ali Baba and the Forty Thieves (1942)</bdi></a></li><li><a href="/film/call-of-the-heart-1943"><bdi>Call of the heart (1943)</bdi></a></li><li><a href="/film/call-of-blood-1943"><bdi>Call of blood (1943)</bdi></a></li><li><a href="/film/earis-alhina-1944"><bdi>Earis Alhina (1944)</bdi></a></li><li><a href="/film/love-from-heaven-1943"><bdi>Love From Heaven (1943)</bdi></a></li><li><a href="/film/naduja-1944"><bdi>Naduja (1944)</bdi></a></li><li><a href="/film/long-live-women-1944"><bdi>Long live women! (1944)</bdi></a></li><li><a href="/film/nour-al-din-and-the-three-sailors-1944"><bdi>Nour al-Din and the Three Sailors (1944)</bdi></a></li><li><a href="/film/el-mazaher-1945"><bdi>El Mazaher (1945)</bdi></a></li><li><a href="/film/laylat-al-jumea-1945"><bdi>Laylat Al-Jumea (1945)</bdi></a></li><li><a href="/film/film-1945-3"><bdi>البني آدم (1945)</bdi></a></li><li><a href="/film/casino-el-latafa-1945"><bdi>Casino el latafa (1945)</bdi></a></li><li><a href="/film/el-qersh-el-abyad-1945"><bdi>El Qersh El Abyad (1945)</bdi></a></li><li><a href="/film/serving-two-masters-1946"><bdi>Serving Two Masters (1946)</bdi></a></li><li><a href="/film/a-lebanese-at-the-university-1947"><bdi>A Lebanese at the university (1947)</bdi></a></li><li><a href="/film/the-love-of-my-life-1947"><bdi>The Love of My Life (1947)</bdi></a></li><li><a href="/film/bolbol-afandy-1948"><bdi>Bolbol Afandy (1948)</bdi></a></li><li><a href="/film/the-princess-of-the-island-1948"><bdi>The Princess of the Island (1948)</bdi></a></li><li><a href="/film/elsetat-afaret-1948"><bdi>Elsetat Afaret (1948)</bdi></a></li><li><a href="/film/film-1948-2"><bdi>صاحبة العمارة (1948)</bdi></a></li><li><a href="/film/soultanat-al-sahra-1947"><bdi>Soultanat al-sahra (1947)</bdi></a></li><li><a href="/film/love-and-madness-1948"><bdi>Love and madness (1948)</bdi></a></li><li><a href="/film/khulud-1948"><bdi>Khulud (1948)</bdi></a></li><li><a href="/film/narges-1948"><bdi>Narges (1948)</bdi></a></li><li><a href="/film/film-1947-5"><bdi>ابن عنتر (1947)</bdi></a></li><li><a href="/film/soul-and-body-1948"><bdi>Soul and body (1948)</bdi></a></li><li><a href="/film/film-1948-5"><bdi>خيال إمراة (1948)</bdi></a></li><li><a href="/film/i-love-you-only-1949"><bdi>I Love You Only (1949)</bdi></a></li><li><a href="/film/my-son-1949"><bdi>My son (1949)</bdi></a></li><li><a href="/film/kalam-el-nas-1949"><bdi>Kalam El Nas (1949)</bdi></a></li><li><a href="/film/el-masri-effendi-1949"><bdi>El Masri Effendi (1949)</bdi></a></li><li><a href="/film/anbar-1948"><bdi>Anbar (1948)</bdi></a></li><li><a href="/film/gawaher-1949"><bdi>Gawaher (1949)</bdi></a></li><li><a href="/film/ouqbal-el-bakari-1949"><bdi>Ouqbal El Bakari (1949)</bdi></a></li><li><a href="/film/agaza-fi-gohanam-1949"><bdi>Agaza Fi Gohanam (1949)</bdi></a></li><li><a href="/film/owner-of-few-piasters-1949"><bdi>Owner of Few Piasters (1949)</bdi></a></li><li><a href="/film/shari-al-bahlawan-1949"><bdi>Shari al-bahlawan (1949)</bdi></a></li><li><a href="/film/eid-night-1949"><bdi>Eid Night (1949)</bdi></a></li><li><a href="/film/tears-of-joy-1950"><bdi>Tears of joy (1950)</bdi></a></li><li><a href="/film/let-me-sing-1950"><bdi>Let me sing (1950)</bdi></a></li><li><a href="/film/mandil-al-helw-1949"><bdi>Mandil Al-Helw (1949)</bdi></a></li><li><a href="/film/makansh-aal-baal-1950"><bdi>Makansh Aal Baal (1950)</bdi></a></li><li><a href="/film/mughamarat-khadra-1950"><bdi>Mughamarat Khadra (1950)</bdi></a></li><li><a href="/film/the-millionaire-1950"><bdi>The Millionaire (1950)</bdi></a></li><li><a href="/film/fatma-marika-rachel-1949"><bdi>Fatma, Marika &amp; Rachel (1949)</bdi></a></li><li><a href="/film/miss-mama-1950"><bdi>Miss Mama (1950)</bdi></a></li><li><a href="/film/the-wedding-night-1950"><bdi>The Wedding Night (1950)</bdi></a></li><li><a href="/film/el-batal-1950"><bdi>El-Batal (1950)</bdi></a></li><li><a href="/film/felfel-1950"><bdi>Felfel (1950)</bdi></a></li><li><a href="/film/the-much-loved-one-1950"><bdi>The Much-Loved One (1950)</bdi></a></li><li><a href="/film/the-last-lie-1950"><bdi>The Last Lie (1950)</bdi></a></li><li><a href="/film/set-elhosn-1950"><bdi>Set Elhosn (1950)</bdi></a></li><li><a href="/film/mashghul-bghyriun-1951"><bdi>mashghul bghyriun (1951)</bdi></a></li><li><a href="/film/the-7th-wife-1950"><bdi>The 7th Wife (1950)</bdi></a></li><li><a href="/film/almelm-bilabal-1951"><bdi>Almelm bilabal (1951)</bdi></a></li><li><a href="/film/fil-hawa-sawa-1951"><bdi>Fil Hawa Sawa (1951)</bdi></a></li><li><a href="/film/my-dear-soso-1951"><bdi>My dear Soso (1951)</bdi></a></li><li><a href="/film/adam-and-eve-1951"><bdi>Adam and Eve (1951)</bdi></a></li><li><a href="/film/love-in-danger-1951"><bdi>Love in danger (1951)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Ismail Yaseen</bdi></h1><p>161 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/i-love-wrongdoing-1942">I Love Wrongdoing (1942)</a></li><li><a href="/film/ali-baba-and-the-forty-thieves-1942">Ali Baba and the Forty Thieves (1942)</a></li><li><a href="/film/call-of-the-heart-1943">Call of the heart (1943)</a></li><li><a href="/film/call-of-blood-1943">Call of blood (1943)</a></li><li><a href="/film/earis-alhina-1944">Earis Alhina (1944)</a></li><li><a href="/film/love-from-heaven-1943">Love From Heaven (1943)</a></li><li><a href="/film/naduja-1944">Naduja (1944)</a></li><li><a href="/film/long-live-women-1944">Long live women! (1944)</a></li><li><a href="/film/nour-al-din-and-the-three-sailors-1944">Nour al-Din and the Three Sailors (1944)</a></li><li><a href="/film/el-mazaher-1945">El Mazaher (1945)</a></li><li><a href="/film/laylat-al-jumea-1945">Laylat Al-Jumea (1945)</a></li><li><a href="/film/film-1945-3">البني آدم (1945)</a></li><li><a href="/film/casino-el-latafa-1945">Casino el latafa (1945)</a></li><li><a href="/film/el-qersh-el-abyad-1945">El Qersh El Abyad (1945)</a></li><li><a href="/film/serving-two-masters-1946">Serving Two Masters (1946)</a></li><li><a href="/film/a-lebanese-at-the-university-1947">A Lebanese at the university (1947)</a></li><li><a href="/film/the-love-of-my-life-1947">The Love of My Life (1947)</a></li><li><a href="/film/bolbol-afandy-1948">Bolbol Afandy (1948)</a></li><li><a href="/film/the-princess-of-the-island-1948">The Princess of the Island (1948)</a></li><li><a href="/film/elsetat-afaret-1948">Elsetat Afaret (1948)</a></li><li><a href="/film/film-1948-2">صاحبة العمارة (1948)</a></li><li><a href="/film/soultanat-al-sahra-1947">Soultanat al-sahra (1947)</a></li><li><a href="/film/love-and-madness-1948">Love and madness (1948)</a></li><li><a href="/film/khulud-1948">Khulud (1948)</a></li><li><a href="/film/narges-1948">Narges (1948)</a></li><li><a href="/film/film-1947-5">ابن عنتر (1947)</a></li><li><a href="/film/soul-and-body-1948">Soul and body (1948)</a></li><li><a href="/film/film-1948-5">خيال إمراة (1948)</a></li><li><a href="/film/i-love-you-only-1949">I Love You Only (1949)</a></li><li><a href="/film/my-son-1949">My son (1949)</a></li><li><a href="/film/kalam-el-nas-1949">Kalam El Nas (1949)</a></li><li><a href="/film/el-masri-effendi-1949">El Masri Effendi (1949)</a></li><li><a href="/film/anbar-1948">Anbar (1948)</a></li><li><a href="/film/gawaher-1949">Gawaher (1949)</a></li><li><a href="/film/ouqbal-el-bakari-1949">Ouqbal El Bakari (1949)</a></li><li><a href="/film/agaza-fi-gohanam-1949">Agaza Fi Gohanam (1949)</a></li><li><a href="/film/owner-of-few-piasters-1949">Owner of Few Piasters (1949)</a></li><li><a href="/film/shari-al-bahlawan-1949">Shari al-bahlawan (1949)</a></li><li><a href="/film/eid-night-1949">Eid Night (1949)</a></li><li><a href="/film/tears-of-joy-1950">Tears of joy (1950)</a></li><li><a href="/film/let-me-sing-1950">Let me sing (1950)</a></li><li><a href="/film/mandil-al-helw-1949">Mandil Al-Helw (1949)</a></li><li><a href="/film/makansh-aal-baal-1950">Makansh Aal Baal (1950)</a></li><li><a href="/film/mughamarat-khadra-1950">Mughamarat Khadra (1950)</a></li><li><a href="/film/the-millionaire-1950">The Millionaire (1950)</a></li><li><a href="/film/fatma-marika-rachel-1949">Fatma, Marika &amp; Rachel (1949)</a></li><li><a href="/film/miss-mama-1950">Miss Mama (1950)</a></li><li><a href="/film/the-wedding-night-1950">The Wedding Night (1950)</a></li><li><a href="/film/el-batal-1950">El-Batal (1950)</a></li><li><a href="/film/felfel-1950">Felfel (1950)</a></li><li><a href="/film/the-much-loved-one-1950">The Much-Loved One (1950)</a></li><li><a href="/film/the-last-lie-1950">The Last Lie (1950)</a></li><li><a href="/film/set-elhosn-1950">Set Elhosn (1950)</a></li><li><a href="/film/mashghul-bghyriun-1951">mashghul bghyriun (1951)</a></li><li><a href="/film/the-7th-wife-1950">The 7th Wife (1950)</a></li><li><a href="/film/almelm-bilabal-1951">Almelm bilabal (1951)</a></li><li><a href="/film/fil-hawa-sawa-1951">Fil Hawa Sawa (1951)</a></li><li><a href="/film/my-dear-soso-1951">My dear Soso (1951)</a></li><li><a href="/film/adam-and-eve-1951">Adam and Eve (1951)</a></li><li><a href="/film/love-in-danger-1951">Love in danger (1951)</a></li></ul></div></div>
+    
+  </body>
 </html>

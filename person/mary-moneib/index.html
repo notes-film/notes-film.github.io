@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Mary Moneib</title>
 <meta name="description" content="Mary Moneib: the 78 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Mary Moneib">
 <meta property="og:description" content="Mary Moneib: the 78 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Mary Moneib">
-<meta name="twitter:description" content="Mary Moneib: the 78 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/mary-moneib/">
 <meta property="og:url" content="https://notes-film.github.io/person/mary-moneib/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Mary Moneib">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Mary Moneib</bdi></h1><p>78 films in the Notes Book catalogue.</p><ul><li><a href="/film/hymn-of-hope-1937"><bdi>Hymn of Hope (1937)</bdi></a></li><li><a href="/film/the-victory-of-youth-1941"><bdi>The Victory of Youth (1941)</bdi></a></li><li><a href="/film/al-ans-station-1942"><bdi>Al-Ans station (1942)</bdi></a></li><li><a href="/film/dreams-of-the-youth-1942"><bdi>Dreams of the Youth (1942)</bdi></a></li><li><a href="/film/man-fat-qadimah-1943"><bdi>man fat qadimah (1943)</bdi></a></li><li><a href="/film/issue-of-the-day-1943"><bdi>Issue of the day (1943)</bdi></a></li><li><a href="/film/a-lie-within-a-lie-1944"><bdi>A lie within a lie (1944)</bdi></a></li><li><a href="/film/victims-of-love-1944"><bdi>Victims of Love (1944)</bdi></a></li><li><a href="/film/long-live-women-1944"><bdi>Long live women! (1944)</bdi></a></li><li><a href="/film/who-s-done-it-1944"><bdi>Who&#39;s Done it ? (1944)</bdi></a></li><li><a href="/film/the-beginning-of-the-month-1945"><bdi>The beginning of the month (1945)</bdi></a></li><li><a href="/film/beauty-and-charm-1945"><bdi>Beauty and charm (1945)</bdi></a></li><li><a href="/film/leila-daughter-of-the-poor-1945"><bdi>Leila, Daughter of the Poor (1945)</bdi></a></li><li><a href="/film/youm-fil-aali-1946"><bdi>Youm Fil Aali (1946)</bdi></a></li><li><a href="/film/el-taisha-1946"><bdi>El taisha (1946)</bdi></a></li><li><a href="/film/ghani-harb-1947"><bdi>Ghani Harb (1947)</bdi></a></li><li><a href="/film/beauty-queen-1946"><bdi>Beauty queen (1946)</bdi></a></li><li><a href="/film/dove-of-peace-1947"><bdi>Dove of peace (1947)</bdi></a></li><li><a href="/film/the-little-millionaire-1948"><bdi>The Little Millionaire (1948)</bdi></a></li><li><a href="/film/abu-halmos-1947"><bdi>Abu halmos (1947)</bdi></a></li><li><a href="/film/el-primo-1947"><bdi>El Primo (1947)</bdi></a></li><li><a href="/film/above-the-clouds-1948"><bdi>Above the clouds (1948)</bdi></a></li><li><a href="/film/film-1949"><bdi>أسير العيون (1949)</bdi></a></li><li><a href="/film/gawaher-1949"><bdi>Gawaher (1949)</bdi></a></li><li><a href="/film/mandil-al-helw-1949"><bdi>Mandil Al-Helw (1949)</bdi></a></li><li><a href="/film/film-1949-4"><bdi>المرأة (1949)</bdi></a></li><li><a href="/film/daddy-as-a-bridegroom-1950"><bdi>Daddy as a Bridegroom (1950)</bdi></a></li><li><a href="/film/baba-amin-1950"><bdi>Baba Amin (1950)</bdi></a></li><li><a href="/film/lailet-el-henna-1951"><bdi>Lailet El Henna (1951)</bdi></a></li><li><a href="/film/mashghul-bghyriun-1951"><bdi>mashghul bghyriun (1951)</bdi></a></li><li><a href="/film/adam-and-eve-1951"><bdi>Adam and Eve (1951)</bdi></a></li><li><a href="/film/shebak-habibi-1951"><bdi>Shebak Habibi (1951)</bdi></a></li><li><a href="/film/assifa-alal-rabi-1951"><bdi>Assifa alal rabi (1951)</bdi></a></li><li><a href="/film/my-mother-in-law-is-an-atomic-bomb-1951"><bdi>My Mother in Law is an Atomic Bomb (1951)</bdi></a></li><li><a href="/film/mosmar-juha-1952"><bdi>Mosmar Juha (1952)</bdi></a></li><li><a href="/film/foreman-hassan-1952"><bdi>Foreman Hassan (1952)</bdi></a></li><li><a href="/film/hadrat-al-muhtaram-1952"><bdi>Hadrat Al-Muhtaram (1952)</bdi></a></li><li><a href="/film/bnt-alshshati-1952"><bdi>Bnt alshshati (1952)</bdi></a></li><li><a href="/film/the-wedding-photo-1952"><bdi>The Wedding Photo (1952)</bdi></a></li><li><a href="/film/hamido-1953"><bdi>Hamido (1953)</bdi></a></li><li><a href="/film/the-marital-dwelling-1953"><bdi>The Marital Dwelling (1953)</bdi></a></li><li><a href="/film/fascinating-mothers-in-law-1953"><bdi>Fascinating Mothers-In-Law (1953)</bdi></a></li><li><a href="/film/child-for-rent-1953"><bdi>Child For rent (1953)</bdi></a></li><li><a href="/film/almar-a-kl-shay-1953"><bdi>Almar&#39;a kl shay&#39; (1953)</bdi></a></li><li><a href="/film/film-1954-4"><bdi>علشان عيونك (1954)</bdi></a></li><li><a href="/film/afretet-ismaiel-yassin-1954"><bdi>Afretet Ismaiel Yassin (1954)</bdi></a></li><li><a href="/film/april-fool-1954"><bdi>April Fool (1954)</bdi></a></li><li><a href="/film/al-mohtal-1954"><bdi>Al-Mohtal (1954)</bdi></a></li><li><a href="/film/life-is-love-1954"><bdi>Life is Love (1954)</bdi></a></li><li><a href="/film/awaeaa-tafakar-1954"><bdi>Awaeaa tafakar (1954)</bdi></a></li><li><a href="/film/film-1955"><bdi>مملكة النساء (1955)</bdi></a></li><li><a href="/film/araess-fil-mazad-1955"><bdi>Araess fil mazad (1955)</bdi></a></li><li><a href="/film/tar-bayet-1955"><bdi>Tar Bayet (1955)</bdi></a></li><li><a href="/film/kilo-99-1956"><bdi>Kilo 99 (1956)</bdi></a></li><li><a href="/film/this-is-love-1958"><bdi>This is Love (1958)</bdi></a></li><li><a href="/film/30-days-in-prison-1959"><bdi>30 Days in Prison (1959)</bdi></a></li><li><a href="/film/umm-ratiba-1959"><bdi>Umm Ratiba (1959)</bdi></a></li><li><a href="/film/hamati-malak-1959"><bdi>Hamati malak (1959)</bdi></a></li><li><a href="/film/ahlam-al-banat-1959"><bdi>Ahlam Al-Banat (1959)</bdi></a></li><li><a href="/film/shahr-asal-basal-1960"><bdi>Shahr Asal Basal (1960)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Mary Moneib</bdi></h1><p>78 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/hymn-of-hope-1937">Hymn of Hope (1937)</a></li><li><a href="/film/the-victory-of-youth-1941">The Victory of Youth (1941)</a></li><li><a href="/film/al-ans-station-1942">Al-Ans station (1942)</a></li><li><a href="/film/dreams-of-the-youth-1942">Dreams of the Youth (1942)</a></li><li><a href="/film/man-fat-qadimah-1943">man fat qadimah (1943)</a></li><li><a href="/film/issue-of-the-day-1943">Issue of the day (1943)</a></li><li><a href="/film/a-lie-within-a-lie-1944">A lie within a lie (1944)</a></li><li><a href="/film/victims-of-love-1944">Victims of Love (1944)</a></li><li><a href="/film/long-live-women-1944">Long live women! (1944)</a></li><li><a href="/film/who-s-done-it-1944">Who&#39;s Done it ? (1944)</a></li><li><a href="/film/the-beginning-of-the-month-1945">The beginning of the month (1945)</a></li><li><a href="/film/beauty-and-charm-1945">Beauty and charm (1945)</a></li><li><a href="/film/leila-daughter-of-the-poor-1945">Leila, Daughter of the Poor (1945)</a></li><li><a href="/film/youm-fil-aali-1946">Youm Fil Aali (1946)</a></li><li><a href="/film/el-taisha-1946">El taisha (1946)</a></li><li><a href="/film/ghani-harb-1947">Ghani Harb (1947)</a></li><li><a href="/film/beauty-queen-1946">Beauty queen (1946)</a></li><li><a href="/film/dove-of-peace-1947">Dove of peace (1947)</a></li><li><a href="/film/the-little-millionaire-1948">The Little Millionaire (1948)</a></li><li><a href="/film/abu-halmos-1947">Abu halmos (1947)</a></li><li><a href="/film/el-primo-1947">El Primo (1947)</a></li><li><a href="/film/above-the-clouds-1948">Above the clouds (1948)</a></li><li><a href="/film/film-1949">أسير العيون (1949)</a></li><li><a href="/film/gawaher-1949">Gawaher (1949)</a></li><li><a href="/film/mandil-al-helw-1949">Mandil Al-Helw (1949)</a></li><li><a href="/film/film-1949-4">المرأة (1949)</a></li><li><a href="/film/daddy-as-a-bridegroom-1950">Daddy as a Bridegroom (1950)</a></li><li><a href="/film/baba-amin-1950">Baba Amin (1950)</a></li><li><a href="/film/lailet-el-henna-1951">Lailet El Henna (1951)</a></li><li><a href="/film/mashghul-bghyriun-1951">mashghul bghyriun (1951)</a></li><li><a href="/film/adam-and-eve-1951">Adam and Eve (1951)</a></li><li><a href="/film/shebak-habibi-1951">Shebak Habibi (1951)</a></li><li><a href="/film/assifa-alal-rabi-1951">Assifa alal rabi (1951)</a></li><li><a href="/film/my-mother-in-law-is-an-atomic-bomb-1951">My Mother in Law is an Atomic Bomb (1951)</a></li><li><a href="/film/mosmar-juha-1952">Mosmar Juha (1952)</a></li><li><a href="/film/foreman-hassan-1952">Foreman Hassan (1952)</a></li><li><a href="/film/hadrat-al-muhtaram-1952">Hadrat Al-Muhtaram (1952)</a></li><li><a href="/film/bnt-alshshati-1952">Bnt alshshati (1952)</a></li><li><a href="/film/the-wedding-photo-1952">The Wedding Photo (1952)</a></li><li><a href="/film/hamido-1953">Hamido (1953)</a></li><li><a href="/film/the-marital-dwelling-1953">The Marital Dwelling (1953)</a></li><li><a href="/film/fascinating-mothers-in-law-1953">Fascinating Mothers-In-Law (1953)</a></li><li><a href="/film/child-for-rent-1953">Child For rent (1953)</a></li><li><a href="/film/almar-a-kl-shay-1953">Almar&#39;a kl shay&#39; (1953)</a></li><li><a href="/film/film-1954-4">علشان عيونك (1954)</a></li><li><a href="/film/afretet-ismaiel-yassin-1954">Afretet Ismaiel Yassin (1954)</a></li><li><a href="/film/april-fool-1954">April Fool (1954)</a></li><li><a href="/film/al-mohtal-1954">Al-Mohtal (1954)</a></li><li><a href="/film/life-is-love-1954">Life is Love (1954)</a></li><li><a href="/film/awaeaa-tafakar-1954">Awaeaa tafakar (1954)</a></li><li><a href="/film/film-1955">مملكة النساء (1955)</a></li><li><a href="/film/araess-fil-mazad-1955">Araess fil mazad (1955)</a></li><li><a href="/film/tar-bayet-1955">Tar Bayet (1955)</a></li><li><a href="/film/kilo-99-1956">Kilo 99 (1956)</a></li><li><a href="/film/this-is-love-1958">This is Love (1958)</a></li><li><a href="/film/30-days-in-prison-1959">30 Days in Prison (1959)</a></li><li><a href="/film/umm-ratiba-1959">Umm Ratiba (1959)</a></li><li><a href="/film/hamati-malak-1959">Hamati malak (1959)</a></li><li><a href="/film/ahlam-al-banat-1959">Ahlam Al-Banat (1959)</a></li><li><a href="/film/shahr-asal-basal-1960">Shahr Asal Basal (1960)</a></li></ul></div></div>
+    
+  </body>
 </html>

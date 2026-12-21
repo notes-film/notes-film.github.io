@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Al Pacino</title>
 <meta name="description" content="Al Pacino: the 59 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Al Pacino">
 <meta property="og:description" content="Al Pacino: the 59 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Al Pacino">
-<meta name="twitter:description" content="Al Pacino: the 59 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/al-pacino/">
 <meta property="og:url" content="https://notes-film.github.io/person/al-pacino/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Al Pacino">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Al Pacino</bdi></h1><p>59 films in the Notes Book catalogue.</p><ul><li><a href="/film/the-godfather-1972"><bdi>The Godfather (1972)</bdi></a></li><li><a href="/film/the-godfather-part-ii-1974"><bdi>The Godfather Part II (1974)</bdi></a></li><li><a href="/film/the-godfather-part-iii-1990"><bdi>The Godfather Part III (1990)</bdi></a></li><li><a href="/film/the-irishman-2019"><bdi>The Irishman (2019)</bdi></a></li><li><a href="/film/scarecrow-1973"><bdi>Scarecrow (1973)</bdi></a></li><li><a href="/film/88-minutes-2007"><bdi>88 Minutes (2007)</bdi></a></li><li><a href="/film/sea-of-love-1989"><bdi>Sea of Love (1989)</bdi></a></li><li><a href="/film/frankie-and-johnny-1991"><bdi>Frankie and Johnny (1991)</bdi></a></li><li><a href="/film/hangman-2017"><bdi>Hangman (2017)</bdi></a></li><li><a href="/film/and-justice-for-all-1979"><bdi>...And Justice for All (1979)</bdi></a></li><li><a href="/film/cruising-1980"><bdi>Cruising (1980)</bdi></a></li><li><a href="/film/two-for-the-money-2005"><bdi>Two for the Money (2005)</bdi></a></li><li><a href="/film/danny-collins-2015"><bdi>Danny Collins (2015)</bdi></a></li><li><a href="/film/misconduct-2016"><bdi>Misconduct (2016)</bdi></a></li><li><a href="/film/the-merchant-of-venice-2004"><bdi>The Merchant of Venice (2004)</bdi></a></li><li><a href="/film/knox-goes-away-2024"><bdi>Knox Goes Away (2024)</bdi></a></li><li><a href="/film/gigli-2003"><bdi>Gigli (2003)</bdi></a></li><li><a href="/film/scarface-1983"><bdi>Scarface (1983)</bdi></a></li><li><a href="/film/heat-1995"><bdi>Heat (1995)</bdi></a></li><li><a href="/film/the-devil-s-advocate-1997"><bdi>The Devil&#39;s Advocate (1997)</bdi></a></li><li><a href="/film/ocean-s-thirteen-2007"><bdi>Ocean&#39;s Thirteen (2007)</bdi></a></li><li><a href="/film/insomnia-2002"><bdi>Insomnia (2002)</bdi></a></li><li><a href="/film/donnie-brasco-1997"><bdi>Donnie Brasco (1997)</bdi></a></li><li><a href="/film/carlito-s-way-1993"><bdi>Carlito&#39;s Way (1993)</bdi></a></li><li><a href="/film/dog-day-afternoon-1975"><bdi>Dog Day Afternoon (1975)</bdi></a></li><li><a href="/film/house-of-gucci-2021"><bdi>House of Gucci (2021)</bdi></a></li><li><a href="/film/scent-of-a-woman-1992"><bdi>Scent of a Woman (1992)</bdi></a></li><li><a href="/film/serpico-1973"><bdi>Serpico (1973)</bdi></a></li><li><a href="/film/jack-and-jill-2011"><bdi>Jack and Jill (2011)</bdi></a></li><li><a href="/film/the-insider-1999"><bdi>The Insider (1999)</bdi></a></li><li><a href="/film/the-recruit-2003"><bdi>The Recruit (2003)</bdi></a></li><li><a href="/film/glengarry-glen-ross-1992"><bdi>Glengarry Glen Ross (1992)</bdi></a></li><li><a href="/film/any-given-sunday-1999"><bdi>Any Given Sunday (1999)</bdi></a></li><li><a href="/film/righteous-kill-2008"><bdi>Righteous Kill (2008)</bdi></a></li><li><a href="/film/s1m0ne-2002"><bdi>S1m0ne (2002)</bdi></a></li><li><a href="/film/stand-up-guys-2012"><bdi>Stand Up Guys (2012)</bdi></a></li><li><a href="/film/dick-tracy-1990"><bdi>Dick Tracy (1990)</bdi></a></li><li><a href="/film/you-don-t-know-jack-2010"><bdi>You Don&#39;t Know Jack (2010)</bdi></a></li><li><a href="/film/the-panic-in-needle-park-1971"><bdi>The Panic in Needle Park (1971)</bdi></a></li><li><a href="/film/the-son-of-no-one-2011"><bdi>The Son of No One (2011)</bdi></a></li><li><a href="/film/the-ritual-2025"><bdi>The Ritual (2025)</bdi></a></li><li><a href="/film/city-hall-1996"><bdi>City Hall (1996)</bdi></a></li><li><a href="/film/the-pirates-of-somalia-2017"><bdi>The Pirates of Somalia (2017)</bdi></a></li><li><a href="/film/dead-man-s-wire-2026"><bdi>Dead Man&#39;s Wire (2026)</bdi></a></li><li><a href="/film/manglehorn-2015"><bdi>Manglehorn (2015)</bdi></a></li><li><a href="/film/paterno-2018"><bdi>Paterno (2018)</bdi></a></li><li><a href="/film/people-i-know-2002"><bdi>People I Know (2002)</bdi></a></li><li><a href="/film/author-author-1982"><bdi>Author! Author! (1982)</bdi></a></li><li><a href="/film/american-traitor-the-trial-of-axis-sally-2021"><bdi>American Traitor: The Trial of Axis Sally (2021)</bdi></a></li><li><a href="/film/revolution-1985"><bdi>Revolution (1985)</bdi></a></li><li><a href="/film/chinese-coffee-2000"><bdi>Chinese Coffee (2000)</bdi></a></li><li><a href="/film/looking-for-richard-1996"><bdi>Looking for Richard (1996)</bdi></a></li><li><a href="/film/i-knew-it-was-you-rediscovering-john-cazale-2009"><bdi>I Knew It Was You: Rediscovering John Cazale (2009)</bdi></a></li><li><a href="/film/the-humbling-2014"><bdi>The Humbling (2014)</bdi></a></li><li><a href="/film/salome-2013"><bdi>Salomé (2013)</bdi></a></li><li><a href="/film/phil-spector-2013"><bdi>Phil Spector (2013)</bdi></a></li><li><a href="/film/bobby-deerfield-1977"><bdi>Bobby Deerfield (1977)</bdi></a></li><li><a href="/film/two-bits-1995"><bdi>Two Bits (1995)</bdi></a></li><li><a href="/film/the-irishman-in-conversation-2019"><bdi>The Irishman: In Conversation (2019)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Al Pacino</bdi></h1><p>59 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/the-godfather-1972">The Godfather (1972)</a></li><li><a href="/film/the-godfather-part-ii-1974">The Godfather Part II (1974)</a></li><li><a href="/film/the-godfather-part-iii-1990">The Godfather Part III (1990)</a></li><li><a href="/film/the-irishman-2019">The Irishman (2019)</a></li><li><a href="/film/scarecrow-1973">Scarecrow (1973)</a></li><li><a href="/film/88-minutes-2007">88 Minutes (2007)</a></li><li><a href="/film/sea-of-love-1989">Sea of Love (1989)</a></li><li><a href="/film/frankie-and-johnny-1991">Frankie and Johnny (1991)</a></li><li><a href="/film/hangman-2017">Hangman (2017)</a></li><li><a href="/film/and-justice-for-all-1979">...And Justice for All (1979)</a></li><li><a href="/film/cruising-1980">Cruising (1980)</a></li><li><a href="/film/two-for-the-money-2005">Two for the Money (2005)</a></li><li><a href="/film/danny-collins-2015">Danny Collins (2015)</a></li><li><a href="/film/misconduct-2016">Misconduct (2016)</a></li><li><a href="/film/the-merchant-of-venice-2004">The Merchant of Venice (2004)</a></li><li><a href="/film/knox-goes-away-2024">Knox Goes Away (2024)</a></li><li><a href="/film/gigli-2003">Gigli (2003)</a></li><li><a href="/film/scarface-1983">Scarface (1983)</a></li><li><a href="/film/heat-1995">Heat (1995)</a></li><li><a href="/film/the-devil-s-advocate-1997">The Devil&#39;s Advocate (1997)</a></li><li><a href="/film/ocean-s-thirteen-2007">Ocean&#39;s Thirteen (2007)</a></li><li><a href="/film/insomnia-2002">Insomnia (2002)</a></li><li><a href="/film/donnie-brasco-1997">Donnie Brasco (1997)</a></li><li><a href="/film/carlito-s-way-1993">Carlito&#39;s Way (1993)</a></li><li><a href="/film/dog-day-afternoon-1975">Dog Day Afternoon (1975)</a></li><li><a href="/film/house-of-gucci-2021">House of Gucci (2021)</a></li><li><a href="/film/scent-of-a-woman-1992">Scent of a Woman (1992)</a></li><li><a href="/film/serpico-1973">Serpico (1973)</a></li><li><a href="/film/jack-and-jill-2011">Jack and Jill (2011)</a></li><li><a href="/film/the-insider-1999">The Insider (1999)</a></li><li><a href="/film/the-recruit-2003">The Recruit (2003)</a></li><li><a href="/film/glengarry-glen-ross-1992">Glengarry Glen Ross (1992)</a></li><li><a href="/film/any-given-sunday-1999">Any Given Sunday (1999)</a></li><li><a href="/film/righteous-kill-2008">Righteous Kill (2008)</a></li><li><a href="/film/s1m0ne-2002">S1m0ne (2002)</a></li><li><a href="/film/stand-up-guys-2012">Stand Up Guys (2012)</a></li><li><a href="/film/dick-tracy-1990">Dick Tracy (1990)</a></li><li><a href="/film/you-don-t-know-jack-2010">You Don&#39;t Know Jack (2010)</a></li><li><a href="/film/the-panic-in-needle-park-1971">The Panic in Needle Park (1971)</a></li><li><a href="/film/the-son-of-no-one-2011">The Son of No One (2011)</a></li><li><a href="/film/the-ritual-2025">The Ritual (2025)</a></li><li><a href="/film/city-hall-1996">City Hall (1996)</a></li><li><a href="/film/the-pirates-of-somalia-2017">The Pirates of Somalia (2017)</a></li><li><a href="/film/dead-man-s-wire-2026">Dead Man&#39;s Wire (2026)</a></li><li><a href="/film/manglehorn-2015">Manglehorn (2015)</a></li><li><a href="/film/paterno-2018">Paterno (2018)</a></li><li><a href="/film/people-i-know-2002">People I Know (2002)</a></li><li><a href="/film/author-author-1982">Author! Author! (1982)</a></li><li><a href="/film/american-traitor-the-trial-of-axis-sally-2021">American Traitor: The Trial of Axis Sally (2021)</a></li><li><a href="/film/revolution-1985">Revolution (1985)</a></li><li><a href="/film/chinese-coffee-2000">Chinese Coffee (2000)</a></li><li><a href="/film/looking-for-richard-1996">Looking for Richard (1996)</a></li><li><a href="/film/i-knew-it-was-you-rediscovering-john-cazale-2009">I Knew It Was You: Rediscovering John Cazale (2009)</a></li><li><a href="/film/the-humbling-2014">The Humbling (2014)</a></li><li><a href="/film/salome-2013">Salomé (2013)</a></li><li><a href="/film/phil-spector-2013">Phil Spector (2013)</a></li><li><a href="/film/bobby-deerfield-1977">Bobby Deerfield (1977)</a></li><li><a href="/film/two-bits-1995">Two Bits (1995)</a></li><li><a href="/film/the-irishman-in-conversation-2019">The Irishman: In Conversation (2019)</a></li></ul></div></div>
+    
+  </body>
 </html>

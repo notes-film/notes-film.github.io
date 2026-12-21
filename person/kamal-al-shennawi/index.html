@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Kamal Al-Shennawi</title>
 <meta name="description" content="Kamal Al-Shennawi: the 157 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Kamal Al-Shennawi">
 <meta property="og:description" content="Kamal Al-Shennawi: the 157 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Kamal Al-Shennawi">
-<meta name="twitter:description" content="Kamal Al-Shennawi: the 157 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/kamal-al-shennawi/">
 <meta property="og:url" content="https://notes-film.github.io/person/kamal-al-shennawi/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Kamal Al-Shennawi">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Kamal Al-Shennawi</bdi></h1><p>157 films in the Notes Book catalogue.</p><ul><li><a href="/film/ghani-harb-1947"><bdi>Ghani Harb (1947)</bdi></a></li><li><a href="/film/dove-of-peace-1947"><bdi>Dove of peace (1947)</bdi></a></li><li><a href="/film/the-princess-of-the-island-1948"><bdi>The Princess of the Island (1948)</bdi></a></li><li><a href="/film/heaven-s-justice-1948"><bdi>Heaven&#39;s Justice (1948)</bdi></a></li><li><a href="/film/punishment-1948"><bdi>Punishment (1948)</bdi></a></li><li><a href="/film/film-1948"><bdi>سجى الليل (1948)</bdi></a></li><li><a href="/film/khulud-1948"><bdi>Khulud (1948)</bdi></a></li><li><a href="/film/soul-and-body-1948"><bdi>Soul and body (1948)</bdi></a></li><li><a href="/film/towards-glory-1948"><bdi>Towards glory (1948)</bdi></a></li><li><a href="/film/film-1948-5"><bdi>خيال إمراة (1948)</bdi></a></li><li><a href="/film/sirr-al-amirah-1949"><bdi>Sirr al-amirah (1949)</bdi></a></li><li><a href="/film/hoda-1949"><bdi>Hoda (1949)</bdi></a></li><li><a href="/film/film-1949-3"><bdi>بنت العمدة (1949)</bdi></a></li><li><a href="/film/shari-al-bahlawan-1949"><bdi>Shari al-bahlawan (1949)</bdi></a></li><li><a href="/film/makansh-aal-baal-1950"><bdi>Makansh Aal Baal (1950)</bdi></a></li><li><a href="/film/mughamarat-khadra-1950"><bdi>Mughamarat Khadra (1950)</bdi></a></li><li><a href="/film/film-1949-4"><bdi>المرأة (1949)</bdi></a></li><li><a href="/film/saa-la-qalbak-1950"><bdi>Saa La Qalbak (1950)</bdi></a></li><li><a href="/film/gooz-el-arba-a-1950"><bdi>Gooz El-Arba&#39;a (1950)</bdi></a></li><li><a href="/film/zalamoni-el-nas-1950"><bdi>Zalamoni El Nas (1950)</bdi></a></li><li><a href="/film/women-s-guile-1950"><bdi>Women&#39;s guile (1950)</bdi></a></li><li><a href="/film/the-much-loved-one-1950"><bdi>The Much-Loved One (1950)</bdi></a></li><li><a href="/film/prince-of-revenge-1950"><bdi>Prince of Revenge (1950)</bdi></a></li><li><a href="/film/ayyam-chababi-1950"><bdi>Ayyam Chababi (1950)</bdi></a></li><li><a href="/film/baba-amin-1950"><bdi>Baba Amin (1950)</bdi></a></li><li><a href="/film/set-elhosn-1950"><bdi>Set Elhosn (1950)</bdi></a></li><li><a href="/film/lailet-el-henna-1951"><bdi>Lailet El Henna (1951)</bdi></a></li><li><a href="/film/almelm-bilabal-1951"><bdi>Almelm bilabal (1951)</bdi></a></li><li><a href="/film/fil-hawa-sawa-1951"><bdi>Fil Hawa Sawa (1951)</bdi></a></li><li><a href="/film/ismail-yassine-in-the-house-of-ghosts-1952"><bdi>Ismail Yassine in the House of Ghosts (1952)</bdi></a></li><li><a href="/film/professor-fatima-1952"><bdi>Professor Fatima (1952)</bdi></a></li><li><a href="/film/men-al-qalb-lel-qalb-1952"><bdi>Men Al-Qalb Lel Qalb (1952)</bdi></a></li><li><a href="/film/love-has-no-cure-1952"><bdi>Love Has No Cure (1952)</bdi></a></li><li><a href="/film/al-donya-helwa-1951"><bdi>Al Donya Helwa (1951)</bdi></a></li><li><a href="/film/mosmar-juha-1952"><bdi>Mosmar Juha (1952)</bdi></a></li><li><a href="/film/hayati-inta-1952"><bdi>Hayati Inta (1952)</bdi></a></li><li><a href="/film/qalil-al-bakht-1952"><bdi>Qalil Al-Bakht (1952)</bdi></a></li><li><a href="/film/an-egyptian-in-lebanon-1952"><bdi>An Egyptian In Lebanon (1952)</bdi></a></li><li><a href="/film/film-1953"><bdi>بين قلبين (1953)</bdi></a></li><li><a href="/film/women-without-men-1953"><bdi>Women Without Men (1953)</bdi></a></li><li><a href="/film/film-1953-4"><bdi>جحيم الغيرة (1953)</bdi></a></li><li><a href="/film/albi-ala-waldi-1953"><bdi>Albi Ala Waldi (1953)</bdi></a></li><li><a href="/film/the-path-of-happiness-1953"><bdi>The path of happiness (1953)</bdi></a></li><li><a href="/film/lady-pickpocket-1953"><bdi>Lady Pickpocket (1953)</bdi></a></li><li><a href="/film/fascinating-mothers-in-law-1953"><bdi>Fascinating Mothers-In-Law (1953)</bdi></a></li><li><a href="/film/film-1954-2"><bdi>اعترافات زوجة (1954)</bdi></a></li><li><a href="/film/the-adventures-of-ismail-yassine-1954"><bdi>The Adventures of Ismail Yassine (1954)</bdi></a></li><li><a href="/film/love-letter-1954"><bdi>Love letter (1954)</bdi></a></li><li><a href="/film/film-1954"><bdi>الأرض الطيبة (1954)</bdi></a></li><li><a href="/film/al-malak-al-zalem-1954"><bdi>Al-Malak Al-Zalem (1954)</bdi></a></li><li><a href="/film/for-who-s-your-passion-1954"><bdi>For Who&#39;s Your Passion (1954)</bdi></a></li><li><a href="/film/iilhiquni-bialmadhun-1954"><bdi>&#39;Iilhiquni bialmadhun (1954)</bdi></a></li><li><a href="/film/victory-of-love-1954"><bdi>Victory of Love (1954)</bdi></a></li><li><a href="/film/it-happened-one-night-1954"><bdi>It happened one night (1954)</bdi></a></li><li><a href="/film/girls-school-1955"><bdi>Girls&#39; School (1955)</bdi></a></li><li><a href="/film/soul-lover-1955"><bdi>Soul lover (1955)</bdi></a></li><li><a href="/film/the-unknown-beloved-1955"><bdi>The Unknown Beloved (1955)</bdi></a></li><li><a href="/film/the-body-1955"><bdi>The Body (1955)</bdi></a></li><li><a href="/film/film-1955-3"><bdi>الغائبة (1955)</bdi></a></li><li><a href="/film/banat-al-lail-1955"><bdi>Banat Al-Lail (1955)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Kamal Al-Shennawi</bdi></h1><p>157 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/ghani-harb-1947">Ghani Harb (1947)</a></li><li><a href="/film/dove-of-peace-1947">Dove of peace (1947)</a></li><li><a href="/film/the-princess-of-the-island-1948">The Princess of the Island (1948)</a></li><li><a href="/film/heaven-s-justice-1948">Heaven&#39;s Justice (1948)</a></li><li><a href="/film/punishment-1948">Punishment (1948)</a></li><li><a href="/film/film-1948">سجى الليل (1948)</a></li><li><a href="/film/khulud-1948">Khulud (1948)</a></li><li><a href="/film/soul-and-body-1948">Soul and body (1948)</a></li><li><a href="/film/towards-glory-1948">Towards glory (1948)</a></li><li><a href="/film/film-1948-5">خيال إمراة (1948)</a></li><li><a href="/film/sirr-al-amirah-1949">Sirr al-amirah (1949)</a></li><li><a href="/film/hoda-1949">Hoda (1949)</a></li><li><a href="/film/film-1949-3">بنت العمدة (1949)</a></li><li><a href="/film/shari-al-bahlawan-1949">Shari al-bahlawan (1949)</a></li><li><a href="/film/makansh-aal-baal-1950">Makansh Aal Baal (1950)</a></li><li><a href="/film/mughamarat-khadra-1950">Mughamarat Khadra (1950)</a></li><li><a href="/film/film-1949-4">المرأة (1949)</a></li><li><a href="/film/saa-la-qalbak-1950">Saa La Qalbak (1950)</a></li><li><a href="/film/gooz-el-arba-a-1950">Gooz El-Arba&#39;a (1950)</a></li><li><a href="/film/zalamoni-el-nas-1950">Zalamoni El Nas (1950)</a></li><li><a href="/film/women-s-guile-1950">Women&#39;s guile (1950)</a></li><li><a href="/film/the-much-loved-one-1950">The Much-Loved One (1950)</a></li><li><a href="/film/prince-of-revenge-1950">Prince of Revenge (1950)</a></li><li><a href="/film/ayyam-chababi-1950">Ayyam Chababi (1950)</a></li><li><a href="/film/baba-amin-1950">Baba Amin (1950)</a></li><li><a href="/film/set-elhosn-1950">Set Elhosn (1950)</a></li><li><a href="/film/lailet-el-henna-1951">Lailet El Henna (1951)</a></li><li><a href="/film/almelm-bilabal-1951">Almelm bilabal (1951)</a></li><li><a href="/film/fil-hawa-sawa-1951">Fil Hawa Sawa (1951)</a></li><li><a href="/film/ismail-yassine-in-the-house-of-ghosts-1952">Ismail Yassine in the House of Ghosts (1952)</a></li><li><a href="/film/professor-fatima-1952">Professor Fatima (1952)</a></li><li><a href="/film/men-al-qalb-lel-qalb-1952">Men Al-Qalb Lel Qalb (1952)</a></li><li><a href="/film/love-has-no-cure-1952">Love Has No Cure (1952)</a></li><li><a href="/film/al-donya-helwa-1951">Al Donya Helwa (1951)</a></li><li><a href="/film/mosmar-juha-1952">Mosmar Juha (1952)</a></li><li><a href="/film/hayati-inta-1952">Hayati Inta (1952)</a></li><li><a href="/film/qalil-al-bakht-1952">Qalil Al-Bakht (1952)</a></li><li><a href="/film/an-egyptian-in-lebanon-1952">An Egyptian In Lebanon (1952)</a></li><li><a href="/film/film-1953">بين قلبين (1953)</a></li><li><a href="/film/women-without-men-1953">Women Without Men (1953)</a></li><li><a href="/film/film-1953-4">جحيم الغيرة (1953)</a></li><li><a href="/film/albi-ala-waldi-1953">Albi Ala Waldi (1953)</a></li><li><a href="/film/the-path-of-happiness-1953">The path of happiness (1953)</a></li><li><a href="/film/lady-pickpocket-1953">Lady Pickpocket (1953)</a></li><li><a href="/film/fascinating-mothers-in-law-1953">Fascinating Mothers-In-Law (1953)</a></li><li><a href="/film/film-1954-2">اعترافات زوجة (1954)</a></li><li><a href="/film/the-adventures-of-ismail-yassine-1954">The Adventures of Ismail Yassine (1954)</a></li><li><a href="/film/love-letter-1954">Love letter (1954)</a></li><li><a href="/film/film-1954">الأرض الطيبة (1954)</a></li><li><a href="/film/al-malak-al-zalem-1954">Al-Malak Al-Zalem (1954)</a></li><li><a href="/film/for-who-s-your-passion-1954">For Who&#39;s Your Passion (1954)</a></li><li><a href="/film/iilhiquni-bialmadhun-1954">&#39;Iilhiquni bialmadhun (1954)</a></li><li><a href="/film/victory-of-love-1954">Victory of Love (1954)</a></li><li><a href="/film/it-happened-one-night-1954">It happened one night (1954)</a></li><li><a href="/film/girls-school-1955">Girls&#39; School (1955)</a></li><li><a href="/film/soul-lover-1955">Soul lover (1955)</a></li><li><a href="/film/the-unknown-beloved-1955">The Unknown Beloved (1955)</a></li><li><a href="/film/the-body-1955">The Body (1955)</a></li><li><a href="/film/film-1955-3">الغائبة (1955)</a></li><li><a href="/film/banat-al-lail-1955">Banat Al-Lail (1955)</a></li></ul></div></div>
+    
+  </body>
 </html>

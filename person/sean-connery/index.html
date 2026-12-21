@@ -2,36 +2,15 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <script>
-      // The document's own lang and dir are the default frame. This used to also
-      // delete notes.lang.cache to force it, which silently threw away the
-      // language a reader had chosen in settings - the key is the reader's, not
-      // the shell's, so it is only ever read here.
-      (function () {
-        try {
-          var e = document.documentElement;
-          e.lang = e.lang || 'en';
-          e.dir = e.dir || 'ltr';
-        } catch (_) {}
-      })();
-    </script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0B121B">
     <!-- The first account request pays DNS, TLS and the API gateway's cold
          start. Warming the connection while the page is still parsing takes
          that off the sign-in path, which is where a cold load was slowest. -->
-    <link rel="preconnect" href="https://cywaxpjbdmrjedccaqql.supabase.co" crossorigin>
-    <link rel="dns-prefetch" href="https://cywaxpjbdmrjedccaqql.supabase.co">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" href="/favicon.ico?v=7" sizes="16x16 32x32 48x48 64x64">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=7">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=7">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=7">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Notes Book">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Notes Book | Sean Connery</title>
 <meta name="description" content="Sean Connery: the 46 films they appear in on Notes Book, with cast, year and details.">
 <meta name="robots" content="noindex,follow">
@@ -39,28 +18,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notes Book | Sean Connery">
 <meta property="og:description" content="Sean Connery: the 46 films they appear in on Notes Book, with cast, year and details.">
-<meta name="twitter:title" content="Notes Book | Sean Connery">
-<meta name="twitter:description" content="Sean Connery: the 46 films they appear in on Notes Book, with cast, year and details.">
 <link rel="canonical" href="https://notes-film.github.io/person/sean-connery/">
 <meta property="og:url" content="https://notes-film.github.io/person/sean-connery/">
 <meta property="og:image" content="https://notes-film.github.io/share-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Notes Book | Sean Connery">
 <meta name="twitter:image" content="https://notes-film.github.io/share-image.png">
 <meta name="twitter:card" content="summary_large_image">
 
-    <style>html,body{margin:0;min-height:100%;background:#0d0d0f}
-#notes-boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0d0d0f;color:#fff;font-family:system-ui,sans-serif}
-#notes-boot strong{font-size:34px;line-height:1} #notes-boot strong i{color:#ff3b52;font-style:normal}
-#notes-boot .notes-ring{width:26px;height:26px;border-radius:50%;border:2px solid #2a2a2a;border-top-color:#ff3b52;animation:notes-spin .8s linear infinite}
-#notes-boot small{font-size:14px;color:#a9a9a9} @keyframes notes-spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){#notes-boot .notes-ring{animation:none}}
-    </style>
+    
     <link rel="modulepreload" crossorigin href="/assets/app.js">
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/app.css">
-  </head>
+  <style>:root{color-scheme:dark}body{margin:0;background:#0B121B;color:#e7ecf3;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}#cb-facts{max-width:900px;margin:0 auto;padding:24px 18px 40px;display:grid;grid-template-columns:180px 1fr;gap:22px}#cb-facts img,#cb-facts .cb-tile{width:180px;height:270px;border-radius:6px;background:#1b2530}#cb-facts img{object-fit:cover}#cb-facts .cb-tile{display:grid;place-items:center;font-size:2.4rem;color:#cfd8e3}#cb-facts h1{margin:0 0 6px;font-size:1.6rem;line-height:1.2}#cb-facts p{margin:0 0 10px;color:#a9b4c2;font-size:.95rem}#cb-facts h2{margin:16px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#8d99a8}#cb-facts ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}#cb-facts li{border:1px solid #2a3644;border-radius:999px;padding:3px 9px;font-size:.82rem;color:#c8d2de}@media(max-width:600px){#cb-facts{grid-template-columns:1fr}#cb-facts img,#cb-facts .cb-tile{width:130px;height:195px}}</style>
+<style>#cb-facts .cb-plain{display:block;columns:2;gap:18px}#cb-facts .cb-plain li{border:0;padding:2px 0;color:#c8d2de}#cb-facts .cb-plain a{color:#9fc3ef}</style>
+</head>
   <body>
     <!-- Launch screen: the brand mark over the app while the first paint is
          built, then it fades out. Inline and dependency-free so it appears
@@ -69,36 +39,9 @@
     <div id="cb-splash" aria-hidden="true">
       <img src="/splash-mark.png" alt="" width="104" height="104">
     </div>
-    <style>
-      #cb-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#0B121B;opacity:1;transition:opacity .3s ease}
-      #cb-splash.is-done{opacity:0;pointer-events:none}
-      #cb-splash img{width:104px;height:104px;border-radius:22px;display:block}
-    </style>
-    <script>
-      (function () {
-        window.__cbSplashDone = function () {
-          var s = document.getElementById('cb-splash');
-          if (!s || s.className.indexOf('is-done') !== -1) return;
-          s.className += ' is-done';
-          setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
-        };
-        setTimeout(window.__cbSplashDone, 4000);
-      })();
-    </script>
-    <div id="root"><div id="notes-boot" role="status"><strong dir="ltr">Notes Book<i>.</i></strong><span class="notes-ring" aria-hidden="true"></span><small>Loading…</small></div></div>
-    <script>
-      // A confirmation link lands on this site with the result in the address
-      // hash, and the app's auth client consumes that hash as soon as it loads.
-      // Keep a copy first so the site can say what happened - confirmed, or the
-      // link was already used - instead of silently dropping the person into a
-      // page with no explanation.
-      (function () {
-        try {
-          var h = location.hash;
-          if (h && /(access_token|error_code|error=)/.test(h)) sessionStorage.setItem('notes.authlink.v1', h);
-        } catch (e) { /* private mode */ }
-      })();
-    </script>
-  <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1><bdi>Sean Connery</bdi></h1><p>46 films in the Notes Book catalogue.</p><ul><li><a href="/film/rising-sun-1993"><bdi>Rising Sun (1993)</bdi></a></li><li><a href="/film/the-avengers-1998"><bdi>The Avengers (1998)</bdi></a></li><li><a href="/film/the-man-who-would-be-king-1975"><bdi>The Man Who Would Be King (1975)</bdi></a></li><li><a href="/film/outland-1981"><bdi>Outland (1981)</bdi></a></li><li><a href="/film/just-cause-1995"><bdi>Just Cause (1995)</bdi></a></li><li><a href="/film/indiana-jones-and-the-last-crusade-1989"><bdi>Indiana Jones and the Last Crusade (1989)</bdi></a></li><li><a href="/film/the-untouchables-1987"><bdi>The Untouchables (1987)</bdi></a></li><li><a href="/film/the-rock-1996"><bdi>The Rock (1996)</bdi></a></li><li><a href="/film/the-league-of-extraordinary-gentlemen-2003"><bdi>The League of Extraordinary Gentlemen (2003)</bdi></a></li><li><a href="/film/the-hunt-for-red-october-1990"><bdi>The Hunt for Red October (1990)</bdi></a></li><li><a href="/film/from-russia-with-love-1963"><bdi>From Russia with Love (1963)</bdi></a></li><li><a href="/film/dr-no-1962"><bdi>Dr. No (1962)</bdi></a></li><li><a href="/film/highlander-1986"><bdi>Highlander (1986)</bdi></a></li><li><a href="/film/goldfinger-1964"><bdi>Goldfinger (1964)</bdi></a></li><li><a href="/film/thunderball-1965"><bdi>Thunderball (1965)</bdi></a></li><li><a href="/film/entrapment-1999"><bdi>Entrapment (1999)</bdi></a></li><li><a href="/film/dragonheart-1996"><bdi>DragonHeart (1996)</bdi></a></li><li><a href="/film/you-only-live-twice-1967"><bdi>You Only Live Twice (1967)</bdi></a></li><li><a href="/film/never-say-never-again-1983"><bdi>Never Say Never Again (1983)</bdi></a></li><li><a href="/film/murder-on-the-orient-express-1974"><bdi>Murder on the Orient Express (1974)</bdi></a></li><li><a href="/film/first-knight-1995"><bdi>First Knight (1995)</bdi></a></li><li><a href="/film/finding-forrester-2000"><bdi>Finding Forrester (2000)</bdi></a></li><li><a href="/film/marnie-1964"><bdi>Marnie (1964)</bdi></a></li><li><a href="/film/the-longest-day-1962"><bdi>The Longest Day (1962)</bdi></a></li><li><a href="/film/highlander-ii-the-quickening-1991"><bdi>Highlander II: The Quickening (1991)</bdi></a></li><li><a href="/film/the-first-great-train-robbery-1978"><bdi>The First Great Train Robbery (1978)</bdi></a></li><li><a href="/film/the-presidio-1988"><bdi>The Presidio (1988)</bdi></a></li><li><a href="/film/medicine-man-1992"><bdi>Medicine Man (1992)</bdi></a></li><li><a href="/film/the-russia-house-1990"><bdi>The Russia House (1990)</bdi></a></li><li><a href="/film/family-business-1989"><bdi>Family Business (1989)</bdi></a></li><li><a href="/film/robin-and-marian-1976"><bdi>Robin and Marian (1976)</bdi></a></li><li><a href="/film/the-hill-1965"><bdi>The Hill (1965)</bdi></a></li><li><a href="/film/playing-by-heart-1998"><bdi>Playing by Heart (1998)</bdi></a></li><li><a href="/film/the-wind-and-the-lion-1975"><bdi>The Wind and the Lion (1975)</bdi></a></li><li><a href="/film/the-anderson-tapes-1971"><bdi>The Anderson Tapes (1971)</bdi></a></li><li><a href="/film/the-offence-1973"><bdi>The Offence (1973)</bdi></a></li><li><a href="/film/meteor-1979"><bdi>Meteor (1979)</bdi></a></li><li><a href="/film/darby-o-gill-and-the-little-people-1959"><bdi>Darby O&#39;Gill and the Little People (1959)</bdi></a></li><li><a href="/film/shalako-1968"><bdi>Shalako (1968)</bdi></a></li><li><a href="/film/the-red-tent-1969"><bdi>The Red Tent (1969)</bdi></a></li><li><a href="/film/sword-of-the-valiant-the-legend-of-sir-gawain-and-the-green-knight-1984"><bdi>Sword of the Valiant: The Legend of Sir Gawain and the Green Knight (1984)</bdi></a></li><li><a href="/film/the-molly-maguires-1970"><bdi>The Molly Maguires (1970)</bdi></a></li><li><a href="/film/woman-of-straw-1964"><bdi>Woman of Straw (1964)</bdi></a></li><li><a href="/film/ransom-1974"><bdi>Ransom (1974)</bdi></a></li><li><a href="/film/cuba-1979"><bdi>Cuba (1979)</bdi></a></li><li><a href="/film/wrong-is-right-1982"><bdi>Wrong Is Right (1982)</bdi></a></li></ul></section></noscript>
-</body>
+    
+    
+    <div id="root"><div id="cb-facts" style="grid-template-columns:1fr"><h1><bdi>Sean Connery</bdi></h1><p>46 films in the Notes Book catalogue.</p><h2>Films</h2><ul class="cb-plain"><li><a href="/film/rising-sun-1993">Rising Sun (1993)</a></li><li><a href="/film/the-avengers-1998">The Avengers (1998)</a></li><li><a href="/film/the-man-who-would-be-king-1975">The Man Who Would Be King (1975)</a></li><li><a href="/film/outland-1981">Outland (1981)</a></li><li><a href="/film/just-cause-1995">Just Cause (1995)</a></li><li><a href="/film/indiana-jones-and-the-last-crusade-1989">Indiana Jones and the Last Crusade (1989)</a></li><li><a href="/film/the-untouchables-1987">The Untouchables (1987)</a></li><li><a href="/film/the-rock-1996">The Rock (1996)</a></li><li><a href="/film/the-league-of-extraordinary-gentlemen-2003">The League of Extraordinary Gentlemen (2003)</a></li><li><a href="/film/the-hunt-for-red-october-1990">The Hunt for Red October (1990)</a></li><li><a href="/film/from-russia-with-love-1963">From Russia with Love (1963)</a></li><li><a href="/film/dr-no-1962">Dr. No (1962)</a></li><li><a href="/film/highlander-1986">Highlander (1986)</a></li><li><a href="/film/goldfinger-1964">Goldfinger (1964)</a></li><li><a href="/film/thunderball-1965">Thunderball (1965)</a></li><li><a href="/film/entrapment-1999">Entrapment (1999)</a></li><li><a href="/film/dragonheart-1996">DragonHeart (1996)</a></li><li><a href="/film/you-only-live-twice-1967">You Only Live Twice (1967)</a></li><li><a href="/film/never-say-never-again-1983">Never Say Never Again (1983)</a></li><li><a href="/film/murder-on-the-orient-express-1974">Murder on the Orient Express (1974)</a></li><li><a href="/film/first-knight-1995">First Knight (1995)</a></li><li><a href="/film/finding-forrester-2000">Finding Forrester (2000)</a></li><li><a href="/film/marnie-1964">Marnie (1964)</a></li><li><a href="/film/the-longest-day-1962">The Longest Day (1962)</a></li><li><a href="/film/highlander-ii-the-quickening-1991">Highlander II: The Quickening (1991)</a></li><li><a href="/film/the-first-great-train-robbery-1978">The First Great Train Robbery (1978)</a></li><li><a href="/film/the-presidio-1988">The Presidio (1988)</a></li><li><a href="/film/medicine-man-1992">Medicine Man (1992)</a></li><li><a href="/film/the-russia-house-1990">The Russia House (1990)</a></li><li><a href="/film/family-business-1989">Family Business (1989)</a></li><li><a href="/film/robin-and-marian-1976">Robin and Marian (1976)</a></li><li><a href="/film/the-hill-1965">The Hill (1965)</a></li><li><a href="/film/playing-by-heart-1998">Playing by Heart (1998)</a></li><li><a href="/film/the-wind-and-the-lion-1975">The Wind and the Lion (1975)</a></li><li><a href="/film/the-anderson-tapes-1971">The Anderson Tapes (1971)</a></li><li><a href="/film/the-offence-1973">The Offence (1973)</a></li><li><a href="/film/meteor-1979">Meteor (1979)</a></li><li><a href="/film/darby-o-gill-and-the-little-people-1959">Darby O&#39;Gill and the Little People (1959)</a></li><li><a href="/film/shalako-1968">Shalako (1968)</a></li><li><a href="/film/the-red-tent-1969">The Red Tent (1969)</a></li><li><a href="/film/sword-of-the-valiant-the-legend-of-sir-gawain-and-the-green-knight-1984">Sword of the Valiant: The Legend of Sir Gawain and the Green Knight (1984)</a></li><li><a href="/film/the-molly-maguires-1970">The Molly Maguires (1970)</a></li><li><a href="/film/woman-of-straw-1964">Woman of Straw (1964)</a></li><li><a href="/film/ransom-1974">Ransom (1974)</a></li><li><a href="/film/cuba-1979">Cuba (1979)</a></li><li><a href="/film/wrong-is-right-1982">Wrong Is Right (1982)</a></li></ul></div></div>
+    
+  </body>
 </html>
