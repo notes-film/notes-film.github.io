@@ -17,7 +17,7 @@
 // shell. It used to be hand-set, and it was forgotten from cat18 to cat23: the
 // worker never changed, so a returning client never rotated its cache and kept
 // serving the old pages. A content-derived name cannot be forgotten.
-const VERSION = 'notes-f85a3347d2';
+const VERSION = 'notes-6171743bf8';
 const SHELL = '/notes-shell-' + VERSION;
 /* The shell cache is keyed by the build it belongs to, not by the worker's
  * version: a shell from one build could otherwise be served to a page that then
@@ -179,7 +179,13 @@ self.addEventListener('install', (event) => {
         }
       }));
     } catch { /* the shell is still cached; runtime caching fills in the rest */ }
-    await self.skipWaiting();
+    // No skipWaiting here. A new worker waits until the visitor has no page open
+    // on the old one, and then takes over on their next navigation. skipWaiting
+    // plus clients.claim meant every deploy replaced the worker under an open
+    // page: the next navigation fetched a bundle the device did not have yet, and
+    // on a slow connection that is a 20-second hang in the middle of reading.
+    // Four cuts in one night cost a returning visitor four of those. The waiting
+    // model costs one update, on a navigation they chose.
   })());
 });
 
@@ -197,7 +203,8 @@ self.addEventListener('activate', (event) => {
     const keep = new Set([SHELL]);
     const names = await caches.keys();
     await Promise.all(names.filter((n) => !keep.has(n) && !n.startsWith(PAGES_PREFIX)).map((n) => caches.delete(n)));
-    await self.clients.claim();
+    // No clients.claim either, for the same reason: the new worker serves the
+    // next navigation, not the page that is already on screen.
     const windows = await self.clients.matchAll({ type: 'window' });
     windows.forEach((client) => client.postMessage({ type: 'notes:activated', version: VERSION }));
   })());
