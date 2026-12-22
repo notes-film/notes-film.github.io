@@ -1,0 +1,1 @@
+import{r as t,c8 as u,c9 as i,ca as f}from"./app-BeeUaJDi.js";function h(){const[o,c]=t.useState(0);return t.useEffect(()=>{let s=!0;const e=()=>{s&&c(a=>a+1)},r=u(e);return i()&&e(),f(),()=>{s=!1,r()}},[]),o}export{h as u};
