@@ -17,7 +17,7 @@
 // shell. It used to be hand-set, and it was forgotten from cat18 to cat23: the
 // worker never changed, so a returning client never rotated its cache and kept
 // serving the old pages. A content-derived name cannot be forgotten.
-const VERSION = 'notes-f8bd2670b9';
+const VERSION = 'notes-0825cd7c47';
 const SHELL = '/notes-shell-' + VERSION;
 /* The shell cache is keyed by the build it belongs to, not by the worker's
  * version: a shell from one build could otherwise be served to a page that then
