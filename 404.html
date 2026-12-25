@@ -82,5 +82,8 @@
         } catch (e) { /* private mode */ }
       })();
     </script>
+    <!-- Boot guard: a classic script, not a module, so it runs even when the
+         bundle never does. See public/boot-guard.js. -->
+    <script src="/boot-guard.js?v=1" defer></script>
   </body>
 </html>

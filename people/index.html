@@ -99,6 +99,9 @@
         } catch (e) { /* private mode */ }
       })();
     </script>
+    <!-- Boot guard: a classic script, not a module, so it runs even when the
+         bundle never does. See public/boot-guard.js. -->
+    <script src="/boot-guard.js?v=1" defer></script>
   <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1>People</h1><p>Actors and crew in the Out of Time Cinema catalogue.</p><p><a href="/films">Browse the film catalogue</a></p></section></noscript>
 </body>
 </html>

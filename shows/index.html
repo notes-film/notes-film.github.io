@@ -97,6 +97,9 @@
         } catch (e) { /* private mode */ }
       })();
     </script>
+    <!-- Boot guard: a classic script, not a module, so it runs even when the
+         bundle never does. See public/boot-guard.js. -->
+    <script src="/boot-guard.js?v=1" defer></script>
   <noscript><style>#notes-boot{display:none}body{color:white;padding:16px;font:16px system-ui}a{color:#ff7281}</style><section><h1 lang="en" dir="ltr">Track films you've watched. Save those you want to see. Tell your friends what's good.</h1><p><a href="/sign-up">Get started — it's free!</a></p><p><a href="/films">Browse the film catalogue</a></p></section></noscript>
 </body>
 </html>
