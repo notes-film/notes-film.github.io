@@ -1,1 +1,0 @@
-import{r as t,c1 as a,c0 as i,c2 as f}from"./app-CR25fkXn.js";function h(){const[o,c]=t.useState(0);return t.useEffect(()=>{let s=!0;const e=()=>{s&&c(u=>u+1)},r=a(e);return i()&&e(),f(),()=>{s=!1,r()}},[]),o}export{h as u};

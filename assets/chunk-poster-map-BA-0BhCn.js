@@ -1,1 +1,0 @@
-import{h as r}from"./app-Bv5BITxJ.js";const a="/data/poster-paths.97784c69fbbf.json";let o=null;function p(){return o||(o=fetch(a,{credentials:"omit"}).then(t=>t.ok?t.json():{}).then(t=>{const s=Object.entries(t).map(([n,e])=>({id:n,poster:e&&typeof e=="object"?e.tmdb:null}));r(s)}).catch(()=>{})),o}export{p as e};
