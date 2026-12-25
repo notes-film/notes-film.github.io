@@ -1,0 +1,1 @@
+import{r as t,c9 as u,W as i,ca as f}from"./app-IEQzzxdK.js";function h(){const[o,r]=t.useState(0);return t.useEffect(()=>{let s=!0;const e=()=>{s&&r(a=>a+1)},c=u(e);return i()&&e(),f(),()=>{s=!1,c()}},[]),o}export{h as u};
