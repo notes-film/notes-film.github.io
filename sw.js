@@ -1,4 +1,4 @@
-/* Notes Book service worker.
+/* Out of Time Cinema service worker.
  *
  * A deploy has to land on the next open. Every navigation is network-first, and
  * the shell is fetched with a cache-busting parameter so a CDN copy of the
@@ -17,7 +17,7 @@
 // shell. It used to be hand-set, and it was forgotten from cat18 to cat23: the
 // worker never changed, so a returning client never rotated its cache and kept
 // serving the old pages. A content-derived name cannot be forgotten.
-const VERSION = 'notes-a7097dd690';
+const VERSION = 'notes-f383a89e08';
 const SHELL = '/notes-shell-' + VERSION;
 /* The shell cache is keyed by the build it belongs to, not by the worker's
  * version: a shell from one build could otherwise be served to a page that then
@@ -221,10 +221,10 @@ self.addEventListener('message', (event) => {
 // offers the one action that helps.
 const offlinePage = () => new Response(
   `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">` +
-  `<title>Notes Book</title><body style="margin:0;background:#070707;color:#f2f4f6;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif">` +
+  `<title>Out of Time Cinema</title><body style="margin:0;background:#070707;color:#f2f4f6;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif">` +
   `<main style="max-width:420px;margin:0 auto;padding:48px 22px">` +
   `<h1 style="font-size:1.4rem;margin:0 0 10px">You're offline</h1>` +
-  `<p style="color:#9fb0c0;margin:0 0 18px">Notes Book needs the network for this page. Your diary and lists are safe; they open again as soon as you're back.</p>` +
+  `<p style="color:#9fb0c0;margin:0 0 18px">Out of Time Cinema needs the network for this page. Your diary and lists are safe; they open again as soon as you're back.</p>` +
   `<button onclick="location.reload()" style="min-height:46px;padding:0 18px;border-radius:10px;border:1px solid #33414f;background:#1b2530;color:#f2f4f6;font:inherit">Try again</button>` +
   `</main></body>`,
   { headers: { 'Content-Type': 'text/html; charset=utf-8' }, status: 200 },

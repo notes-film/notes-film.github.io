@@ -1,10 +1,10 @@
 {
   "id": "/",
-  "name": "Notes Book",
-  "short_name": "Notes Book",
+  "name": "Out of Time Cinema",
+  "short_name": "Out of Time",
   "lang": "en",
   "dir": "ltr",
-  "description": "Notes Book is a film diary: log what you watch, rate it and keep your lists in one place.",
+  "description": "Out of Time Cinema is a film diary: log what you watch, rate it and keep your lists in one place.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
