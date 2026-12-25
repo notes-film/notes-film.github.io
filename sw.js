@@ -17,7 +17,7 @@
 // shell. It used to be hand-set, and it was forgotten from cat18 to cat23: the
 // worker never changed, so a returning client never rotated its cache and kept
 // serving the old pages. A content-derived name cannot be forgotten.
-const VERSION = 'notes-ae84ce5bca';
+const VERSION = 'notes-e5a666d443';
 const SHELL = '/notes-shell-' + VERSION;
 /* The shell cache is keyed by the build it belongs to, not by the worker's
  * version: a shell from one build could otherwise be served to a page that then
@@ -27,7 +27,7 @@ const SHELL = '/notes-shell-' + VERSION;
 const PAGES_PREFIX = '/notes-pages-' + VERSION;
 const BUILD_META = '__build';
 let PAGES = PAGES_PREFIX + ':boot';
-const SHELL_FILES = ['/', '/manifest.webmanifest', '/favicon-16.png?v=6', '/favicon-32.png?v=6', '/favicon-64.png?v=6', '/apple-touch-icon.png?v=6', '/official-avatar.png', '/official-cover.png', '/pwa-192.png', '/pwa-512.png', '/pwa-maskable-192.png', '/pwa-maskable-512.png'];
+const SHELL_FILES = ['/', '/manifest.webmanifest', '/favicon-16.png?v=8', '/favicon-32.png?v=8', '/favicon-64.png?v=8', '/apple-touch-icon.png?v=8', '/official-avatar.png', '/official-cover.png', '/pwa-192.png?v=8', '/pwa-512.png?v=8', '/pwa-maskable-192.png?v=8', '/pwa-maskable-512.png?v=8'];
 
 /** The code and styles the page needs to boot, as named by the HTML itself. */
 const assetRefs = (html) => [...new Set([...html.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)].map((m) => m[1]))];
