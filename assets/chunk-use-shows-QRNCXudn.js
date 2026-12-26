@@ -1,0 +1,1 @@
+import{r as o,cb as f,W as n,cc as i,cd as h}from"./app-DgynmtSS.js";function S(s){const[c,r]=o.useState(0);return o.useEffect(()=>{let e=!0;const t=()=>{e&&r(a=>a+1)},u=f(t);return n()&&t(),s?i(s):h(),()=>{e=!1,u()}},[s]),c}export{S as u};
