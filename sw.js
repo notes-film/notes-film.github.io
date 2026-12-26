@@ -17,7 +17,7 @@
 // shell. It used to be hand-set, and it was forgotten from cat18 to cat23: the
 // worker never changed, so a returning client never rotated its cache and kept
 // serving the old pages. A content-derived name cannot be forgotten.
-const VERSION = 'notes-781a83ef3a';
+const VERSION = 'notes-5d63c3bb41';
 const SHELL = '/notes-shell-' + VERSION;
 /* The shell cache is keyed by the build it belongs to, not by the worker's
  * version: a shell from one build could otherwise be served to a page that then
@@ -317,6 +317,40 @@ async function cacheFirst(req) {
   return fresh;
 }
 
+/**
+ * A browse or facet file: answer from the cache at once, refresh in the
+ * background.
+ *
+ * These are the small files the catalogue is browsed through - the facet lists
+ * the search screen draws (ten kilobytes), the title and poster shards, the
+ * search index. They change only when the catalogue does, and they were on the
+ * network-first rule, so a returning visitor paid a full round trip for the
+ * facet file on every visit: on a phone that was five seconds of a list that
+ * looked empty. Now the cached copy answers the tap immediately and the refresh
+ * happens behind it, so a deploy's change lands on the next visit rather than
+ * on this one.
+ *
+ * Only /browse/ is treated this way. Everything else keeps its own rule: the
+ * icons, the manifest and the stylesheet still ship with the next load.
+ */
+async function staleWhileRevalidate(req, cacheName) {
+  const cache = await caches.open(cacheName);
+  const cached = await cache.match(req, { ignoreVary: true });
+  const refresh = fetch(req, { cache: 'no-store' })
+    .then((res) => {
+      if (res && res.ok) cache.put(req, res.clone()).catch(() => {});
+      return res;
+    })
+    .catch(() => null);
+  if (cached) {
+    // Nothing waits on the refresh; a failed one leaves the cached copy in place.
+    refresh.catch(() => {});
+    return cached;
+  }
+  const fresh = await refresh;
+  return fresh || Response.error();
+}
+
 // A non-hashed file (manifest, icons, poster data, stylesheet): network first,
 // cache as fallback, so a data or icon change ships with the next load.
 async function networkFirst(req, cacheName) {
@@ -353,6 +387,11 @@ self.addEventListener('fetch', (event) => {
     // the same worker answered again. Only hashed names skip the network.
     const hashed = /-[A-Za-z0-9_-]{8,}\.(?:js|css)$/.test(url.pathname);
     event.respondWith(hashed ? cacheFirst(req) : networkFirst(req, SHELL));
+    return;
+  }
+
+  if (url.pathname.startsWith('/browse/') && url.pathname.endsWith('.json')) {
+    event.respondWith(staleWhileRevalidate(req, SHELL));
     return;
   }
 
