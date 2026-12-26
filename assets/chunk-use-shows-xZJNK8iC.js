@@ -1,0 +1,1 @@
+import{r as o,c7 as f,$ as n,c8 as i,c9 as h}from"./app-BEmOVASp.js";function S(s){const[r,c]=o.useState(0);return o.useEffect(()=>{let e=!0;const t=()=>{e&&c(a=>a+1)},u=f(t);return n()&&t(),s?i(s):h(),()=>{e=!1,u()}},[s]),r}export{S as u};

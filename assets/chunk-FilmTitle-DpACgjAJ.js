@@ -1,0 +1,1 @@
+import{R as e}from"./app-BEmOVASp.js";function o({film:t,fallback:a=""}){const r=((t==null?void 0:t.en)||"").trim(),c=((t==null?void 0:t.ar)||"").trim(),n=r||c||a;return e.createElement("span",{className:"cb-title-stack"},e.createElement("bdi",{className:"cb-title-primary"},n),null)}export{o as F};
